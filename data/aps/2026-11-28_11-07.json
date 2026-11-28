@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-11-28 11:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 3277
+    },
+    "outages": [
+        {
+            "latitude": 33.48138144108289,
+            "longitude": -111.93363582519113,
+            "city": "Phoenix",
+            "boundary": "Mission Ln. To Eva St. and 5th St. to 7th St.",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-11-28 02:03:00 MST",
+            "etr": "2026-11-28 05:15:00 MST"
+        },
+        {
+            "latitude": 34.94202172904402,
+            "longitude": -111.63695075086454,
+            "city": "Munds Park",
+            "boundary": "F.S. Road 78A to Rocky Park Jeep Trl. and I-17 to Mustang Rd.",
+            "customers": 3271,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-11-28 02:19:00 MST",
+            "etr": "2026-11-28 08:00:00 MST"
+        }
+    ]
+}
