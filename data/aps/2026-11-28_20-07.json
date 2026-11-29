@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-11-28 20:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 3063
+    },
+    "outages": [
+        {
+            "latitude": 34.94202172904402,
+            "longitude": -111.63695075086454,
+            "city": "Munds Park",
+            "boundary": "F.S. Road 78A to Rocky Park Jeep Trl. and I-17 to Mustang Rd.",
+            "customers": 3063,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-11-28 02:19:00 MST",
+            "etr": "2026-11-28 18:00:00 MST"
+        }
+    ]
+}
