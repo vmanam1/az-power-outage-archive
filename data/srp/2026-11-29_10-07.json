@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-29 10:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.5682494411502,
+            "longitude": -112.111330954614,
+            "boundary": "N BLACK CANYON  HWY TO N 23RD  AVE AND W MOUNTAIN VIEW  RD TO W BUTLER  DR",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-29 08:00 MST",
+            "etr": "2026-11-29 12:56 MST"
+        }
+    ]
+}
