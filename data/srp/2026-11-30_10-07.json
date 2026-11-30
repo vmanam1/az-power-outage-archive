@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-30 10:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 18
+    },
+    "outages": [
+        {
+            "latitude": 33.44875369505035,
+            "longitude": -111.8458877570175,
+            "boundary": "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND W MCKELLIPS  RD TO W MCLELLAN  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 08:10 MST",
+            "etr": "2026-11-30 13:07 MST"
+        },
+        {
+            "latitude": 33.380177809886206,
+            "longitude": -111.4357401884085,
+            "boundary": "S EDGEMORE  RD TO S BLACKHAWK  RD AND E OBSIDIAN  RD TO E US HIGHWAY 60  ",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 08:51 MST",
+            "etr": "2026-11-30 13:30 MST"
+        },
+        {
+            "latitude": 33.41043756802385,
+            "longitude": -111.5724262484855,
+            "boundary": "S MERIDIAN  RD TO S IRONWOOD  DR AND W APACHE  TRL TO W BROADWAY  AVE",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 08:58 MST",
+            "etr": "2026-11-30 13:53 MST"
+        },
+        {
+            "latitude": 33.2928552746758,
+            "longitude": -111.7433355958745,
+            "boundary": "S VAL VISTA  DR TO S SANTAN VILLAGE  PKWY AND E PECOS  RD TO E WILLIS  RD",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 09:15 MST",
+            "etr": "2026-11-30 11:12 MST"
+        },
+        {
+            "latitude": 33.4102094301748,
+            "longitude": -111.572833572102,
+            "boundary": "S MERIDIAN  DR TO S IRONWOOD  DR AND W APACHE  TRL TO W BROADWAY  AVE",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 09:38 MST",
+            "etr": "2026-11-30 13:36 MST"
+        }
+    ]
+}
