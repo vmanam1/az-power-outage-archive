@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-30 05:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2
+    },
+    "outages": [
+        {
+            "latitude": 33.4220305733425,
+            "longitude": -112.30443335832601,
+            "boundary": "S 119TH  AVE TO S 111TH  AVE AND W DURANGO  ST TO W BROADWAY  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 04:54 MST",
+            "etr": "2026-11-30 07:15 MST"
+        },
+        {
+            "latitude": 33.4207456815623,
+            "longitude": -111.54995995341,
+            "boundary": "N SAN MARCOS  DR TO N IDAHO  RD AND W TEPEE  ST TO W APACHE  TRL",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 05:05 MST",
+            "etr": "2026-11-30 15:00 MST"
+        }
+    ]
+}
