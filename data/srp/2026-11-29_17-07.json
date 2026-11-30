@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-29 17:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 31
+    },
+    "outages": [
+        {
+            "latitude": 33.5008819001153,
+            "longitude": -112.0134948758,
+            "boundary": "N 28TH  ST TO N 36TH  ST AND E CAMELBACK  RD TO E INDIAN SCHOOL  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-29 12:07 MST",
+            "etr": "2026-11-29 17:30 MST"
+        },
+        {
+            "latitude": 33.5008819001153,
+            "longitude": -112.0134948758,
+            "boundary": "N 28TH  ST TO N 36TH  ST AND E CAMELBACK  RD TO E INDIAN SCHOOL  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-29 12:07 MST",
+            "etr": "2026-11-29 17:30 MST"
+        },
+        {
+            "latitude": 33.3900919953142,
+            "longitude": -111.6672077138265,
+            "boundary": "S 72ND  ST TO S HAWES  RD AND E PUEBLO  AVE TO E BASELINE  RD",
+            "customers": 29,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-11-29 16:34 MST",
+            "etr": "2026-11-29 18:17 MST"
+        }
+    ]
+}
