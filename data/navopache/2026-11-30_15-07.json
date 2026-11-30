@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-11-30 15:07:04 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2,
+        "total_customers": 45995
+    },
+    "outages": [
+        {
+            "latitude": 34.55262759617003,
+            "longitude": -109.71137142892887,
+            "customers": 1,
+            "cause": "MAINTENANCE",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "4 - St Johns",
+            "start_time": "2026-11-30 14:10:48 MST",
+            "etr": null,
+            "incident_id": "536278"
+        },
+        {
+            "latitude": 34.105485786590634,
+            "longitude": -109.29194802271509,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-11-30 14:45:20 MST",
+            "etr": null,
+            "incident_id": "536279"
+        }
+    ]
+}
