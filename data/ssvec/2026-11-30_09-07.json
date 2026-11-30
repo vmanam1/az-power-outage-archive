@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-11-30 09:07:04 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "incident_id": 21751,
+            "latitude": 31.507967848857618,
+            "longitude": -110.27395658947893,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-11-30 08:02:42 MST",
+            "etr": "2026-11-30 11:02:42 MST",
+            "restored_time": null
+        }
+    ]
+}
