@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-30 04:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 1260
+    },
+    "outages": [
+        {
+            "latitude": 33.3603447560576,
+            "longitude": -111.909421076619,
+            "boundary": "S LAKESHORE  DR TO N PRICE  FWY AND E BASELINE  RD TO E ELLIOT  RD",
+            "customers": 1197,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-11-30 03:32 MST",
+            "etr": "2026-11-30 05:32 MST"
+        },
+        {
+            "latitude": 33.37965510773465,
+            "longitude": -112.000970435434,
+            "boundary": "S 36TH  ST TO S 40TH  ST AND E VINEYARD  RD TO E SOUTH MOUNTAIN  AVE",
+            "customers": 63,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-11-30 02:59 MST",
+            "etr": "2026-11-30 05:02 MST"
+        }
+    ]
+}
