@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-30 03:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 62
+    },
+    "outages": [
+        {
+            "latitude": 33.37965510773465,
+            "longitude": -112.000970435434,
+            "boundary": "S 36TH  ST TO S 40TH  ST AND E VINEYARD  RD TO E SOUTH MOUNTAIN  AVE",
+            "customers": 62,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-11-30 02:59 MST",
+            "etr": "2026-11-30 04:57 MST"
+        }
+    ]
+}
