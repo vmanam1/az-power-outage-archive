@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-11-30 12:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 60
+    },
+    "outages": [
+        {
+            "latitude": 33.44875369505035,
+            "longitude": -111.8458877570175,
+            "boundary": "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND W MCKELLIPS  RD TO W MCLELLAN  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 08:10 MST",
+            "etr": "2026-11-30 13:07 MST"
+        },
+        {
+            "latitude": 33.380177809886206,
+            "longitude": -111.4357401884085,
+            "boundary": "S EDGEMORE  RD TO S BLACKHAWK  RD AND E OBSIDIAN  RD TO E US HIGHWAY 60  ",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 08:51 MST",
+            "etr": "2026-11-30 13:30 MST"
+        },
+        {
+            "latitude": 33.43128229359975,
+            "longitude": -112.294972578125,
+            "boundary": "S AVONDALE  BLVD TO S 107TH  AVE AND W BUCKEYE  RD TO W DURANGO  ST",
+            "customers": 35,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 10:17 MST",
+            "etr": "2026-11-30 13:06 MST"
+        },
+        {
+            "latitude": 33.473016566775854,
+            "longitude": -112.166581668401,
+            "boundary": "N 55TH  AVE TO N 47TH  AVE AND W THOMAS  RD TO W MCDOWELL  RD",
+            "customers": 12,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 11:39 MST",
+            "etr": "2026-11-30 13:14 MST"
+        },
+        {
+            "latitude": 33.334575172596104,
+            "longitude": -111.76242163681701,
+            "boundary": "S LINDSAY  RD TO S VAL VISTA  DR AND E MESQUITE  ST TO E KNOX  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-11-30 11:44 MST",
+            "etr": "2026-11-30 13:43 MST"
+        }
+    ]
+}
