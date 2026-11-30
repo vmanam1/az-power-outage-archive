@@ -1,0 +1,110 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-11-30 06:07:11 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 8,
+        "customers_affected": 1986
+    },
+    "outages": [
+        {
+            "incident_id": 21750,
+            "latitude": 32.24599611537664,
+            "longitude": -109.82450063801915,
+            "city": "Willcox",
+            "customers": 555,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-11-30 03:19:38 MST",
+            "etr": "2026-11-30 06:19:38 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21738,
+            "latitude": 32.24605620627385,
+            "longitude": -109.82450041271463,
+            "city": "Willcox",
+            "customers": 795,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-11-30 03:19:38 MST",
+            "etr": "2026-11-30 06:19:38 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21562,
+            "latitude": 31.625763879598075,
+            "longitude": -110.33623908350994,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-11-26 04:44:45 MST",
+            "etr": null,
+            "restored_time": null
+        },
+        {
+            "incident_id": 21567,
+            "latitude": 31.555856378185403,
+            "longitude": -110.29896472786689,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-11-28 04:13:10 MST",
+            "etr": "2026-11-28 07:13:10 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21706,
+            "latitude": 32.25346904625939,
+            "longitude": -109.84670938531232,
+            "city": "Willcox",
+            "customers": 81,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-11-30 03:19:38 MST",
+            "etr": "2026-11-30 06:19:38 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21561,
+            "latitude": 31.62587980842029,
+            "longitude": -110.33631812326522,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-11-26 04:43:38 MST",
+            "etr": null,
+            "restored_time": null
+        },
+        {
+            "incident_id": 21737,
+            "latitude": 32.24605601688495,
+            "longitude": -109.82442781753282,
+            "city": "Willcox",
+            "customers": 486,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-11-30 03:19:38 MST",
+            "etr": "2026-11-30 06:19:38 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21684,
+            "latitude": 32.2459959186526,
+            "longitude": -109.82442799834148,
+            "city": "Willcox",
+            "customers": 66,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-11-30 03:19:38 MST",
+            "etr": "2026-11-30 06:19:38 MST",
+            "restored_time": null
+        }
+    ]
+}
