@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 02:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 102
+    },
+    "outages": [
+        {
+            "latitude": 34.72866389494709,
+            "longitude": -112.47762733439106,
+            "city": "Chino Valley",
+            "boundary": "Center St. to Outer Loop Rd. and Equestrian Tl. to Road 1 West",
+            "customers": 102,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-11-30 17:55:00 MST",
+            "etr": "2026-11-30 21:20:00 MST"
+        }
+    ]
+}
