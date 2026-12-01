@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-01 16:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 2953
+    },
+    "outages": [
+        {
+            "latitude": 33.469296291576754,
+            "longitude": -111.9793192243,
+            "boundary": "N 40TH  ST TO N 56TH  ST AND E OSBORN  RD TO E RED MOUNTAIN  FWY",
+            "customers": 1465,
+            "cause": "Other outage cause",
+            "comments": "SRP restored power and no cause could be identified at this time.",
+            "start_time": "2026-12-01 14:39 MST",
+            "etr": "2026-12-01 16:37 MST"
+        },
+        {
+            "latitude": 33.469296291576754,
+            "longitude": -111.9793192243,
+            "boundary": "N 40TH  ST TO N 56TH  ST AND E OSBORN  RD TO E RED MOUNTAIN  FWY",
+            "customers": 1465,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-01 15:44 MST",
+            "etr": "2026-12-01 17:06 MST"
+        },
+        {
+            "latitude": 33.515888175204054,
+            "longitude": -111.9928788019255,
+            "boundary": "N PALO CRISTI  RD TO N 44TH  ST AND E MCDONALD  DR TO E CAMELBACK  RD",
+            "customers": 23,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 08:43 MST",
+            "etr": "2026-12-01 17:00 MST"
+        }
+    ]
+}
