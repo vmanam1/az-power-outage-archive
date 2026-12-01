@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 04:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 8
+    },
+    "outages": [
+        {
+            "latitude": 33.45963944520347,
+            "longitude": -112.07319393392206,
+            "city": "Phoenix",
+            "boundary": "Dean Lindsey Memorial Tunnel to Roosevelt St. and 1st Dr. to 1st St.",
+            "customers": 8,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-11-30 19:32:00 MST",
+            "etr": "2026-11-30 23:10:00 MST"
+        }
+    ]
+}
