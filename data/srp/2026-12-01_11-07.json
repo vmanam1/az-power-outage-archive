@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-01 11:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 51
+    },
+    "outages": [
+        {
+            "latitude": 33.5134178039564,
+            "longitude": -112.087622713419,
+            "boundary": "N 15TH  AVE TO N 7TH  AVE AND W MISSOURI  AVE TO W CAMELBACK  RD",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 08:06 MST",
+            "etr": "2026-12-01 12:30 MST"
+        },
+        {
+            "latitude": 33.515888175204054,
+            "longitude": -111.9928788019255,
+            "boundary": "N PALO CRISTI  RD TO N 44TH  ST AND E MCDONALD  DR TO E CAMELBACK  RD",
+            "customers": 23,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 08:43 MST",
+            "etr": "2026-12-01 15:00 MST"
+        },
+        {
+            "latitude": 33.3363272183515,
+            "longitude": -112.209217521545,
+            "boundary": "S LEWKAMKEE  RD TO S 67TH  AVE AND W CARVER  LN TO W ESTRELLA  DR",
+            "customers": 1,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 07:56 MST",
+            "etr": "2026-12-01 12:00 MST"
+        },
+        {
+            "latitude": 33.422130208947,
+            "longitude": -111.70478273837,
+            "boundary": "N 56TH  ST TO N RECKER  RD AND E ADOBE  RD TO E MAIN  ST",
+            "customers": 7,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 08:01 MST",
+            "etr": "2026-12-01 11:30 MST"
+        },
+        {
+            "latitude": 33.382567898081,
+            "longitude": -111.577578880662,
+            "boundary": "S MERIDIAN  DR TO S DELAWARE  DR AND W SUPERSTITION  FWY TO W BASELINE  AVE",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 10:59 MST",
+            "etr": "2026-12-01 12:57 MST"
+        },
+        {
+            "latitude": 33.32223684666705,
+            "longitude": -111.7865153992875,
+            "boundary": "S GILBERT  RD TO S 140TH  ST AND E WARNER  RD TO E GALVESTON  ST",
+            "customers": 11,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 11:03 MST",
+            "etr": "2026-12-01 12:55 MST"
+        }
+    ]
+}
