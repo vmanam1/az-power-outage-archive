@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 15:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 12
+    },
+    "outages": [
+        {
+            "latitude": 33.60177751077375,
+            "longitude": -112.2939685541154,
+            "city": "Sun City",
+            "boundary": "Windsor Dr. and 108th Ave.",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-01 01:10:00 MST",
+            "etr": "2026-12-01 09:00:00 MST"
+        },
+        {
+            "latitude": 34.876246410802715,
+            "longitude": -111.76284131414445,
+            "city": "Sedona",
+            "boundary": "Navahopi Rd. and Smith Rd.",
+            "customers": 6,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-01 07:32:00 MST",
+            "etr": "2026-12-01 10:05:00 MST"
+        }
+    ]
+}
