@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 01:07:53 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 292
+    },
+    "outages": [
+        {
+            "latitude": 33.44901425873257,
+            "longitude": -112.35712037640548,
+            "city": "Goodyear",
+            "boundary": "La Vista Dr to Solano Dr and Litchfield Rd to Las Palmas Dr",
+            "customers": 10,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-11-30 15:00:00 MST",
+            "etr": "2026-11-30 19:00:00 MST"
+        },
+        {
+            "latitude": 33.461059655108365,
+            "longitude": -112.07170904031696,
+            "city": "Phoenix",
+            "boundary": "Papago Freeway to Filmore St. and 2nd Ave. to 3rd St.",
+            "customers": 180,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-11-30 15:05:00 MST",
+            "etr": "2026-11-30 19:00:00 MST"
+        },
+        {
+            "latitude": 34.72866389494709,
+            "longitude": -112.47762733439106,
+            "city": "Chino Valley",
+            "boundary": "Center St. to Outer Loop Rd. and Equestrian Tl. to Road 1 West",
+            "customers": 102,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-11-30 17:55:00 MST",
+            "etr": "2026-11-30 21:20:00 MST"
+        }
+    ]
+}
