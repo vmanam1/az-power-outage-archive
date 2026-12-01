@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-01 14:07:24 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 9,
+        "total_customers": 58092
+    },
+    "outages": [
+        {
+            "latitude": 32.31378780818435,
+            "longitude": -111.25115569134681,
+            "customers": 1,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-11-19 07:40:44 MST",
+            "etr": "2026-11-19 12:00:00 MST",
+            "incident_id": "390417"
+        },
+        {
+            "latitude": 32.1739652893695,
+            "longitude": -111.12515798957867,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-01 07:28:13 MST",
+            "etr": null,
+            "incident_id": "390606"
+        },
+        {
+            "latitude": 32.42479005996022,
+            "longitude": -111.06240168382134,
+            "customers": 5,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Dove Mountain",
+            "start_time": "2026-12-01 08:06:10 MST",
+            "etr": "2026-12-01 11:30:00 MST",
+            "incident_id": "390609"
+        },
+        {
+            "latitude": 32.05677090698139,
+            "longitude": -111.26925674432432,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Three Points",
+            "start_time": "2026-12-01 12:27:54 MST",
+            "etr": "2026-12-01 15:27:54 MST",
+            "incident_id": "390612"
+        },
+        {
+            "latitude": 32.54665921777154,
+            "longitude": -110.87025204452142,
+            "customers": 1,
+            "cause": "98 OTHER NON-OUTAGE (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Pinal County East",
+            "start_time": "2026-12-01 08:10:09 MST",
+            "etr": null,
+            "incident_id": "390611"
+        }
+    ]
+}
