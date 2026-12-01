@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 08:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 27
+    },
+    "outages": [
+        {
+            "latitude": 32.703879174861065,
+            "longitude": -114.67712448134345,
+            "city": "Yuma",
+            "boundary": "12th St to 14th St and Mohave Ln to Apache Ln",
+            "customers": 27,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-01 00:00:00 MST",
+            "etr": "2026-12-01 03:25:00 MST"
+        }
+    ]
+}

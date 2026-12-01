@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-01 08:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 75
+    },
+    "outages": [
+        {
+            "latitude": 33.5366015796238,
+            "longitude": -112.1090582862435,
+            "boundary": "N BLACK CANYON  HWY TO N 19TH  AVE AND W ORANGEWOOD  AVE TO W MARYLAND  AVE",
+            "customers": 58,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 07:36 MST",
+            "etr": "2026-12-01 12:30 MST"
+        },
+        {
+            "latitude": 33.3362124108426,
+            "longitude": -112.211457407773,
+            "boundary": "S 75TH  AVE TO S 67TH  AVE AND W CARVER  LN TO W ESTRELLA  DR",
+            "customers": 1,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-01 07:59 MST",
+            "etr": "2026-12-01 09:58 MST"
+        },
+        {
+            "latitude": 33.422130208947,
+            "longitude": -111.70478273837,
+            "boundary": "N 56TH  ST TO N RECKER  RD AND E ADOBE  RD TO E MAIN  ST",
+            "customers": 7,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 08:01 MST",
+            "etr": "2026-12-01 10:00 MST"
+        },
+        {
+            "latitude": 33.5134178039564,
+            "longitude": -112.087622713419,
+            "boundary": "N 15TH  AVE TO N 7TH  AVE AND W MISSOURI  AVE TO W CAMELBACK  RD",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 08:06 MST",
+            "etr": "2026-12-01 12:30 MST"
+        },
+        {
+            "latitude": 33.3363272183515,
+            "longitude": -112.209217521545,
+            "boundary": "S LEWKAMKEE  RD TO S 67TH  AVE AND W CARVER  LN TO W ESTRELLA  DR",
+            "customers": 1,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-01 07:56 MST",
+            "etr": "2026-12-01 09:26 MST"
+        }
+    ]
+}
