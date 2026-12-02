@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 06:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 923
+    },
+    "outages": [
+        {
+            "latitude": 33.406949001055594,
+            "longitude": -111.59263487953,
+            "boundary": "S SIGNAL BUTTE  RD TO S MOUNTAIN  RD AND E APACHE  TRL TO E PUEBLO  AVE",
+            "customers": 9,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-02 00:26 MST",
+            "etr": "2026-12-02 09:00 MST"
+        },
+        {
+            "latitude": 33.5263495638512,
+            "longitude": -112.1542945648805,
+            "boundary": "N 47TH  AVE TO N 43RD  AVE AND W MARYLAND  AVE TO W BETHANY HOME  RD",
+            "customers": 7,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 05:35 MST",
+            "etr": "2026-12-02 07:34 MST"
+        },
+        {
+            "latitude": 33.4014672295572,
+            "longitude": -112.0317721765145,
+            "boundary": "S 23RD  AVE TO S HARDY  DR AND E CAMELBACK  RD TO E PECOS  RD",
+            "customers": 903,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 05:40 MST",
+            "etr": "2026-12-02 07:39 MST"
+        },
+        {
+            "latitude": 33.395274865333704,
+            "longitude": -111.5119783496,
+            "boundary": "S CORTEZ  RD TO S ARROYA  RD AND E 16TH  AVE TO E US HIGHWAY 60  ",
+            "customers": 2,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 23:40 MST",
+            "etr": "2026-12-02 09:00 MST"
+        },
+        {
+            "latitude": 33.154504371546395,
+            "longitude": -111.467525577203,
+            "boundary": "N ATTAWAY  RD TO N FELIX  RD AND E BELLA VISTA  RD TO W JUDD  RD",
+            "customers": 2,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 05:45 MST",
+            "etr": "2026-12-02 10:13 MST"
+        }
+    ]
+}
