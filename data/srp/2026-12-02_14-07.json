@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 14:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 2
+    },
+    "outages": [
+        {
+            "latitude": 33.4910553266145,
+            "longitude": -111.950222014042,
+            "boundary": "N 56TH  ST TO N 64TH  ST AND E CAMELBACK  RD TO E OSBORN  RD",
+            "customers": 2,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 13:00 MST",
+            "etr": "2026-12-02 16:30 MST"
+        }
+    ]
+}
