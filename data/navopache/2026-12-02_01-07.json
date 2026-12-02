@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-02 01:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1,
+        "total_customers": 45986
+    },
+    "outages": [
+        {
+            "latitude": 33.798451598078515,
+            "longitude": -109.94654138719125,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "3 - Reservation",
+            "start_time": "2026-12-02 00:54:55 MST",
+            "etr": null,
+            "incident_id": "536290"
+        }
+    ]
+}
