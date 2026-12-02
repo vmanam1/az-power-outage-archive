@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 08:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 3148
+    },
+    "outages": [
+        {
+            "latitude": 33.154504371546395,
+            "longitude": -111.467525577203,
+            "boundary": "N ATTAWAY  RD TO N FELIX  RD AND E BELLA VISTA  RD TO W JUDD  RD",
+            "customers": 2,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 05:45 MST",
+            "etr": "2026-12-02 10:13 MST"
+        },
+        {
+            "latitude": 33.27109351280335,
+            "longitude": -111.564473641282,
+            "boundary": "S 220TH  ST TO S GRAY WOLF  TRL AND E GATEWAY  FWY TO W CHANDLER HEIGHTS  RD",
+            "customers": 3103,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 07:23 MST",
+            "etr": "2026-12-02 09:22 MST"
+        },
+        {
+            "latitude": 33.48857623930365,
+            "longitude": -111.98125876912749,
+            "boundary": "N 44TH  ST TO N 48TH  ST AND E INDIAN SCHOOL  RD TO E THOMAS  RD",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 07:37 MST",
+            "etr": "2026-12-02 10:00 MST"
+        },
+        {
+            "latitude": 33.485175731718996,
+            "longitude": -111.947651502456,
+            "boundary": "N 60TH  ST TO N 64TH  ST AND E OSBORN  RD TO E THOMAS  RD",
+            "customers": 24,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 07:38 MST",
+            "etr": "2026-12-02 11:00 MST"
+        },
+        {
+            "latitude": 33.4754450336098,
+            "longitude": -111.952930115897,
+            "boundary": "N 56TH  ST TO N 64TH  ST AND E THOMAS  RD TO E OAK  ST",
+            "customers": 4,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-02 07:44 MST",
+            "etr": "2026-12-02 08:36 MST"
+        },
+        {
+            "latitude": 33.481766073687496,
+            "longitude": -112.189683953385,
+            "boundary": "N 63RD  AVE TO N 59TH  AVE AND W OSBORN  RD TO W ENCANTO  BLVD",
+            "customers": 12,
+            "cause": "Other outage cause",
+            "comments": "Electrical equipment has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-02 07:49 MST",
+            "etr": "2026-12-02 09:06 MST"
+        }
+    ]
+}
