@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 18:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 324
+    },
+    "outages": [
+        {
+            "latitude": 32.7055113688343,
+            "longitude": -114.55187916176243,
+            "city": "Yuma",
+            "boundary": "24th St to Palo Verde St and Avenue 3 East to Avenue 5 East",
+            "customers": 293,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-01 08:41:00 MST",
+            "etr": "2026-12-01 14:50:00 MST"
+        },
+        {
+            "latitude": 32.90474803513077,
+            "longitude": -111.74561244805523,
+            "city": "Casa Grande",
+            "boundary": "Racine Pl. to Judi Dr. and Casa Grande Ave. to Kadota Ave.",
+            "customers": 31,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-01 09:15:00 MST",
+            "etr": "2026-12-01 12:35:00 MST"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-01 18:07:24 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 24,
+        "map_last_refreshed": "Dec 1, 6:05 PM"
+    },
+    "outages": [
+        {
+            "latitude": 32.19250705272746,
+            "longitude": -110.84743572180948,
+            "boundary": {
+                "coordLatSW": "32.192500637566802",
+                "coordLngSW": "-110.84757292273301",
+                "coordLatNE": "32.192513467888098",
+                "coordLngNE": "-110.847298520886",
+                "coordLatCenter": "32.192505",
+                "coordLngCenter": "-110.847435"
+            },
+            "customers": 24,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-01 16:53 MST",
+            "etr": "2026-12-01 18:53 MST",
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-01 18:04 MST"
+        }
+    ]
+}
