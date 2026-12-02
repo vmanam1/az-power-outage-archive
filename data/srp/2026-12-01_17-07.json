@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-01 17:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 645
+    },
+    "outages": [
+        {
+            "latitude": 33.19589875269875,
+            "longitude": -111.57855089217949,
+            "boundary": "N GARY  RD TO N GANTZEL  RD AND W EMPIRE  RD TO W SKYLINE  DR",
+            "customers": 6,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 16:18 MST",
+            "etr": "2026-12-01 17:18 MST"
+        },
+        {
+            "latitude": 33.46012301171915,
+            "longitude": -111.979507575413,
+            "boundary": "N 44TH  ST TO N 52ND  ST AND E MCDOWELL  RD TO E VAN BUREN  ST",
+            "customers": 639,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-01 16:53 MST",
+            "etr": "2026-12-01 22:00 MST"
+        }
+    ]
+}

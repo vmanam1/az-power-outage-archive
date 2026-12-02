@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 17:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 103
+    },
+    "outages": [
+        {
+            "latitude": 34.876246410802715,
+            "longitude": -111.76284131414445,
+            "city": "Sedona",
+            "boundary": "Navahopi Rd. and Smith Rd.",
+            "customers": 6,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-01 07:32:00 MST",
+            "etr": "2026-12-01 11:30:00 MST"
+        },
+        {
+            "latitude": 33.52329458100508,
+            "longitude": -111.92532832941109,
+            "city": "Scottsdale",
+            "boundary": "Las Villas",
+            "customers": 8,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-01 07:44:00 MST",
+            "etr": "2026-12-01 11:20:00 MST"
+        },
+        {
+            "latitude": 32.7055113688343,
+            "longitude": -114.55187916176243,
+            "city": "Yuma",
+            "boundary": "County 8th St. to US 95 and Shannon Wy. to Avenue 5 East",
+            "customers": 58,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2026-12-01 08:41:00 MST",
+            "etr": "2026-12-01 12:05:00 MST"
+        },
+        {
+            "latitude": 32.90474803513077,
+            "longitude": -111.74561244805523,
+            "city": "Casa Grande",
+            "boundary": "Racine Pl. to Judi Dr. and Casa Grande Ave. to Kadota Ave.",
+            "customers": 31,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-01 09:15:00 MST",
+            "etr": "2026-12-01 12:35:00 MST"
+        }
+    ]
+}
