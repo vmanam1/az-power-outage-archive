@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 13:07:21 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 1441
+    },
+    "outages": [
+        {
+            "latitude": 33.405212566939,
+            "longitude": -111.58396049464551,
+            "boundary": "S MOUNTAIN  RD TO S DELAWARE  DR AND E BROADWAY  RD TO E PUEBLO  AVE",
+            "customers": 33,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 09:11 MST",
+            "etr": "2026-12-02 14:10 MST"
+        },
+        {
+            "latitude": 33.350392219267945,
+            "longitude": -112.082153173354,
+            "boundary": "S 23RD  AVE TO S 12TH  ST AND W SOUTH MOUNTAIN  AVE TO W CHANDLER  BLVD",
+            "customers": 1311,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 10:46 MST",
+            "etr": "2026-12-02 11:00 MST"
+        },
+        {
+            "latitude": 33.8027689971614,
+            "longitude": -111.23297913222001,
+            "boundary": "N HWY 188   TO EASTERN BOUNDS OF SERVICE TERRITORY AND NORTHERN BOUNDS OF SERVICE TERRITORY TO UNKNOWN",
+            "customers": 94,
+            "cause": "Other outage cause",
+            "comments": "Electrical equipment has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-02 12:32 MST",
+            "etr": "2026-12-02 13:55 MST"
+        },
+        {
+            "latitude": 33.8110659905888,
+            "longitude": -111.266361450247,
+            "boundary": "N HWY 188   TO UNKNOWN AND NORTHERN BOUNDS OF SERVICE TERRITORY TO HWY 188  ",
+            "customers": 1,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 12:34 MST",
+            "etr": "2026-12-02 13:55 MST"
+        },
+        {
+            "latitude": 33.4910553266145,
+            "longitude": -111.950222014042,
+            "boundary": "N 56TH  ST TO N 64TH  ST AND E CAMELBACK  RD TO E OSBORN  RD",
+            "customers": 2,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 13:00 MST",
+            "etr": "2026-12-02 14:14 MST"
+        }
+    ]
+}
