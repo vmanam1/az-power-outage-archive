@@ -1,0 +1,59 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-02 10:07:54 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 68,
+        "total_customers": 45986
+    },
+    "outages": [
+        {
+            "latitude": 34.3981428715173,
+            "longitude": -110.57881161685397,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "7 - Heber/Overgaard",
+            "start_time": "2026-12-02 08:01:54 MST",
+            "etr": null,
+            "incident_id": "536310"
+        },
+        {
+            "latitude": 33.9176739605961,
+            "longitude": -109.178320122411,
+            "customers": 17,
+            "cause": "UNKNOWN CAUSE",
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:05:26 MST",
+            "etr": null,
+            "incident_id": "536300"
+        },
+        {
+            "latitude": 33.81428338906348,
+            "longitude": -109.10378690327722,
+            "customers": 1,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:46:36 MST",
+            "etr": null,
+            "incident_id": "536303"
+        },
+        {
+            "latitude": 33.83092563001623,
+            "longitude": -109.10902408138435,
+            "customers": 49,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 07:19:05 MST",
+            "etr": null,
+            "incident_id": "536308"
+        }
+    ]
+}
