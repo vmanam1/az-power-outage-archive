@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 15:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 33.4910553266145,
+            "longitude": -111.950222014042,
+            "boundary": "N 56TH  ST TO N 64TH  ST AND E CAMELBACK  RD TO E OSBORN  RD",
+            "customers": 2,
+            "cause": "Other outage cause",
+            "comments": "An object has made contact with power lines in your area. SRP crews are working to restore power.",
+            "start_time": "2026-12-02 13:00 MST",
+            "etr": "2026-12-02 18:30 MST"
+        },
+        {
+            "latitude": 33.506414616598846,
+            "longitude": -111.929254642906,
+            "boundary": "N 68TH  ST TO N SCOTTSDALE  RD AND E CHAPARRAL  RD TO E CAMELBACK  RD",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 14:17 MST",
+            "etr": "2026-12-02 18:16 MST"
+        }
+    ]
+}
