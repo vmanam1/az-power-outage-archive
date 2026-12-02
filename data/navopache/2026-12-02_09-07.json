@@ -1,0 +1,81 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-02 09:07:34 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 74,
+        "total_customers": 45986
+    },
+    "outages": [
+        {
+            "latitude": 34.3981428715173,
+            "longitude": -110.57881161685397,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "7 - Heber/Overgaard",
+            "start_time": "2026-12-02 08:01:54 MST",
+            "etr": null,
+            "incident_id": "536310"
+        },
+        {
+            "latitude": 33.9176739605961,
+            "longitude": -109.178320122411,
+            "customers": 17,
+            "cause": "UNKNOWN CAUSE",
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:05:26 MST",
+            "etr": null,
+            "incident_id": "536300"
+        },
+        {
+            "latitude": 33.850936805864514,
+            "longitude": -109.16676778785559,
+            "customers": 5,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:14:31 MST",
+            "etr": null,
+            "incident_id": "536302"
+        },
+        {
+            "latitude": 33.81428338906348,
+            "longitude": -109.10378690327722,
+            "customers": 1,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:46:36 MST",
+            "etr": null,
+            "incident_id": "536303"
+        },
+        {
+            "latitude": 33.83092563001623,
+            "longitude": -109.10902408138435,
+            "customers": 49,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 07:19:05 MST",
+            "etr": null,
+            "incident_id": "536308"
+        },
+        {
+            "latitude": 34.28125118822992,
+            "longitude": -109.75696092960428,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": "There is currently no outage at this location. We tested the meter for power and we have good voltage. If your meter has a display then there is power to the meter. We recommend to check all your breakers, including the main disconnect out by the meter. Be sure you turn the main breaker all the way off & then back on. If that does not rectify the problem, you may need to contact an electrician as NEC does not provide a service for equipment on your side of the meter. Thank you",
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-02 07:43:55 MST",
+            "etr": null,
+            "incident_id": "536309"
+        }
+    ]
+}
