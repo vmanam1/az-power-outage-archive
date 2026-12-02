@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-01 19:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 303
+    },
+    "outages": [
+        {
+            "latitude": 32.62111110190562,
+            "longitude": -114.65921017374296,
+            "city": "Somerton",
+            "boundary": "South Avenue C to Cottonwood Dr and South Avenue D to Lemon Ave",
+            "customers": 303,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-01 11:40:00 MST",
+            "etr": "2026-12-01 15:00:00 MST"
+        }
+    ]
+}
