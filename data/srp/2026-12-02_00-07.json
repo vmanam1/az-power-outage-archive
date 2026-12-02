@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 00:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 5167
+    },
+    "outages": [
+        {
+            "latitude": 33.8110659905888,
+            "longitude": -111.266361450247,
+            "boundary": "N HWY 188   TO UNKNOWN AND NORTHERN BOUNDS OF SERVICE TERRITORY TO HWY 188  ",
+            "customers": 1,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 19:51 MST",
+            "etr": "2026-12-02 02:30 MST"
+        },
+        {
+            "latitude": 33.8027689971614,
+            "longitude": -111.23297913222001,
+            "boundary": "N HWY 188   TO EASTERN BOUNDS OF SERVICE TERRITORY AND NORTHERN BOUNDS OF SERVICE TERRITORY TO UNKNOWN",
+            "customers": 94,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 19:50 MST",
+            "etr": "2026-12-02 02:30 MST"
+        },
+        {
+            "latitude": 33.246355272182896,
+            "longitude": -111.8262286032045,
+            "boundary": "S HAMILTON  ST TO S ADAMS  AVE AND E APPLEBY  RD TO E BROOKS FARM  RD",
+            "customers": 3,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-01 23:29 MST",
+            "etr": "2026-12-02 01:21 MST"
+        },
+        {
+            "latitude": 33.4000824109147,
+            "longitude": -111.52186130503901,
+            "boundary": "S ROYAL PALM  RD TO S ARROYA  RD AND E TEPEE  ST TO E GERMANN  RD",
+            "customers": 1641,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-01 23:40 MST",
+            "etr": "2026-12-02 01:39 MST"
+        },
+        {
+            "latitude": 33.400776879462896,
+            "longitude": -111.5464851110455,
+            "boundary": "S IRONWOOD  DR TO S TOMAHAWK  RD AND E JUNCTION  ST TO W SUPERSTITION  FWY",
+            "customers": 2139,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-01 23:41 MST",
+            "etr": "2026-12-02 01:40 MST"
+        },
+        {
+            "latitude": 33.4884264945636,
+            "longitude": -112.200280075577,
+            "boundary": "N 75TH  AVE TO N 59TH  AVE AND W CAMPBELL  AVE TO W ENCANTO  BLVD",
+            "customers": 1289,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 00:04 MST",
+            "etr": "2026-12-02 02:03 MST"
+        }
+    ]
+}
