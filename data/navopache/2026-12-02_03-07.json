@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-02 03:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 111,
+        "total_customers": 45986
+    },
+    "outages": [
+        {
+            "latitude": 34.12433929498339,
+            "longitude": -109.9354202439723,
+            "customers": 109,
+            "cause": "WEATHER",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-02 02:06:36 MST",
+            "etr": null,
+            "incident_id": "536293"
+        },
+        {
+            "latitude": 34.1218480467114,
+            "longitude": -109.9359682162957,
+            "customers": 1,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-02 02:06:40 MST",
+            "etr": null,
+            "incident_id": "536294"
+        },
+        {
+            "latitude": 34.12190754006296,
+            "longitude": -109.9360939804355,
+            "customers": 1,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-02 02:34:24 MST",
+            "etr": null,
+            "incident_id": "536295"
+        }
+    ]
+}

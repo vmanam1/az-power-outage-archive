@@ -1,0 +1,81 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-02 03:07:24 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 106,
+        "total_customers": 58090
+    },
+    "outages": [
+        {
+            "latitude": 32.31378780818435,
+            "longitude": -111.25115569134681,
+            "customers": 1,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-11-19 07:40:44 MST",
+            "etr": "2026-11-19 12:00:00 MST",
+            "incident_id": "390417"
+        },
+        {
+            "latitude": 32.402782544716125,
+            "longitude": -111.08894690047076,
+            "customers": 98,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Thornydale",
+            "start_time": "2026-12-01 23:41:08 MST",
+            "etr": "2026-12-02 03:41:08 MST",
+            "incident_id": "390729"
+        },
+        {
+            "latitude": 32.42798987874866,
+            "longitude": -111.05882638899004,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Dove Mountain",
+            "start_time": "2026-12-01 17:31:01 MST",
+            "etr": "2026-12-01 21:31:01 MST",
+            "incident_id": "390720"
+        },
+        {
+            "latitude": 32.42378914546716,
+            "longitude": -111.05639195456973,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Dove Mountain",
+            "start_time": "2026-12-02 02:44:41 MST",
+            "etr": null,
+            "incident_id": "390731"
+        },
+        {
+            "latitude": 32.388636357096466,
+            "longitude": -111.07221128672529,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Thornydale",
+            "start_time": "2026-12-02 00:54:58 MST",
+            "etr": null,
+            "incident_id": "390730"
+        },
+        {
+            "latitude": 32.42479005996022,
+            "longitude": -111.06240168382134,
+            "customers": 4,
+            "cause": "30 MATERIAL OR EQUIPMENT FAULT",
+            "comments": "Planned outage",
+            "boundary": "Dove Mountain",
+            "start_time": "2026-12-01 19:06:03 MST",
+            "etr": null,
+            "incident_id": "390722"
+        }
+    ]
+}
