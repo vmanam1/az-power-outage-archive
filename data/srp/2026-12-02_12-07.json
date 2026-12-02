@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 12:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 1569
+    },
+    "outages": [
+        {
+            "latitude": 33.405212566939,
+            "longitude": -111.58396049464551,
+            "boundary": "S MOUNTAIN  RD TO S DELAWARE  DR AND E BROADWAY  RD TO E PUEBLO  AVE",
+            "customers": 33,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 09:11 MST",
+            "etr": "2026-12-02 14:10 MST"
+        },
+        {
+            "latitude": 33.350392219267945,
+            "longitude": -112.082153173354,
+            "boundary": "S 23RD  AVE TO S 12TH  ST AND W SOUTH MOUNTAIN  AVE TO W CHANDLER  BLVD",
+            "customers": 1311,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 10:46 MST",
+            "etr": "2026-12-02 11:00 MST"
+        },
+        {
+            "latitude": 33.435755344326495,
+            "longitude": -111.84034786306799,
+            "boundary": "N EXTENSION  RD TO N CENTER  ST AND W MCLELLAN  RD TO W RIO SALADO  PKWY",
+            "customers": 225,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 11:55 MST",
+            "etr": "2026-12-02 13:55 MST"
+        }
+    ]
+}
