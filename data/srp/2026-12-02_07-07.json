@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 07:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 2
+    },
+    "outages": [
+        {
+            "latitude": 33.154504371546395,
+            "longitude": -111.467525577203,
+            "boundary": "N ATTAWAY  RD TO N FELIX  RD AND E BELLA VISTA  RD TO W JUDD  RD",
+            "customers": 2,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 05:45 MST",
+            "etr": "2026-12-02 10:13 MST"
+        }
+    ]
+}

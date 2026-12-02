@@ -1,0 +1,59 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-02 07:07:04 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 24,
+        "total_customers": 45986
+    },
+    "outages": [
+        {
+            "latitude": 33.9176739605961,
+            "longitude": -109.178320122411,
+            "customers": 17,
+            "cause": "UNKNOWN CAUSE",
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:05:26 MST",
+            "etr": null,
+            "incident_id": "536300"
+        },
+        {
+            "latitude": 33.850936805864514,
+            "longitude": -109.16676778785559,
+            "customers": 5,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:14:31 MST",
+            "etr": null,
+            "incident_id": "536302"
+        },
+        {
+            "latitude": 33.81428338906348,
+            "longitude": -109.10378690327722,
+            "customers": 1,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 06:46:36 MST",
+            "etr": null,
+            "incident_id": "536303"
+        },
+        {
+            "latitude": 34.13194644357303,
+            "longitude": -109.94698156168053,
+            "customers": 1,
+            "cause": "WEATHER",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-02 05:33:17 MST",
+            "etr": null,
+            "incident_id": "536296"
+        }
+    ]
+}
