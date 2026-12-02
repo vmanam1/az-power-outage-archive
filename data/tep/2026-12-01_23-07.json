@@ -1,0 +1,57 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-01 23:07:54 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 43,
+        "map_last_refreshed": "Dec 1, 11:07 PM"
+    },
+    "outages": [
+        {
+            "latitude": 32.3682793536384,
+            "longitude": -111.0685638343438,
+            "boundary": {
+                "coordLatSW": "32.367810767044197",
+                "coordLngSW": "-111.069345981341",
+                "coordLatNE": "32.368873269683803",
+                "coordLngNE": "-111.067597883779",
+                "coordLatCenter": "32.36834",
+                "coordLngCenter": "-111.06847"
+            },
+            "customers": 42,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-01 22:01 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-01 23:00 MST"
+        },
+        {
+            "latitude": 32.4001044652984,
+            "longitude": -110.95568219685799,
+            "boundary": {
+                "coordLatSW": "32.400104465298398",
+                "coordLngSW": "-110.95568219685799",
+                "coordLatNE": "32.400104465298398",
+                "coordLngNE": "-110.95568219685799",
+                "coordLatCenter": "32.400105",
+                "coordLngCenter": "-110.95568"
+            },
+            "customers": 1,
+            "cause": "Equipment Damage - Weather",
+            "comments": "Restoration In Progress",
+            "start_time": "2026-12-01 21:09 MST",
+            "etr": "2026-12-01 23:27 MST",
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 1522,
+            "last_update": "2026-12-01 23:05 MST"
+        }
+    ]
+}

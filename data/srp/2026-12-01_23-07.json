@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-01 23:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 1941
+    },
+    "outages": [
+        {
+            "latitude": 33.8110659905888,
+            "longitude": -111.266361450247,
+            "boundary": "N HWY 188   TO UNKNOWN AND NORTHERN BOUNDS OF SERVICE TERRITORY TO HWY 188  ",
+            "customers": 1,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 19:51 MST",
+            "etr": "2026-12-02 02:30 MST"
+        },
+        {
+            "latitude": 33.8027689971614,
+            "longitude": -111.23297913222001,
+            "boundary": "N HWY 188   TO EASTERN BOUNDS OF SERVICE TERRITORY AND NORTHERN BOUNDS OF SERVICE TERRITORY TO UNKNOWN",
+            "customers": 94,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 19:50 MST",
+            "etr": "2026-12-02 02:30 MST"
+        },
+        {
+            "latitude": 33.52841947761185,
+            "longitude": -112.1562075130155,
+            "boundary": "N 51ST  AVE TO N 39TH  AVE AND W GLENDALE  AVE TO W MISSOURI  AVE",
+            "customers": 935,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 22:48 MST",
+            "etr": "2026-12-02 00:47 MST"
+        },
+        {
+            "latitude": 33.368225018207696,
+            "longitude": -111.96117865916449,
+            "boundary": "S 48TH  ST TO S KYRENE  RD AND W SUPERSTITION  FWY TO E MINERAL  RD",
+            "customers": 911,
+            "cause": "Other outage cause",
+            "comments": "Weather is affecting the electrical system in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-01 22:48 MST",
+            "etr": "2026-12-02 00:48 MST"
+        }
+    ]
+}
