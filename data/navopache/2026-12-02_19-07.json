@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-02 19:07:54 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 74,
+        "total_customers": 45986
+    },
+    "outages": [
+        {
+            "latitude": 34.13328487396897,
+            "longitude": -109.27611072425385,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 18:57:31 MST",
+            "etr": null,
+            "incident_id": "536331"
+        },
+        {
+            "latitude": 34.1126260711618,
+            "longitude": -109.93701026202542,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": "There is currently no outage at this location. We tested the meter for power and we have good voltage. If your meter has a display then there is power to the meter. We recommend to check all your breakers, including the main disconnect out by the meter. Be sure you turn the main breaker all the way off & then back on. If that does not rectify the problem, you may need to contact an electrician as NEC does not provide a service for equipment on your side of the meter. Thank you",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-02 14:33:47 MST",
+            "etr": null,
+            "incident_id": "536312"
+        },
+        {
+            "latitude": 33.95422338396603,
+            "longitude": -109.20473059176777,
+            "customers": 72,
+            "cause": "UNKNOWN CAUSE",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-02 17:56:47 MST",
+            "etr": null,
+            "incident_id": "536328"
+        }
+    ]
+}

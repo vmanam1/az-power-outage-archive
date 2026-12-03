@@ -1,0 +1,113 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-02 19:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 9,
+        "customers_affected": 249
+    },
+    "outages": [
+        {
+            "latitude": 32.911744999931784,
+            "longitude": -113.58230599958874,
+            "city": "Dateland",
+            "boundary": "County 15Th St To Interstate 8 And Palmas Rd To Agua Caliente Rd",
+            "customers": 19,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2026-12-01 13:50:00 MST",
+            "etr": "2026-12-04 11:00:00 MST"
+        },
+        {
+            "latitude": 33.37137455112987,
+            "longitude": -112.57920160426438,
+            "city": "Buckeye",
+            "boundary": "Roosevelt St and Monroe Ave",
+            "customers": 27,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2026-12-01 19:28:00 MST",
+            "etr": "2026-12-02 18:00:00 MST"
+        },
+        {
+            "latitude": 33.58821155814604,
+            "longitude": -111.83216053169578,
+            "city": "Scottsdale",
+            "boundary": "Via Linda and 115th St.",
+            "customers": 16,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-02 04:39:00 MST",
+            "etr": "2026-12-02 13:00:00 MST"
+        },
+        {
+            "latitude": 33.361891417781656,
+            "longitude": -112.54713565988608,
+            "city": "Buckeye",
+            "boundary": "Beloat Rd. and Piedmont Rd.",
+            "customers": 6,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2026-12-01 18:19:00 MST",
+            "etr": "2026-12-02 15:00:00 MST"
+        },
+        {
+            "latitude": 33.58548343012989,
+            "longitude": -112.22138612993771,
+            "city": "Peoria",
+            "boundary": "Desert Cove Ave. to Mercer Ln and 75th Dr. to 75th Ave.",
+            "customers": 6,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-02 03:46:00 MST",
+            "etr": "2026-12-02 13:45:00 MST"
+        },
+        {
+            "latitude": 33.63610935080673,
+            "longitude": -112.01837043844513,
+            "city": "Phoenix",
+            "boundary": "Kings Ave to Grandview Rd. and 29th Pl. to 29th Way",
+            "customers": 13,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-02 06:00:00 MST",
+            "etr": "2026-12-02 13:00:00 MST"
+        },
+        {
+            "latitude": 33.806595557301875,
+            "longitude": -111.93605482475786,
+            "city": "Carefree",
+            "boundary": "Secluded Ln. to El Sendero Rd. and 66th Pl. to Ridgeway Dr.",
+            "customers": 15,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-02 10:05:00 MST",
+            "etr": "2026-12-02 12:40:00 MST"
+        },
+        {
+            "latitude": 32.626880452945905,
+            "longitude": -114.55173046004018,
+            "city": "Yuma",
+            "boundary": "County 14th St. to County 14 1/2 St. and Avenue 4E to Avenue 5E",
+            "customers": 5,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2026-12-02 10:27:00 MST",
+            "etr": "2026-12-02 18:00:00 MST"
+        },
+        {
+            "latitude": 34.62108470036448,
+            "longitude": -111.83422630021808,
+            "city": "Rimrock",
+            "boundary": "Beaver Creek Road To Arena Del Loma And Beech Boulevard To Marcos De Niza Trail",
+            "customers": 142,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-02 10:48:00 MST",
+            "etr": "2026-12-02 14:00:00 MST"
+        }
+    ]
+}
