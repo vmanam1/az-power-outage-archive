@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-03 11:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 24
+    },
+    "outages": [
+        {
+            "latitude": 33.4653572438656,
+            "longitude": -111.5853307682315,
+            "boundary": "N CRISMON  RD TO N MERIDIAN  RD AND UNKNOWN TO E HERMOSA VISTA  DR",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 08:41 MST",
+            "etr": "2026-12-03 14:39 MST"
+        },
+        {
+            "latitude": 33.424904971062745,
+            "longitude": -111.5920370657505,
+            "boundary": "N SIGNAL BUTTE  RD TO N MERIDIAN  RD AND E ADOBE  RD TO E APACHE  TRL",
+            "customers": 19,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 09:01 MST",
+            "etr": "2026-12-03 12:54 MST"
+        },
+        {
+            "latitude": 33.3395693497313,
+            "longitude": -111.932210547792,
+            "boundary": "S MILL  AVE TO S RURAL  RD AND E CARVER  RD TO E WARNER  RD",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-03 01:45 MST",
+            "etr": "2026-12-03 12:00 MST"
+        }
+    ]
+}
