@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-03 09:07:25 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 8,
+        "total_customers": 58099
+    },
+    "outages": [
+        {
+            "latitude": 32.31378780818435,
+            "longitude": -111.25115569134681,
+            "customers": 1,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-11-19 07:40:44 MST",
+            "etr": "2026-11-19 12:00:00 MST",
+            "incident_id": "390417"
+        },
+        {
+            "latitude": 32.131816076530114,
+            "longitude": -111.07204958997413,
+            "customers": 2,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Valencia",
+            "start_time": "2026-12-03 09:04:11 MST",
+            "etr": null,
+            "incident_id": "390748"
+        },
+        {
+            "latitude": 32.317560934162465,
+            "longitude": -111.19254960220269,
+            "customers": 3,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-12-03 08:30:00 MST",
+            "etr": "2026-12-03 11:30:00 MST",
+            "incident_id": "390743"
+        },
+        {
+            "latitude": 32.341114743639004,
+            "longitude": -111.2514970511548,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Avra Valley South",
+            "start_time": "2026-12-03 09:02:55 MST",
+            "etr": null,
+            "incident_id": "390746"
+        },
+        {
+            "latitude": 32.339498129543685,
+            "longitude": -111.21082133508423,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Picture Rocks",
+            "start_time": "2026-12-03 08:57:44 MST",
+            "etr": null,
+            "incident_id": "390745"
+        }
+    ]
+}
