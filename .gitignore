@@ -12,3 +12,9 @@ __pycache__/
 .DS_Store
 # Generated static site data (scripts/build_static.py); never commit
 build/
+
+# Analysis (analysis/): local environment, OSM extract, rebuildable intermediates
+analysis/.venv/
+analysis/osm/
+analysis/derived/*.parquet
+.ipynb_checkpoints/
