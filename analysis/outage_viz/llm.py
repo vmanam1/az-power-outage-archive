@@ -30,7 +30,7 @@ def _get_client():
         from openai import OpenAI
 
         _client = OpenAI(base_url=os.environ["ASU_LLM_BASE_URL"], api_key=os.environ["ASU_LLM_API_KEY"],
-                         timeout=120)
+                         timeout=600, max_retries=1)
     return _client
 
 
@@ -43,7 +43,7 @@ def _extract_json(text):
     return json.loads(text[start:end + 1])
 
 
-def chat_json(system, user, retries=3):
+def chat_json(system, user, retries=3, reasoning_effort=None):
     """Send one request and return the parsed JSON object from the reply."""
     global _json_mode
     last_error = None
@@ -53,6 +53,8 @@ def chat_json(system, user, retries=3):
             temperature=0,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
         )
+        if reasoning_effort:
+            kwargs["reasoning_effort"] = reasoning_effort
         if _json_mode:
             kwargs["response_format"] = {"type": "json_object"}
         try:
