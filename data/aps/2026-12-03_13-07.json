@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-03 13:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 45
+    },
+    "outages": [
+        {
+            "latitude": 32.911744999931784,
+            "longitude": -113.58230599958874,
+            "city": "Dateland",
+            "boundary": "County 15Th St To Interstate 8 And Palmas Rd To Agua Caliente Rd",
+            "customers": 19,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-01 13:50:00 MST",
+            "etr": "2026-12-04 11:00:00 MST"
+        },
+        {
+            "latitude": 33.66848570781934,
+            "longitude": -114.23248029866461,
+            "city": "Quartzsite",
+            "boundary": "Quail Trail St. to Cowell St. and Kofa Ave. to Snowbird Ln.",
+            "customers": 26,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-03 02:05:00 MST",
+            "etr": "2026-12-03 10:00:00 MST"
+        }
+    ]
+}
