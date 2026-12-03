@@ -20,6 +20,11 @@ Output (all JSON, written into --out):
     latest.json      the newest snapshot of each provider (the default view)
     months/YYYY-MM.json  every snapshot scraped in that month, with its
                      normalized outages
+    public-summary.json  aggregate numbers for the public landing page (live
+                     counts, 90-day trend, outage length and size shares).
+                     The only file the site serves without the dashboard
+                     password, so it holds totals across all utilities and
+                     never names a utility.
 
 Records are normalized with the dashboard's own code (dashboard/), so the
 derived "≈" regions, the Arizona-only filter and the data-quality counts are
@@ -32,8 +37,10 @@ import argparse
 import json
 import os
 import sys
+import statistics
 import tempfile
 from collections import defaultdict
+from datetime import datetime, timedelta
 
 if not __package__:
     # Allow `python path/to/build_static.py` from the repo root as well as
@@ -41,8 +48,17 @@ if not __package__:
     sys.path.insert(0, os.getcwd())
 
 from dashboard.archive_reader import archive_fingerprint, scan_archive  # noqa: E402
+from dashboard.filters import get_outage_key  # noqa: E402
 
 FORMAT_VERSION = 1
+
+# Public landing-page summary (public-summary.json).
+LIVE_WINDOW = timedelta(hours=2)   # a utility counts as reporting if its newest
+                                   # snapshot is this close to the newest overall
+RECENT_DAYS = 30                   # "last 30 days" numbers
+TREND_DAYS = 90                    # daily trend and the length/size shares
+SIZE_BINS = (10, 100, 1000)        # customers: <10, 10-99, 100-999, 1000+
+DURATION_BINS = (1, 4)             # hours: <1, 1-4, 4+
 
 
 def dumps(obj):
@@ -130,6 +146,106 @@ def build_metadata(snapshots, stats):
     }
 
 
+def _parse_time(value):
+    """'2026-07-02 14:36:33 MST' -> naive datetime (the archive is all MST)."""
+    try:
+        return datetime.strptime(str(value)[:19], "%Y-%m-%d %H:%M:%S")
+    except (TypeError, ValueError):
+        return None
+
+
+def _bin(value, edges):
+    for i, edge in enumerate(edges):
+        if value < edge:
+            return i
+    return len(edges)
+
+
+def build_public_summary(snapshots):
+    """Totals across all utilities for the public landing page.
+
+    Outages are deduplicated with the dashboard's own key (get_outage_key), so
+    "outages" means what the dashboard's "Unique Outages" mode counts. An
+    outage's length is from its reported start to its last hourly sighting
+    plus half an hour, so it is approximate and outages that start and end
+    between two hourly checks are never seen. The trend and the shares use
+    whole days ending the day before the newest snapshot, which keeps
+    partial days and collection start dates out of them.
+    """
+    newest = None
+    newest_label = None
+    latest_by_provider = {}
+    seen = {}  # outage key -> [first_seen, last_seen, start, max_customers]
+    for snap in snapshots:
+        t = _parse_time(snap.get("scraped_at"))
+        if t is None:
+            continue
+        if newest is None or t > newest:
+            newest, newest_label = t, snap["scraped_at"]
+        prev = latest_by_provider.get(snap["provider"])
+        if prev is None or t >= prev[0]:
+            latest_by_provider[snap["provider"]] = (t, snap)
+        for out in snap["outages"]:
+            key = get_outage_key(out)
+            customers = out.get("customers") or 0
+            rec = seen.get(key)
+            if rec is None:
+                start = _parse_time(out.get("start_time")) or t
+                seen[key] = [t, t, start, customers]
+            else:
+                rec[1] = t
+                rec[3] = max(rec[3], customers)
+    if newest is None:
+        return None
+
+    live = [snap for t, snap in latest_by_provider.values() if newest - t <= LIVE_WINDOW]
+    active = {get_outage_key(o) for snap in live for o in snap["outages"]}
+
+    def hours(rec):
+        return (rec[1] + timedelta(minutes=30) - rec[2]).total_seconds() / 3600
+
+    recent_cutoff = newest - timedelta(days=RECENT_DAYS)
+    recent = [rec for rec in seen.values() if rec[1] > recent_cutoff]
+    recent_hours = [
+        h for key, rec in seen.items()
+        if rec[1] > recent_cutoff and key not in active
+        for h in [hours(rec)] if h > 0
+    ]
+
+    end = newest.date() - timedelta(days=1)
+    start = end - timedelta(days=TREND_DAYS - 1)
+    daily = [0] * TREND_DAYS
+    duration = [0] * (len(DURATION_BINS) + 1)
+    size = [0] * (len(SIZE_BINS) + 1)
+    for key, rec in seen.items():
+        day = rec[2].date()
+        if not start <= day <= end:
+            continue
+        daily[(day - start).days] += 1
+        size[_bin(rec[3], SIZE_BINS)] += 1
+        if key not in active:
+            h = hours(rec)
+            if h > 0:
+                duration[_bin(h, DURATION_BINS)] += 1
+
+    return {
+        "v": FORMAT_VERSION,
+        "as_of": newest_label,
+        "utilities_reporting": len(live),
+        "now": {
+            "outages": sum(len(snap["outages"]) for snap in live),
+            "customers": sum(o.get("customers") or 0 for snap in live for o in snap["outages"]),
+        },
+        "last_30_days": {
+            "outages": len(recent),
+            "median_hours": round(statistics.median(recent_hours), 2) if recent_hours else None,
+        },
+        "trend": {"start": start.isoformat(), "end": end.isoformat(), "daily": daily},
+        "duration": {"edges_hours": list(DURATION_BINS), "counts": duration},
+        "size": {"edges_customers": list(SIZE_BINS), "counts": size},
+    }
+
+
 def build(data_dir, out_dir):
     if not os.path.isdir(data_dir):
         raise SystemExit(f"data directory not found: {data_dir}")
@@ -199,6 +315,7 @@ def build(data_dir, out_dir):
         "snapshots": [latest[p] for p in providers],
     })
     put("metadata.json", build_metadata(snapshots, stats))
+    put("public-summary.json", build_public_summary(snapshots))
     # Written last: a status change tells open pages to reload, so everything
     # it points at must already be in place.
     put("status.json", {
