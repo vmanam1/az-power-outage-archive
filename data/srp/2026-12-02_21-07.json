@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-02 21:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 1017
+    },
+    "outages": [
+        {
+            "latitude": 33.62416550708945,
+            "longitude": -112.2243959771865,
+            "boundary": "N AGUA FRIA  FWY TO N 67TH  AVE AND W BELL  RD TO W THUNDERBIRD  RD",
+            "customers": 1001,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-02 18:49 MST",
+            "etr": "2026-12-02 23:59 MST"
+        },
+        {
+            "latitude": 33.45649418235775,
+            "longitude": -112.182513866637,
+            "boundary": "N SOUTH MOUNTAIN  FWY TO N 55TH  AVE AND W ROOSEVELT  ST TO W VAN BUREN  ST",
+            "customers": 16,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-02 20:28 MST",
+            "etr": "2026-12-02 22:25 MST"
+        }
+    ]
+}
