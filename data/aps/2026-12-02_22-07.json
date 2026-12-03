@@ -1,0 +1,69 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-02 22:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 209
+    },
+    "outages": [
+        {
+            "latitude": 32.911744999931784,
+            "longitude": -113.58230599958874,
+            "city": "Dateland",
+            "boundary": "County 15Th St To Interstate 8 And Palmas Rd To Agua Caliente Rd",
+            "customers": 19,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-01 13:50:00 MST",
+            "etr": "2026-12-04 15:00:00 MST"
+        },
+        {
+            "latitude": 33.37137455112987,
+            "longitude": -112.57920160426438,
+            "city": "Buckeye",
+            "boundary": "Roosevelt St and Monroe Ave",
+            "customers": 27,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-01 19:28:00 MST",
+            "etr": "2026-12-02 18:00:00 MST"
+        },
+        {
+            "latitude": 33.361891417781656,
+            "longitude": -112.54713565988608,
+            "city": "Buckeye",
+            "boundary": "Beloat Rd. and Piedmont Rd.",
+            "customers": 6,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-01 18:19:00 MST",
+            "etr": "2026-12-02 15:50:00 MST"
+        },
+        {
+            "latitude": 34.62108470036448,
+            "longitude": -111.83422630021808,
+            "city": "Rimrock",
+            "boundary": "Beaver Creek Road To Arena Del Loma And Beech Boulevard To Marcos De Niza Trail",
+            "customers": 141,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-02 10:48:00 MST",
+            "etr": "2026-12-02 19:00:00 MST"
+        },
+        {
+            "latitude": 33.48881620305768,
+            "longitude": -112.09188555733115,
+            "city": "Phoenix",
+            "boundary": "Mitchell Dr to Osborn Rd and 16th Ave to 15th Ave",
+            "customers": 16,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-02 14:55:00 MST",
+            "etr": "2026-12-02 18:55:00 MST"
+        }
+    ]
+}
