@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-03 12:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 1205
+    },
+    "outages": [
+        {
+            "latitude": 33.4653572438656,
+            "longitude": -111.5853307682315,
+            "boundary": "N CRISMON  RD TO N MERIDIAN  RD AND UNKNOWN TO E HERMOSA VISTA  DR",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 08:41 MST",
+            "etr": "2026-12-03 14:39 MST"
+        },
+        {
+            "latitude": 33.424904971062745,
+            "longitude": -111.5920370657505,
+            "boundary": "N SIGNAL BUTTE  RD TO N MERIDIAN  RD AND E ADOBE  RD TO E APACHE  TRL",
+            "customers": 19,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 09:01 MST",
+            "etr": "2026-12-03 12:54 MST"
+        },
+        {
+            "latitude": 33.378900665660794,
+            "longitude": -112.061072251157,
+            "boundary": "S 7TH  AVE TO S 20TH  ST AND E SOUTHERN  AVE TO E DOBBINS  RD",
+            "customers": 1182,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-03 11:16 MST",
+            "etr": "2026-12-03 13:13 MST"
+        }
+    ]
+}
