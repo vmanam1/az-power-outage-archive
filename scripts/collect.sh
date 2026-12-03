@@ -53,6 +53,25 @@ else
     fi
 fi
 
+# Publish static dashboard data to the public website (DreamHost).
+# Runs whether or not a provider failed (ED3 currently fails every run), so
+# the site always reflects whatever the archive holds. A build or upload
+# failure marks the run unhealthy for the dead-man's-switch ping, but never
+# blocks collection or the GitHub push above.
+if [ -n "${PUBLISH_TARGET:-}" ]; then
+    if "$PYTHON" -m scripts.build_static --data data --out build/site-data; then
+        if ! rsync -az --delete --delay-updates --timeout=120 \
+            -e "ssh -i ${PUBLISH_SSH_KEY} -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20" \
+            build/site-data/ "${PUBLISH_TARGET}"; then
+            echo "WARNING: upload to the website failed."
+            run_ok=0
+        fi
+    else
+        echo "WARNING: static site build failed."
+        run_ok=0
+    fi
+fi
+
 # Dead-man's-switch ping (healthchecks.io). Signals that the collector RAN and
 # stored/pushed data, independent of whether an individual provider (e.g.
 # navopache) was down -- so a MISSED ping means a genuine collector problem

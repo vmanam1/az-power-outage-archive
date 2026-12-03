@@ -10,3 +10,5 @@ __pycache__/
 *.log
 
 .DS_Store
+# Generated static site data (scripts/build_static.py); never commit
+build/
