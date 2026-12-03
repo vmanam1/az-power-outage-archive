@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-03 03:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 54
+    },
+    "outages": [
+        {
+            "latitude": 33.36852644820945,
+            "longitude": -111.688216280704,
+            "boundary": "N ROADRUNNER  DR TO S SOSSAMAN  RD AND E MADERO  AVE TO E GUADALUPE  RD",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 02:17 MST",
+            "etr": "2026-12-03 06:00 MST"
+        },
+        {
+            "latitude": 33.6169064644145,
+            "longitude": -112.22382875466451,
+            "boundary": "N 79TH  AVE TO N 75TH  AVE AND W GREENWAY  RD TO W THUNDERBIRD  RD",
+            "customers": 3,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-02 18:49 MST",
+            "etr": "2026-12-03 05:59 MST"
+        },
+        {
+            "latitude": 33.338313726905554,
+            "longitude": -111.9305512665315,
+            "boundary": "S MILL  AVE TO S LAKESHORE  DR AND E ELLIOT  RD TO E KNOX  RD",
+            "customers": 48,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-03 01:45 MST",
+            "etr": "2026-12-03 03:51 MST"
+        }
+    ]
+}
