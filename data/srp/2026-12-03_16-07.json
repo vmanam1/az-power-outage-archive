@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-03 16:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 3
+    },
+    "outages": [
+        {
+            "latitude": 33.4670811406221,
+            "longitude": -111.63516713002099,
+            "boundary": "N 88TH  ST TO N USERY PASS  RD AND E QUENTON  ST TO E MCDOWELL  RD",
+            "customers": 3,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-03 13:04 MST",
+            "etr": "2026-12-03 21:03 MST"
+        }
+    ]
+}
