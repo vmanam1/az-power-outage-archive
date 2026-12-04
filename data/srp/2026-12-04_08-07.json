@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-04 08:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 4
+    },
+    "outages": [
+        {
+            "latitude": 33.3363974906495,
+            "longitude": -111.967276525429,
+            "boundary": "S MARICOPA  FWY TO S PRIEST  DR AND W ELLIOT  RD TO W KNOX  RD",
+            "customers": 2,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-04 03:25 MST",
+            "etr": "2026-12-04 12:00 MST"
+        },
+        {
+            "latitude": 33.256410228712156,
+            "longitude": -111.72569441153,
+            "boundary": "S GREENFIELD  RD TO S HIGLEY  RD AND E QUEEN CREEK  RD TO E OCOTILLO  RD",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-04 08:04 MST",
+            "etr": "2026-12-04 10:03 MST"
+        }
+    ]
+}
