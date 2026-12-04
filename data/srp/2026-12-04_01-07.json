@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-04 01:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 20
+    },
+    "outages": [
+        {
+            "latitude": 33.3940943190102,
+            "longitude": -111.925325977041,
+            "boundary": "S COLLEGE  AVE TO S DORSEY  LN AND E ALAMEDA  DR TO E SUPERSTITION  FWY",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 19:50 MST",
+            "etr": "2026-12-04 04:30 MST"
+        },
+        {
+            "latitude": 33.3280836793201,
+            "longitude": -111.88287521976949,
+            "boundary": "N PRICE  FWY TO N DOBSON  RD AND W WARNER  RD TO W RAY  RD",
+            "customers": 16,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-04 00:22 MST",
+            "etr": "2026-12-04 02:24 MST"
+        },
+        {
+            "latitude": 33.581950287928905,
+            "longitude": -111.7152088993175,
+            "boundary": "N 144TH  ST TO N BEELINE  HWY AND E JOMAX  RD TO E SHEA  BLVD",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-04 01:04 MST",
+            "etr": "2026-12-04 04:54 MST"
+        },
+        {
+            "latitude": 33.3266809281132,
+            "longitude": -111.842221814244,
+            "boundary": "N HARTFORD  ST TO N HAMILTON  ST AND W WARNER  RD TO W RAY  RD",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-03 17:49 MST",
+            "etr": "2026-12-04 03:30 MST"
+        }
+    ]
+}
