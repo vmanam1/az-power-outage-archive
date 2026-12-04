@@ -53,7 +53,7 @@ Three ideas to hold onto:
 | `ues` | UniSource Energy Services | Same backend as TEP |
 | `ssvec` | Sulphur Springs Valley Electric Coop | ArcGIS REST API (JSON) |
 | `trico` | Trico Electric Cooperative | NISC hosted outage map (JSON) |
-| `ed3` | Electrical District No. 3 | XML service |
+| `ed3` | Electrical District No. 3 | NISC hosted outage map (JSON) |
 | `mohave` | Mohave Electric Cooperative | NISC hosted outage map (JSON) |
 | `navopache` | Navopache Electric Cooperative | NISC hosted outage map (JSON) |
 | `dixie` | Dixie Power (AZ Strip corner; UT filtered) | NISC hosted outage map (JSON) |

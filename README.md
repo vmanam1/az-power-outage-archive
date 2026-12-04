@@ -17,7 +17,7 @@ Every hour a collector — a Raspberry Pi running on a systemd timer — polls e
 | `ues` | UniSource Energy Services | [UES Electric Outage Map](https://www.uesaz.com/electric-outage-map/) | Map feed API (shares TEP's backend) |
 | `ssvec` | Sulphur Springs Valley Electric Cooperative | [SSVEC Outage Center](https://www.ssvec.org/outage/) | ArcGIS REST API |
 | `trico` | Trico Electric Cooperative | [Trico Outage Map](https://trico.outagemap.coop/) | NISC hosted outage map (JSON) |
-| `ed3` | Electrical District No. 3 | [ED3 Outage Map](https://ww3.ed3online.org/OMSWebMap/OMSWebMap.htm) | XML service |
+| `ed3` | Electrical District No. 3 | [ED3 Outage Map](https://ed3online.outagemap.coop/) | NISC hosted outage map (JSON) |
 | `mohave` | Mohave Electric Cooperative | [Mohave Outage Map](https://mohaveelectric.outagemap.coop/) | NISC hosted outage map (JSON) |
 | `navopache` | Navopache Electric Cooperative | [Navopache Outage Map](https://navopache.outagemap.coop/) | NISC hosted outage map (JSON) |
 | `dixie` | Dixie Power | [Dixie Outage Map](https://dixiepower.outagemap.coop/) | NISC hosted outage map (JSON) — AZ Strip corner (Beaver Dam/Littlefield); UT records filtered |
