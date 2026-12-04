@@ -60,6 +60,10 @@ def _legend_html(breaks, title):
     )
 
 
+ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/"
+ESRI_ATTR = "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"
+
+
 def interactive_map(table, causes=None, outages=None, path=OUTPUTS / "outage_map.html"):
     """Hexagon map with a radio choice of All / Planned / Unplanned.
 
@@ -76,8 +80,16 @@ def interactive_map(table, causes=None, outages=None, path=OUTPUTS / "outage_map
     hexes = hexgrid.to_geodataframe(table)
     hexes["causes"] = hexes["cell"].map(causes).fillna("") if causes is not None else ""
 
-    fmap = folium.Map(location=[33.6, -111.9], zoom_start=8, tiles="OpenStreetMap",
+    # Esri's canvas tiles load from a file opened straight off disk. OpenStreetMap's
+    # own tile servers refuse such requests (no Referer header) with a 403.
+    fmap = folium.Map(location=[33.6, -111.9], zoom_start=8, tiles=None,
                       prefer_canvas=True, control_scale=True)
+    folium.TileLayer(ESRI + "World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", attr=ESRI_ATTR,
+                     name="Basemap", control=False, max_zoom=16).add_to(fmap)
+    # Place and road names sit in their own pane so they stay readable above the hexagons.
+    folium.map.CustomPane("labels", z_index=450, pointer_events=False).add_to(fmap)
+    folium.TileLayer(ESRI + "World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", attr=ESRI_ATTR,
+                     name="Labels", control=False, max_zoom=16, pane="labels").add_to(fmap)
     groups = []
     for key, title in LAYERS.items():
         value = hexes[f"{key}_customer_hours"]
