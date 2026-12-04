@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-04 16:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 76
+    },
+    "outages": [
+        {
+            "latitude": 33.63356016124788,
+            "longitude": -112.06761957407207,
+            "city": "Phoenix",
+            "boundary": "Greenway Pkwy. to Paradise Ln. and 2nd St. to 7th St.",
+            "customers": 76,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-04 07:55:00 MST",
+            "etr": "2026-12-04 11:00:00 MST"
+        }
+    ]
+}
