@@ -38,7 +38,7 @@ def run(use_llm=True, boundary_limit=None, make_maps=True, progress=True):
 
     shares = hexgrid.outage_cells(mapped)
     tables = hexgrid.aggregate(mapped, shares)
-    causes = hexgrid.top_causes(mapped, shares)
+    causes = {res: hexgrid.top_causes(mapped, shares, res=res) for res in maps.SIZES}
 
     save(geo, tables)
     result = {"observations": obs, "snapshots": snapshots, "outages": geo, "mapped": mapped,

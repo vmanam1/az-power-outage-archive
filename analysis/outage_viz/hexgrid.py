@@ -78,9 +78,11 @@ def to_geodataframe(table):
     return gpd.GeoDataFrame(table.reset_index(), geometry=polys, crs=4326)
 
 
-def top_causes(outages, shares, n=3):
-    """Most common causes per resolution-8 cell, by customer-hours, for tooltips."""
+def top_causes(outages, shares, n=3, res=DISPLAY_RES[0]):
+    """Most common causes per cell at the given resolution, by customer-hours, for tooltips."""
     long = shares.join(outages[["customer_hours", "cause_last"]], on="outage_id")
+    if res != DISPLAY_RES[0]:
+        long["cell"] = long["cell"].map(lambda c: h3.cell_to_parent(c, res))
     long["customer_hours"] *= long["share"]
     long["cause_last"] = long["cause_last"].fillna("not stated")
     ranked = (long.groupby(["cell", "cause_last"])["customer_hours"].sum()
