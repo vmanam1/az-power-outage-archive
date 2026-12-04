@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-04 13:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 4,
+        "total_customers": 45982
+    },
+    "outages": [
+        {
+            "latitude": 34.14484654297067,
+            "longitude": -109.29342125978125,
+            "customers": 2,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-04 12:08:36 MST",
+            "etr": null,
+            "incident_id": "536353"
+        },
+        {
+            "latitude": 34.158079180316,
+            "longitude": -109.29128326940476,
+            "customers": 2,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-04 12:08:36 MST",
+            "etr": null,
+            "incident_id": "536355"
+        }
+    ]
+}
