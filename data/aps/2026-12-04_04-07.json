@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-04 04:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 41
+    },
+    "outages": [
+        {
+            "latitude": 32.911744999931784,
+            "longitude": -113.58230599958874,
+            "city": "Dateland",
+            "boundary": "County 15Th St To Interstate 8 And Palmas Rd To Agua Caliente Rd",
+            "customers": 17,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-01 13:50:00 MST",
+            "etr": "2026-12-04 11:00:00 MST"
+        },
+        {
+            "latitude": 33.62109625079113,
+            "longitude": -112.19890480270412,
+            "city": "Glendale",
+            "boundary": "Port Royale Ln. to 64th Ave. and Port Au Prince Ln.",
+            "customers": 24,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-03 19:16:00 MST",
+            "etr": "2026-12-03 21:40:00 MST"
+        }
+    ]
+}
