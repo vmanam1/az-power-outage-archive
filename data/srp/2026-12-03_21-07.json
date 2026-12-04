@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-03 21:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 33.3266809281132,
+            "longitude": -111.842221814244,
+            "boundary": "N HARTFORD  ST TO N HAMILTON  ST AND W WARNER  RD TO W RAY  RD",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-03 17:49 MST",
+            "etr": "2026-12-03 23:30 MST"
+        },
+        {
+            "latitude": 33.3940943190102,
+            "longitude": -111.925325977041,
+            "boundary": "S COLLEGE  AVE TO S DORSEY  LN AND E ALAMEDA  DR TO E SUPERSTITION  FWY",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-03 19:50 MST",
+            "etr": "2026-12-04 04:30 MST"
+        },
+        {
+            "latitude": 33.4670811406221,
+            "longitude": -111.63516713002099,
+            "boundary": "N 88TH  ST TO N USERY PASS  RD AND E QUENTON  ST TO E MCDOWELL  RD",
+            "customers": 3,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-03 13:04 MST",
+            "etr": "2026-12-03 23:03 MST"
+        }
+    ]
+}
