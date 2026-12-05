@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-05 12:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 775
+    },
+    "outages": [
+        {
+            "latitude": 33.4299820893563,
+            "longitude": -112.143101324351,
+            "boundary": "S 43RD  AVE TO S 35TH  AVE AND W BUCKEYE  RD TO W LOWER BUCKEYE  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-05 08:02 MST",
+            "etr": "2026-12-05 17:00 MST"
+        },
+        {
+            "latitude": 33.1965579476587,
+            "longitude": -111.52880788744795,
+            "boundary": "N GANTZEL  RD TO N QUAIL RUN  LN AND E STAGECOACH PASS  AVE TO E ROBERTS  RD",
+            "customers": 744,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 09:30 MST",
+            "etr": "2026-12-05 11:23 MST"
+        },
+        {
+            "latitude": 33.21578047074544,
+            "longitude": -111.881498135467,
+            "boundary": "S PRICE  RD TO S DOBSON  RD AND W CHANDLER HEIGHTS  RD TO E HUNT  HWY",
+            "customers": 30,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 11:56 MST",
+            "etr": "2026-12-05 13:53 MST"
+        }
+    ]
+}
