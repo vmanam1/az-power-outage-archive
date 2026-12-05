@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-05 15:07:28 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 20
+    },
+    "outages": [
+        {
+            "latitude": 35.23918177227264,
+            "longitude": -112.04059900580889,
+            "city": "Williams",
+            "boundary": "Jolly Rogue Ln to Long Bow Dr and Little John Rd to Friar Tuck Trail",
+            "customers": 20,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-05 06:34:00 MST",
+            "etr": "2026-12-05 11:00:00 MST"
+        }
+    ]
+}
