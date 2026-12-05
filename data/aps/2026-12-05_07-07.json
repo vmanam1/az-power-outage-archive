@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-05 07:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 46
+    },
+    "outages": [
+        {
+            "latitude": 33.589504500100375,
+            "longitude": -111.90031819973693,
+            "city": "Scottsdale",
+            "boundary": "Aster Dr To Mountain View Rd And 79Th St To 90Th St",
+            "customers": 46,
+            "cause": "Animals",
+            "comments": "We are working to restore the power outage caused by animals coming into contact with our equipment.",
+            "start_time": "2026-12-04 22:24:00 MST",
+            "etr": "2026-12-05 00:40:00 MST"
+        }
+    ]
+}
