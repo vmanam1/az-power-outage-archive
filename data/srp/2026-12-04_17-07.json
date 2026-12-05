@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-04 17:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 3
+    },
+    "outages": [
+        {
+            "latitude": 33.4520163347496,
+            "longitude": -112.163765147849,
+            "boundary": "N 51ST  AVE TO N 47TH  AVE AND W ROOSEVELT  ST TO W BUCKEYE  RD",
+            "customers": 3,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-04 13:11 MST",
+            "etr": "2026-12-04 17:18 MST"
+        }
+    ]
+}
