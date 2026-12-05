@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-05 08:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 57
+    },
+    "outages": [
+        {
+            "latitude": 33.3737666062848,
+            "longitude": -112.0580878780025,
+            "boundary": "S 7TH  ST TO S 16TH  ST AND E BASELINE  RD TO E DOBBINS  RD",
+            "customers": 29,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 07:26 MST",
+            "etr": "2026-12-05 09:22 MST"
+        },
+        {
+            "latitude": 33.47733234939625,
+            "longitude": -112.2001942043255,
+            "boundary": "N 67TH  AVE TO N 63RD  AVE AND W THOMAS  RD TO W ENCANTO  BLVD",
+            "customers": 23,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 07:47 MST",
+            "etr": "2026-12-05 09:29 MST"
+        },
+        {
+            "latitude": 33.3935303489867,
+            "longitude": -111.8793773076585,
+            "boundary": "S EVERGREEN  RD TO S DOBSON  RD AND W 8TH  AVE TO W SUPERSTITION  FWY",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-05 07:55 MST",
+            "etr": "2026-12-05 13:00 MST"
+        },
+        {
+            "latitude": 33.4299820893563,
+            "longitude": -112.143101324351,
+            "boundary": "S 43RD  AVE TO S 35TH  AVE AND W BUCKEYE  RD TO W LOWER BUCKEYE  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-05 08:02 MST",
+            "etr": "2026-12-05 11:30 MST"
+        }
+    ]
+}
