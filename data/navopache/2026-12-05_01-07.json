@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-05 01:07:34 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 91,
+        "total_customers": 45982
+    },
+    "outages": [
+        {
+            "latitude": 34.09990701995094,
+            "longitude": -109.89896660973767,
+            "customers": 91,
+            "cause": "TREES",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-04 22:24:31 MST",
+            "etr": null,
+            "incident_id": "536380"
+        }
+    ]
+}
