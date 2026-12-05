@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-05 16:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 608
+    },
+    "outages": [
+        {
+            "latitude": 33.21578047074544,
+            "longitude": -111.881498135467,
+            "boundary": "S PRICE  RD TO S DOBSON  RD AND W CHANDLER HEIGHTS  RD TO E HUNT  HWY",
+            "customers": 30,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-05 11:56 MST",
+            "etr": "2026-12-05 20:24 MST"
+        },
+        {
+            "latitude": 33.440525636962604,
+            "longitude": -111.842347117698,
+            "boundary": "N ALMA SCHOOL  RD TO N CENTER  ST AND W MCLELLAN  RD TO W BROWN  RD",
+            "customers": 11,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-05 14:37 MST",
+            "etr": "2026-12-05 16:35 MST"
+        },
+        {
+            "latitude": 33.4468270897738,
+            "longitude": -111.851549944232,
+            "boundary": "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND E MCKELLIPS  RD TO W MCLELLAN  RD",
+            "customers": 7,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 14:39 MST",
+            "etr": "2026-12-05 18:00 MST"
+        },
+        {
+            "latitude": 33.4468270897738,
+            "longitude": -111.851549944232,
+            "boundary": "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND E MCKELLIPS  RD TO W MCLELLAN  RD",
+            "customers": 7,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 14:39 MST",
+            "etr": "2026-12-05 18:00 MST"
+        },
+        {
+            "latitude": 33.4371710722812,
+            "longitude": -112.152226402869,
+            "boundary": "S 51ST  AVE TO S 35TH  AVE AND W ROOSEVELT  ST TO W BROADWAY  RD",
+            "customers": 553,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 16:04 MST",
+            "etr": "2026-12-05 18:03 MST"
+        }
+    ]
+}
