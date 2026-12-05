@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-04 20:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 252
+    },
+    "outages": [
+        {
+            "latitude": 33.63356016124788,
+            "longitude": -112.06761957407207,
+            "city": "Phoenix",
+            "boundary": "Greenway Pkwy. to Paradise Ln. and 2nd St. to 7th St.",
+            "customers": 16,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-04 07:55:00 MST",
+            "etr": "2026-12-04 13:40:00 MST"
+        },
+        {
+            "latitude": 35.16669772881393,
+            "longitude": -111.66623177143668,
+            "city": "Flagstaff",
+            "boundary": "Anita Ave. to FR 305 and Deer Run Rd. to Morgan Run.",
+            "customers": 226,
+            "cause": "Fire",
+            "comments": "A fire in the area damaged electrical equipment.  We are working to restore power as quickly and safely as possible.",
+            "start_time": "2026-12-04 10:12:00 MST",
+            "etr": "2026-12-04 15:00:00 MST"
+        },
+        {
+            "latitude": 34.58921051978859,
+            "longitude": -112.31911746361948,
+            "city": "Prescott Valley",
+            "boundary": "N Gregg Dr.",
+            "customers": 10,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-04 11:15:00 MST",
+            "etr": "2026-12-04 14:40:00 MST"
+        }
+    ]
+}
