@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-06 14:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 55
+    },
+    "outages": [
+        {
+            "latitude": 33.3632856139839,
+            "longitude": -111.919385610036,
+            "boundary": "S RURAL  RD TO S MCCLINTOCK  DR AND E BASELINE  RD TO E ELLIOT  RD",
+            "customers": 1,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-06 12:12 MST",
+            "etr": "2026-12-06 17:30 MST"
+        },
+        {
+            "latitude": 33.4287090178917,
+            "longitude": -111.873570756033,
+            "boundary": "S EVERGREEN  RD TO N DOBSON  RD AND W RED MOUNTAIN  FWY TO W UNIVERSITY  DR",
+            "customers": 27,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-06 07:35 MST",
+            "etr": "2026-12-06 16:00 MST"
+        },
+        {
+            "latitude": 33.4287090178917,
+            "longitude": -111.873570756033,
+            "boundary": "S EVERGREEN  RD TO N DOBSON  RD AND W RED MOUNTAIN  FWY TO W UNIVERSITY  DR",
+            "customers": 27,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-06 07:35 MST",
+            "etr": "2026-12-06 16:00 MST"
+        }
+    ]
+}
