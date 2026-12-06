@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-05 21:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 35
+    },
+    "outages": [
+        {
+            "latitude": 33.421895840767,
+            "longitude": -111.477451802945,
+            "boundary": "N GERONIMO  RD TO UNKNOWN AND E TEPEE  ST TO E JUNCTION  DR",
+            "customers": 1,
+            "cause": "Downed power lines",
+            "comments": "Power lines are down in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-05 17:25 MST",
+            "etr": "2026-12-05 22:00 MST"
+        },
+        {
+            "latitude": 33.21578047074544,
+            "longitude": -111.881498135467,
+            "boundary": "S PRICE  RD TO S DOBSON  RD AND W CHANDLER HEIGHTS  RD TO E HUNT  HWY",
+            "customers": 30,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-05 11:56 MST",
+            "etr": "2026-12-05 23:30 MST"
+        },
+        {
+            "latitude": 33.3924742487282,
+            "longitude": -111.923527336041,
+            "boundary": "S RURAL  RD TO S DORSEY  LN AND E ALAMEDA  DR TO E SUPERSTITION  FWY",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-05 20:14 MST",
+            "etr": "2026-12-06 06:00 MST"
+        }
+    ]
+}
