@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-05 17:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 45
+    },
+    "outages": [
+        {
+            "latitude": 33.21578047074544,
+            "longitude": -111.881498135467,
+            "boundary": "S PRICE  RD TO S DOBSON  RD AND W CHANDLER HEIGHTS  RD TO E HUNT  HWY",
+            "customers": 30,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-05 11:56 MST",
+            "etr": "2026-12-05 20:24 MST"
+        },
+        {
+            "latitude": 33.4468270897738,
+            "longitude": -111.851549944232,
+            "boundary": "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND E MCKELLIPS  RD TO W MCLELLAN  RD",
+            "customers": 7,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 14:39 MST",
+            "etr": "2026-12-05 18:00 MST"
+        },
+        {
+            "latitude": 33.4468270897738,
+            "longitude": -111.851549944232,
+            "boundary": "N ALMA SCHOOL  RD TO N COUNTRY CLUB  DR AND E MCKELLIPS  RD TO W MCLELLAN  RD",
+            "customers": 7,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-05 14:39 MST",
+            "etr": "2026-12-05 18:00 MST"
+        },
+        {
+            "latitude": 33.2813724755869,
+            "longitude": -111.61783774128,
+            "boundary": "S ELLSWORTH  RD TO S MERRILL  RD AND E PECOS  RD TO E GERMANN  RD",
+            "customers": 1,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-05 16:53 MST",
+            "etr": "2026-12-05 18:17 MST"
+        }
+    ]
+}
