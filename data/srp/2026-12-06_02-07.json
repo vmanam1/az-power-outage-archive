@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-06 02:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 33.3924742487282,
+            "longitude": -111.923527336041,
+            "boundary": "S RURAL  RD TO S DORSEY  LN AND E ALAMEDA  DR TO E SUPERSTITION  FWY",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-05 20:14 MST",
+            "etr": "2026-12-06 06:00 MST"
+        },
+        {
+            "latitude": 33.6099522262344,
+            "longitude": -112.203236241003,
+            "boundary": "N 71ST  AVE TO N 63RD  AVE AND W ACOMA  DR TO W SWEETWATER  AVE",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-06 01:59 MST",
+            "etr": "2026-12-06 07:00 MST"
+        }
+    ]
+}
