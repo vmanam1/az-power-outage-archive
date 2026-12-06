@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-05 19:07:55 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 42
+    },
+    "outages": [
+        {
+            "latitude": 33.50492845797263,
+            "longitude": -112.05280207636123,
+            "city": "Phoenix",
+            "boundary": "Highland Ave to Meadowbrook Ave and 13th Pl to 14th St",
+            "customers": 14,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-05 09:25:00 MST",
+            "etr": "2026-12-05 12:30:00 MST"
+        },
+        {
+            "latitude": 33.5795657333314,
+            "longitude": -112.26988960459005,
+            "city": "Peoria",
+            "boundary": "Peoria Ave. to Washington St. and 99th Ave. to 98th Ave.",
+            "customers": 11,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-05 10:14:00 MST",
+            "etr": "2026-12-05 13:00:00 MST"
+        },
+        {
+            "latitude": 33.77872618731561,
+            "longitude": -112.10146883059622,
+            "city": "Phoenix",
+            "boundary": "Sierra Sunset Trail and 19th Ln",
+            "customers": 5,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-05 10:25:00 MST",
+            "etr": "2026-12-05 13:00:00 MST"
+        },
+        {
+            "latitude": 33.44582452218344,
+            "longitude": -112.12748889122854,
+            "city": "Phoenix",
+            "boundary": "Madison St to Jackson St and 32nd Dr to 31st Ave",
+            "customers": 12,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-05 11:59:00 MST",
+            "etr": "2026-12-05 14:50:00 MST"
+        }
+    ]
+}
