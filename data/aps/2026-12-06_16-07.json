@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-06 16:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 13
+    },
+    "outages": [
+        {
+            "latitude": 33.429538400345585,
+            "longitude": -112.11367299978814,
+            "city": "Phoenix",
+            "boundary": "Pima St To Hilton Ave And 27Th Ave To 23Rd Ave",
+            "customers": 13,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-06 06:11:00 MST",
+            "etr": "2026-12-06 15:00:00 MST"
+        }
+    ]
+}
