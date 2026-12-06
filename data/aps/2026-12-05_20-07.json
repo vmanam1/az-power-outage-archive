@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-05 20:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 28
+    },
+    "outages": [
+        {
+            "latitude": 33.5795657333314,
+            "longitude": -112.26988960459005,
+            "city": "Peoria",
+            "boundary": "Peoria Ave. to Washington St. and 99th Ave. to 98th Ave.",
+            "customers": 11,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-05 10:14:00 MST",
+            "etr": "2026-12-05 14:00:00 MST"
+        },
+        {
+            "latitude": 33.77872618731561,
+            "longitude": -112.10146883059622,
+            "city": "Phoenix",
+            "boundary": "Sierra Sunset Trail and 19th Ln",
+            "customers": 5,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-05 10:25:00 MST",
+            "etr": "2026-12-05 14:00:00 MST"
+        },
+        {
+            "latitude": 33.44582452218344,
+            "longitude": -112.12748889122854,
+            "city": "Phoenix",
+            "boundary": "Madison St to Jackson St and 32nd Dr to 31st Ave",
+            "customers": 12,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-05 11:59:00 MST",
+            "etr": "2026-12-05 14:50:00 MST"
+        }
+    ]
+}
