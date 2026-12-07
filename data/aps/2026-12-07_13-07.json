@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-07 13:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 55
+    },
+    "outages": [
+        {
+            "latitude": 34.379426667078185,
+            "longitude": -111.46302634497633,
+            "city": "Pine",
+            "boundary": "Sumac Ln. to Ridge Rd. and Limestone Wy.",
+            "customers": 16,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-07 03:32:00 MST",
+            "etr": "2026-12-07 07:00:00 MST"
+        },
+        {
+            "latitude": 33.504897650300926,
+            "longitude": -112.05271144712883,
+            "city": "Phoenix",
+            "boundary": "Highland Ave to Meadowbrook Ave and Coolidge St to 14th St",
+            "customers": 14,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 04:34:00 MST",
+            "etr": "2026-12-07 07:25:00 MST"
+        },
+        {
+            "latitude": 34.55930414992139,
+            "longitude": -112.2539121581669,
+            "city": "Prescott Valley",
+            "boundary": "Redford Rd. to Mcqueen Dr. and Desert Pines Dr. to Devine St.",
+            "customers": 25,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-07 04:49:00 MST",
+            "etr": "2026-12-07 08:15:00 MST"
+        }
+    ]
+}
