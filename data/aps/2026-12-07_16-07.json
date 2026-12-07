@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-07 16:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 70
+    },
+    "outages": [
+        {
+            "latitude": 33.504897650300926,
+            "longitude": -112.05271144712883,
+            "city": "Phoenix",
+            "boundary": "Highland Ave to Meadowbrook Ave and Coolidge St to 14th St",
+            "customers": 14,
+            "cause": "Vegetation/Debris",
+            "comments": "We are working to restore the power outage caused by vegetation or debris interfering with our equipment.",
+            "start_time": "2026-12-07 04:34:00 MST",
+            "etr": "2026-12-07 09:45:00 MST"
+        },
+        {
+            "latitude": 33.506144892698764,
+            "longitude": -112.07608023081141,
+            "city": "Phoenix",
+            "boundary": "Elm St. to Highland Ave. and 3rd Ave. to 1st Ave.",
+            "customers": 56,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 07:12:00 MST",
+            "etr": "2026-12-07 10:35:00 MST"
+        }
+    ]
+}
