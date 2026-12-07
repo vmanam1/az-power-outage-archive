@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-07 11:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 98
+    },
+    "outages": [
+        {
+            "latitude": 33.554965755628174,
+            "longitude": -111.94428678659555,
+            "city": "Paradise Valley",
+            "boundary": "Maverick Rd. and Invergordon Rd.",
+            "customers": 7,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-07 01:03:00 MST",
+            "etr": "2026-12-07 05:00:00 MST"
+        },
+        {
+            "latitude": 33.41911458306056,
+            "longitude": -112.63622044665011,
+            "city": "Buckeye",
+            "boundary": "Lower Buckeye Rd and 271st Ln",
+            "customers": 91,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2026-12-07 03:39:00 MST",
+            "etr": "2026-12-07 06:05:00 MST"
+        }
+    ]
+}
