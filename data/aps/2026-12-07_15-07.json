@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-07 15:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 14
+    },
+    "outages": [
+        {
+            "latitude": 33.504897650300926,
+            "longitude": -112.05271144712883,
+            "city": "Phoenix",
+            "boundary": "Highland Ave to Meadowbrook Ave and Coolidge St to 14th St",
+            "customers": 14,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 04:34:00 MST",
+            "etr": "2026-12-07 09:00:00 MST"
+        }
+    ]
+}
