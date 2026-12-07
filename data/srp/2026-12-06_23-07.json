@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-06 23:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 118
+    },
+    "outages": [
+        {
+            "latitude": 33.4843402733106,
+            "longitude": -111.7182227299115,
+            "boundary": "N 40TH  ST TO N RECKER  RD AND E SHEA  BLVD TO E MCDOWELL  RD",
+            "customers": 118,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-06 19:53 MST",
+            "etr": "2026-12-06 23:50 MST"
+        }
+    ]
+}
