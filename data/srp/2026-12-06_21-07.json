@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-06 21:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 148
+    },
+    "outages": [
+        {
+            "latitude": 33.4287090178917,
+            "longitude": -111.873570756033,
+            "boundary": "S EVERGREEN  RD TO N DOBSON  RD AND W RED MOUNTAIN  FWY TO W UNIVERSITY  DR",
+            "customers": 27,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-06 07:35 MST",
+            "etr": "2026-12-06 22:00 MST"
+        },
+        {
+            "latitude": 33.4843402733106,
+            "longitude": -111.7182227299115,
+            "boundary": "N 40TH  ST TO N RECKER  RD AND E SHEA  BLVD TO E MCDOWELL  RD",
+            "customers": 118,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-06 19:53 MST",
+            "etr": "2026-12-06 21:56 MST"
+        },
+        {
+            "latitude": 33.407020713856554,
+            "longitude": -111.860237766797,
+            "boundary": "S LONGMORE   TO S ALMA SCHOOL  RD AND W MAIN  ST TO W PUEBLO  AVE",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-06 21:03 MST",
+            "etr": "2026-12-06 23:30 MST"
+        }
+    ]
+}
