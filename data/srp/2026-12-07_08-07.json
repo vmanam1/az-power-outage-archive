@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-07 08:07:22 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 23
+    },
+    "outages": [
+        {
+            "latitude": 33.2943539466131,
+            "longitude": -112.09988121486049,
+            "boundary": "S CHANDLER  BLVD TO S 24TH  ST AND W CHANDLER  BLVD TO E SOUTH MOUNTAIN  FWY",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-07 07:48 MST",
+            "etr": "2026-12-07 10:30 MST"
+        },
+        {
+            "latitude": 33.277556933039904,
+            "longitude": -111.807600131273,
+            "boundary": "S AIRPORT  BLVD TO S EMMETT  DR AND E WILLIS  RD TO E RYAN  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-07 07:46 MST",
+            "etr": "2026-12-07 10:00 MST"
+        },
+        {
+            "latitude": 33.40592875937975,
+            "longitude": -111.581813281906,
+            "boundary": "S MOUNTAIN  RD TO S DELAWARE  DR AND E APACHE  TRL TO E PUEBLO  AVE",
+            "customers": 9,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-07 08:04 MST",
+            "etr": "2026-12-07 13:00 MST"
+        },
+        {
+            "latitude": 33.471930120741405,
+            "longitude": -112.0100454418905,
+            "boundary": "N 32ND  ST TO N 36TH  ST AND E THOMAS  RD TO E MCDOWELL  RD",
+            "customers": 11,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-07 08:06 MST",
+            "etr": "2026-12-07 10:04 MST"
+        }
+    ]
+}
