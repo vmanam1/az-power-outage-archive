@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-07 14:07:54 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 3
+    },
+    "outages": [
+        {
+            "incident_id": 21773,
+            "latitude": 32.0253019992269,
+            "longitude": -109.66850799902875,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Equipment Failure",
+            "comments": "Power Out",
+            "start_time": "2026-12-03 11:14:03 MST",
+            "etr": "2026-12-03 14:14:03 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21789,
+            "latitude": 32.26184304057422,
+            "longitude": -109.83338892494332,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-07 08:26:05 MST",
+            "etr": "2026-12-07 11:26:05 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21790,
+            "latitude": 31.474144380796883,
+            "longitude": -109.67927545744709,
+            "city": "Elfrida",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-07 08:55:12 MST",
+            "etr": "2026-12-07 11:55:12 MST",
+            "restored_time": null
+        }
+    ]
+}

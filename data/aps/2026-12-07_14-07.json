@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-07 14:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 53
+    },
+    "outages": [
+        {
+            "latitude": 33.504897650300926,
+            "longitude": -112.05271144712883,
+            "city": "Phoenix",
+            "boundary": "Highland Ave to Meadowbrook Ave and Coolidge St to 14th St",
+            "customers": 14,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 04:34:00 MST",
+            "etr": "2026-12-07 09:00:00 MST"
+        },
+        {
+            "latitude": 33.65961553636618,
+            "longitude": -112.3346842470071,
+            "city": "Sun City",
+            "boundary": "Flagstone Dr. to Keystone Dr. and 130th Ave. to 128th Ave.",
+            "customers": 39,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 06:25:00 MST",
+            "etr": "2026-12-07 09:00:00 MST"
+        }
+    ]
+}
