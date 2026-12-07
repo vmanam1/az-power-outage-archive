@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-06 22:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 403
+    },
+    "outages": [
+        {
+            "latitude": 32.82601557078429,
+            "longitude": -111.6080666580872,
+            "city": "Eloy",
+            "boundary": "Cornman Rd. to Shira St. and Toltec Rd. to Estrella Rd.",
+            "customers": 403,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-06 14:41:00 MST",
+            "etr": "2026-12-06 18:05:00 MST"
+        }
+    ]
+}
