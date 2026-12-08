@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-07 18:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 456
+    },
+    "outages": [
+        {
+            "latitude": 33.506144892698764,
+            "longitude": -112.07608023081141,
+            "city": "Phoenix",
+            "boundary": "Elm St. to Highland Ave. and 3rd Ave. to 1st Ave.",
+            "customers": 56,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 07:12:00 MST",
+            "etr": "2026-12-07 12:35:00 MST"
+        },
+        {
+            "latitude": 32.82359536505758,
+            "longitude": -111.60775778944475,
+            "city": "Eloy",
+            "boundary": "West Fronter St and Robson Blvd",
+            "customers": 400,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 10:12:00 MST",
+            "etr": "2026-12-07 14:12:00 MST"
+        }
+    ]
+}
