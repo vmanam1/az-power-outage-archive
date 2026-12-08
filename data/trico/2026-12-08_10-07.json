@@ -1,0 +1,81 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-08 10:07:11 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 675,
+        "total_customers": 58107
+    },
+    "outages": [
+        {
+            "latitude": 32.31378780818435,
+            "longitude": -111.25115569134681,
+            "customers": 1,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-11-19 07:40:44 MST",
+            "etr": "2026-11-19 12:00:00 MST",
+            "incident_id": "390417"
+        },
+        {
+            "latitude": 32.44019667537855,
+            "longitude": -110.7860349866235,
+            "customers": 576,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage. Crews will be performing work on Mt. Lemmon today. You will experience and electrical outage while we switch to generator power. This should only last a few brief minutes. Thank you for your patience.",
+            "boundary": "Mt Lemmon",
+            "start_time": "2026-12-08 05:44:37 MST",
+            "etr": null,
+            "incident_id": "390793"
+        },
+        {
+            "latitude": 32.43489715735015,
+            "longitude": -110.78938570263374,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Mt Lemmon",
+            "start_time": "2026-12-08 07:49:03 MST",
+            "etr": null,
+            "incident_id": "390795"
+        },
+        {
+            "latitude": 32.17686223656927,
+            "longitude": -111.10943747210439,
+            "customers": 1,
+            "cause": "74 FIRE",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-06 09:07:05 MST",
+            "etr": null,
+            "incident_id": "390785"
+        },
+        {
+            "latitude": 31.953649954532803,
+            "longitude": -110.77326992643438,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Corona de Tucson",
+            "start_time": "2026-12-08 08:19:54 MST",
+            "etr": null,
+            "incident_id": "390796"
+        },
+        {
+            "latitude": 32.07749230297737,
+            "longitude": -111.31033670227283,
+            "customers": 95,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Three Points",
+            "start_time": "2026-12-08 09:08:22 MST",
+            "etr": null,
+            "incident_id": "390800"
+        }
+    ]
+}
