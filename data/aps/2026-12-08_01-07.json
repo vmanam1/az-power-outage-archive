@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-08 01:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 39
+    },
+    "outages": [
+        {
+            "latitude": 33.52991928431177,
+            "longitude": -112.18513882435586,
+            "city": "Glendale",
+            "boundary": "Maryland Ave. to Claremont St. and 59th Ave. to 58th Ave.",
+            "customers": 16,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-07 15:02:00 MST",
+            "etr": "2026-12-07 20:00:00 MST"
+        },
+        {
+            "latitude": 33.4080167396479,
+            "longitude": -112.55394940197738,
+            "city": "Buckeye",
+            "boundary": "Burton Ave. to Broadway Rd. and Watson Rd. to 234th Ave.",
+            "customers": 23,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-07 15:02:00 MST",
+            "etr": "2026-12-07 19:00:00 MST"
+        }
+    ]
+}
