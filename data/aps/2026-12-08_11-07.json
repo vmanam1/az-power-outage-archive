@@ -1,0 +1,91 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-08 11:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 85
+    },
+    "outages": [
+        {
+            "latitude": 33.41033548276502,
+            "longitude": -111.93774977412077,
+            "city": "Tempe",
+            "boundary": "Vista Del Cerro Dr. to Encanto Dr. and Mill Ave. to College Ave.",
+            "customers": 19,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-08 00:59:00 MST",
+            "etr": "2026-12-08 05:30:00 MST"
+        },
+        {
+            "latitude": 33.40857008279584,
+            "longitude": -110.8407953609285,
+            "city": "Miami",
+            "boundary": "Railroad Ave. and Copper St.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-08 01:06:00 MST",
+            "etr": "2026-12-08 06:30:00 MST"
+        },
+        {
+            "latitude": 35.09964619577202,
+            "longitude": -111.6877480178993,
+            "city": "Flagstaff",
+            "boundary": "Mesa Trl. and Kachina Trl.",
+            "customers": 14,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-08 02:00:00 MST",
+            "etr": "2026-12-08 06:15:00 MST"
+        },
+        {
+            "latitude": 33.601591979071436,
+            "longitude": -112.2929079473954,
+            "city": "Sun City",
+            "boundary": "Windsor Dr. to Oakmont Dr. and 108th Ave.",
+            "customers": 9,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-08 02:02:00 MST",
+            "etr": "2026-12-08 05:15:00 MST"
+        },
+        {
+            "latitude": 33.762398125738905,
+            "longitude": -111.91124937622119,
+            "city": "Scottsdale",
+            "boundary": "Milton Dr. to Mary Sharon Dr. and 78th St.",
+            "customers": 16,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-08 02:58:00 MST",
+            "etr": "2026-12-08 05:30:00 MST"
+        },
+        {
+            "latitude": 33.50320160697131,
+            "longitude": -112.06155371808235,
+            "city": "Phoenix",
+            "boundary": "Meadowbrook Ave to Minnezona Ave and 9th St to 10th St",
+            "customers": 14,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-08 03:06:00 MST",
+            "etr": "2026-12-08 06:00:00 MST"
+        },
+        {
+            "latitude": 33.62996609983935,
+            "longitude": -112.0700628003037,
+            "city": "Phoenix",
+            "boundary": "Forest Hills Dr. to Acoma Dr. and 7th Pl.",
+            "customers": 5,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-08 03:31:00 MST",
+            "etr": "2026-12-08 05:50:00 MST"
+        }
+    ]
+}
