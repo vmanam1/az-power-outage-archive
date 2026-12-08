@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-08 04:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 401
+    },
+    "outages": [
+        {
+            "latitude": 32.832397723746304,
+            "longitude": -111.60984923091955,
+            "city": "Eloy",
+            "boundary": "Cornman Rd. to Hanna Rd. and Valley Rd. to Estrella Rd.",
+            "customers": 401,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-07 19:57:00 MST",
+            "etr": "2026-12-07 23:30:00 MST"
+        }
+    ]
+}
