@@ -1,0 +1,84 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-08 09:07:55 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 100
+    },
+    "outages": [
+        {
+            "latitude": 33.427033624009596,
+            "longitude": -111.575807452975,
+            "boundary": "N MERIDIAN  RD TO N DELAWARE  DR AND W TEPEE  ST TO W SUPERSTITION  BLVD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 07:57 MST",
+            "etr": "2026-12-08 13:00 MST"
+        },
+        {
+            "latitude": 33.491210605095,
+            "longitude": -111.9963302931905,
+            "boundary": "N 36TH  ST TO N 44TH  ST AND E INDIAN SCHOOL  RD TO E OSBORN  RD",
+            "customers": 42,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 07:51 MST",
+            "etr": "2026-12-08 12:00 MST"
+        },
+        {
+            "latitude": 33.47555011533005,
+            "longitude": -111.9925489834325,
+            "boundary": "N 36TH  ST TO N 44TH  ST AND E THOMAS  RD TO E OAK  ST",
+            "customers": 14,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 08:04 MST",
+            "etr": "2026-12-08 15:00 MST"
+        },
+        {
+            "latitude": 33.52434665655235,
+            "longitude": -112.1392274977415,
+            "boundary": "N 39TH  AVE TO N 35TH  AVE AND W MARYLAND  AVE TO W MISSOURI  AVE",
+            "customers": 11,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 08:13 MST",
+            "etr": "2026-12-08 13:00 MST"
+        },
+        {
+            "latitude": 33.40521458052715,
+            "longitude": -111.581504371896,
+            "boundary": "S MOUNTAIN  RD TO S DELAWARE  DR AND E BROADWAY  RD TO E PUEBLO  AVE",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 08:33 MST",
+            "etr": "2026-12-08 12:00 MST"
+        },
+        {
+            "latitude": 33.407204333620896,
+            "longitude": -111.900041036669,
+            "boundary": "S MCCLINTOCK  DR TO S PRICE  RD AND E APACHE  BLVD TO E ALAMEDA  DR",
+            "customers": 16,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 08:52 MST",
+            "etr": "2026-12-08 10:26 MST"
+        },
+        {
+            "latitude": 33.2166472649377,
+            "longitude": -111.87003402423599,
+            "boundary": "S DOBSON  RD TO S ALMA SCHOOL  RD AND W CHANDLER HEIGHTS  RD TO E HUNT  HWY",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 09:07 MST",
+            "etr": "2026-12-08 11:00 MST"
+        }
+    ]
+}
