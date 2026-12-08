@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-08 08:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 65
+    },
+    "outages": [
+        {
+            "latitude": 33.4350650797354,
+            "longitude": -112.12065005110652,
+            "city": "Phoenix",
+            "boundary": "Yuma St. to Pima St. and 29th Ave. to 28th Ave.",
+            "customers": 18,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-07 23:59:00 MST",
+            "etr": "2026-12-08 03:00:00 MST"
+        },
+        {
+            "latitude": 31.351559671687554,
+            "longitude": -109.54812575855645,
+            "city": "Douglas",
+            "boundary": "17th St. to 16th St. and D Ave. to B Ave.",
+            "customers": 28,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-08 00:27:00 MST",
+            "etr": "2026-12-08 06:00:00 MST"
+        },
+        {
+            "latitude": 33.41033548276502,
+            "longitude": -111.93774977412077,
+            "city": "Tempe",
+            "boundary": "Vista Del Cerro Dr. to Encanto Dr. and Mill Ave. to College Ave.",
+            "customers": 19,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-08 00:59:00 MST",
+            "etr": "2026-12-08 05:30:00 MST"
+        }
+    ]
+}

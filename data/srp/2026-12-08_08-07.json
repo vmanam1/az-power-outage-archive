@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-08 08:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 71
+    },
+    "outages": [
+        {
+            "latitude": 33.36146403350065,
+            "longitude": -111.6515184847905,
+            "boundary": "S 80TH  ST TO S ELLSWORTH  RD AND E GUADALUPE  RD TO E SANTAN  FWY",
+            "customers": 14,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-08 07:55 MST",
+            "etr": "2026-12-08 09:00 MST"
+        },
+        {
+            "latitude": 33.427033624009596,
+            "longitude": -111.575807452975,
+            "boundary": "N MERIDIAN  RD TO N DELAWARE  DR AND W TEPEE  ST TO W SUPERSTITION  BLVD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 07:57 MST",
+            "etr": "2026-12-08 13:00 MST"
+        },
+        {
+            "latitude": 33.491210605095,
+            "longitude": -111.9963302931905,
+            "boundary": "N 36TH  ST TO N 44TH  ST AND E INDIAN SCHOOL  RD TO E OSBORN  RD",
+            "customers": 42,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 07:51 MST",
+            "etr": "2026-12-08 12:00 MST"
+        },
+        {
+            "latitude": 33.47555011533005,
+            "longitude": -111.9925489834325,
+            "boundary": "N 36TH  ST TO N 44TH  ST AND E THOMAS  RD TO E OAK  ST",
+            "customers": 14,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-08 08:04 MST",
+            "etr": "2026-12-08 15:00 MST"
+        }
+    ]
+}
