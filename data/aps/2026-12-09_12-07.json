@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-09 12:07:14 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 23
+    },
+    "outages": [
+        {
+            "latitude": 32.373451777803744,
+            "longitude": -112.87758834914885,
+            "city": "Ajo",
+            "boundary": "Rocalla Ave to Esperanza Way and Darby Well Rd to Sahuaro St",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 00:01:00 MST",
+            "etr": "2026-12-09 06:00:00 MST"
+        },
+        {
+            "latitude": 33.62117848833227,
+            "longitude": -112.00532108931812,
+            "city": "Phoenix",
+            "boundary": "Nisbet Rd to Claire Rd and 35th Place to 38th St",
+            "customers": 18,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 01:18:00 MST",
+            "etr": "2026-12-09 07:10:00 MST"
+        }
+    ]
+}
