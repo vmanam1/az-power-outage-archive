@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-09 10:07:34 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 8
+    },
+    "outages": [
+        {
+            "incident_id": 21809,
+            "latitude": 31.48297216763833,
+            "longitude": -110.24599316691577,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-09 09:36:27 MST",
+            "etr": "2026-12-09 12:36:27 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21773,
+            "latitude": 32.0253019992269,
+            "longitude": -109.66850799902875,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Equipment Failure",
+            "comments": "Power Out",
+            "start_time": "2026-12-03 11:14:03 MST",
+            "etr": "2026-12-03 14:14:03 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21789,
+            "latitude": 32.26184304057422,
+            "longitude": -109.83338892494332,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-07 08:26:05 MST",
+            "etr": "2026-12-07 11:26:05 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21805,
+            "latitude": 31.87467699917533,
+            "longitude": -109.499813089714,
+            "city": "Elfrida",
+            "customers": 2,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-09 07:23:03 MST",
+            "etr": "2026-12-09 10:23:03 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21808,
+            "latitude": 31.538248221415195,
+            "longitude": -110.27096902084298,
+            "city": "Sierra Vista",
+            "customers": 3,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-09 09:12:37 MST",
+            "etr": "2026-12-09 12:12:37 MST",
+            "restored_time": null
+        }
+    ]
+}

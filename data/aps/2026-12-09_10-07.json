@@ -1,0 +1,69 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-09 10:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 76
+    },
+    "outages": [
+        {
+            "latitude": 32.373451777803744,
+            "longitude": -112.87758834914885,
+            "city": "Ajo",
+            "boundary": "Rocalla Ave to Esperanza Way and Darby Well Rd to Sahuaro St",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 00:01:00 MST",
+            "etr": "2026-12-09 06:00:00 MST"
+        },
+        {
+            "latitude": 31.71986277297935,
+            "longitude": -110.04485871795066,
+            "city": "Tombstone",
+            "boundary": "Saddle Back Circle and East Ridge Place",
+            "customers": 27,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 00:37:00 MST",
+            "etr": "2026-12-09 04:00:00 MST"
+        },
+        {
+            "latitude": 33.62117848833227,
+            "longitude": -112.00532108931812,
+            "city": "Phoenix",
+            "boundary": "Nisbet Rd to Claire Rd and 35th Place to 38th St",
+            "customers": 18,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 01:18:00 MST",
+            "etr": "2026-12-09 07:10:00 MST"
+        },
+        {
+            "latitude": 33.57833430503154,
+            "longitude": -112.01683512958967,
+            "city": "Phoenix",
+            "boundary": "Cheryl Dr to Onyx Ave and 29th St",
+            "customers": 7,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 01:03:00 MST",
+            "etr": "2026-12-09 03:50:00 MST"
+        },
+        {
+            "latitude": 35.084066942964526,
+            "longitude": -111.66633421800664,
+            "city": "Ferguson Valley",
+            "boundary": "Celilo to Cheyenne St and Shoe stone St to Pawnee",
+            "customers": 19,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 02:13:00 MST",
+            "etr": "2026-12-09 05:00:00 MST"
+        }
+    ]
+}

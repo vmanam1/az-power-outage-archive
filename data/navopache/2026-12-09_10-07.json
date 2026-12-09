@@ -1,0 +1,59 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-09 10:07:34 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 4,
+        "total_customers": 45980
+    },
+    "outages": [
+        {
+            "latitude": 34.211969591340214,
+            "longitude": -110.01615183856737,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "1 - Lakeside",
+            "start_time": "2026-12-09 08:33:31 MST",
+            "etr": null,
+            "incident_id": "536451"
+        },
+        {
+            "latitude": 34.105485786590634,
+            "longitude": -109.29194802271509,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-09 09:01:24 MST",
+            "etr": null,
+            "incident_id": "536452"
+        },
+        {
+            "latitude": 34.106579181741424,
+            "longitude": -109.90345818615889,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-09 09:03:44 MST",
+            "etr": null,
+            "incident_id": "536453"
+        },
+        {
+            "latitude": 34.2811250035382,
+            "longitude": -110.109280184085,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": "We are aware of your outage. Our crews had to turn off the power to safely perform some maintenance work. They will restore power just as soon as is possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "6 - Linden",
+            "start_time": "2026-12-09 09:54:19 MST",
+            "etr": null,
+            "incident_id": "536454"
+        }
+    ]
+}
