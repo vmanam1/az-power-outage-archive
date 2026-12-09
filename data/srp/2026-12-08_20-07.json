@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-08 20:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 14
+    },
+    "outages": [
+        {
+            "latitude": 33.44694627153,
+            "longitude": -111.63053090254499,
+            "boundary": "N ELLSWORTH  RD TO N 96TH  ST AND E MCKELLIPS  RD TO E BROWN  RD",
+            "customers": 14,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-08 19:26 MST",
+            "etr": "2026-12-08 21:37 MST"
+        }
+    ]
+}
