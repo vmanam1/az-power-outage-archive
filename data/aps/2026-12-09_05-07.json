@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-09 05:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 40
+    },
+    "outages": [
+        {
+            "latitude": 32.700949377908955,
+            "longitude": -114.64881988097612,
+            "city": "Yuma",
+            "boundary": "13th Ln. to 15th St. and S Avenue B to 21st Dr.",
+            "customers": 14,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-08 19:24:00 MST",
+            "etr": "2026-12-08 23:00:00 MST"
+        },
+        {
+            "latitude": 36.04873970413283,
+            "longitude": -112.12503812902999,
+            "city": "Grand Canyon",
+            "boundary": "Havasupai St. to Market Plaza Rd. and Barry Hance Cir. to Randy Thompson Cir.",
+            "customers": 26,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-08 21:20:00 MST",
+            "etr": "2026-12-09 00:30:00 MST"
+        }
+    ]
+}
