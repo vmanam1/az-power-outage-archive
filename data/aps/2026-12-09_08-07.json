@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-09 08:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 50
+    },
+    "outages": [
+        {
+            "latitude": 36.04873970413283,
+            "longitude": -112.12503812902999,
+            "city": "Grand Canyon",
+            "boundary": "Havasupai St. to Market Plaza Rd. and Barry Hance Cir. to Randy Thompson Cir.",
+            "customers": 18,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-08 21:20:00 MST",
+            "etr": "2026-12-09 01:30:00 MST"
+        },
+        {
+            "latitude": 32.373451777803744,
+            "longitude": -112.87758834914885,
+            "city": "Ajo",
+            "boundary": "Rocalla Ave to Esperanza Way and Darby Well Rd to Sahuaro St",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 00:01:00 MST",
+            "etr": "2026-12-09 06:00:00 MST"
+        },
+        {
+            "latitude": 31.71986277297935,
+            "longitude": -110.04485871795066,
+            "city": "Tombstone",
+            "boundary": "Saddle Back Circle and East Ridge Place",
+            "customers": 27,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-09 00:37:00 MST",
+            "etr": "2026-12-09 04:00:00 MST"
+        }
+    ]
+}

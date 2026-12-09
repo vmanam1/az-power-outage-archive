@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-09 08:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 39
+    },
+    "outages": [
+        {
+            "latitude": 33.499007232887,
+            "longitude": -112.02914900095351,
+            "boundary": "N 20TH  ST TO N 28TH  ST AND E CAMPBELL  AVE TO E INDIAN SCHOOL  RD",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-09 07:28 MST",
+            "etr": "2026-12-09 11:00 MST"
+        },
+        {
+            "latitude": 33.4263772799547,
+            "longitude": -111.5753466104285,
+            "boundary": "N MERIDIAN  RD TO N DELAWARE  DR AND W TEPEE  ST TO W SUPERSTITION  BLVD",
+            "customers": 12,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-09 07:37 MST",
+            "etr": "2026-12-09 14:30 MST"
+        },
+        {
+            "latitude": 33.420194668731654,
+            "longitude": -111.573747445812,
+            "boundary": "N MERIDIAN  RD TO N IRONWOOD  DR AND W TEPEE  ST TO W APACHE  TRL",
+            "customers": 23,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-09 08:00 MST",
+            "etr": "2026-12-09 15:00 MST"
+        }
+    ]
+}
