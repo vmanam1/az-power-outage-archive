@@ -1,0 +1,59 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-10 15:07:04 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 7,
+        "total_customers": 45970
+    },
+    "outages": [
+        {
+            "latitude": 34.27183877488049,
+            "longitude": -109.78110764444477,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-10 14:11:15 MST",
+            "etr": null,
+            "incident_id": "536497"
+        },
+        {
+            "latitude": 34.510866965384025,
+            "longitude": -109.38530094705378,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-10 09:00:50 MST",
+            "etr": null,
+            "incident_id": "536476"
+        },
+        {
+            "latitude": 34.26658280485509,
+            "longitude": -110.09547307816618,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "6 - Linden",
+            "start_time": "2026-12-10 14:58:50 MST",
+            "etr": null,
+            "incident_id": "536501"
+        },
+        {
+            "latitude": 34.11934185125575,
+            "longitude": -109.29075326338705,
+            "customers": 4,
+            "cause": null,
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-10 14:59:35 MST",
+            "etr": null,
+            "incident_id": "536503"
+        }
+    ]
+}
