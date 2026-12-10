@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-10 16:07:14 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2,
+        "total_customers": 45970
+    },
+    "outages": [
+        {
+            "latitude": 34.27183877488049,
+            "longitude": -109.78110764444477,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-10 14:11:15 MST",
+            "etr": null,
+            "incident_id": "536497"
+        },
+        {
+            "latitude": 34.510866965384025,
+            "longitude": -109.38530094705378,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-10 09:00:50 MST",
+            "etr": null,
+            "incident_id": "536476"
+        }
+    ]
+}
