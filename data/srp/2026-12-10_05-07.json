@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-10 05:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 67
+    },
+    "outages": [
+        {
+            "latitude": 33.394230278914,
+            "longitude": -111.769187609856,
+            "boundary": "S 24TH  ST TO S 32ND  ST AND E PUEBLO  AVE TO E SUPERSTITION  HWY",
+            "customers": 5,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 01:33 MST",
+            "etr": "2026-12-10 07:00 MST"
+        },
+        {
+            "latitude": 33.51086233091855,
+            "longitude": -111.918050620844,
+            "boundary": "N SCOTTSDALE  RD TO N HAYDEN  RD AND E JACKRABBIT  RD TO E CAMELBACK  RD",
+            "customers": 24,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-10 02:56 MST",
+            "etr": "2026-12-10 05:01 MST"
+        },
+        {
+            "latitude": 33.40679980070275,
+            "longitude": -111.8984656640855,
+            "boundary": "S MCCLINTOCK  DR TO S PRICE  RD AND E APACHE  BLVD TO E ALAMEDA  DR",
+            "customers": 34,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 04:57 MST",
+            "etr": "2026-12-10 10:00 MST"
+        },
+        {
+            "latitude": 33.367294054083246,
+            "longitude": -111.93569008360299,
+            "boundary": "S KYRENE  RD TO S RURAL  RD AND E BASELINE  RD TO E GUADALUPE  RD",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 05:02 MST",
+            "etr": "2026-12-10 07:00 MST"
+        }
+    ]
+}
