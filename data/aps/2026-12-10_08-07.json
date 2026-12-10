@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-10 08:07:14 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 9
+    },
+    "outages": [
+        {
+            "latitude": 32.38064202199429,
+            "longitude": -112.87143423188584,
+            "city": "Ajo",
+            "boundary": "Childs St. to Clymer St. and 2nd Ave. to 1st Ave.",
+            "customers": 9,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 00:34:00 MST",
+            "etr": "2026-12-10 06:25:00 MST"
+        }
+    ]
+}
