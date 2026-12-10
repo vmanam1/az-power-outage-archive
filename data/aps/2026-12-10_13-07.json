@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-10 13:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 32.38064202199429,
+            "longitude": -112.87143423188584,
+            "city": "Ajo",
+            "boundary": "Childs St to Clymer St and 2nd Ave to 1st Ave",
+            "customers": 9,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 00:34:00 MST",
+            "etr": "2026-12-10 06:25:00 MST"
+        },
+        {
+            "latitude": 33.60725671904995,
+            "longitude": -111.91069620534735,
+            "city": "Scottsdale",
+            "boundary": "Davenport Dr to Wood Dr to Sutton Dr to Sutton Dr",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 02:01:00 MST",
+            "etr": "2026-12-10 06:45:00 MST"
+        }
+    ]
+}

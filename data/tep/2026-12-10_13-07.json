@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-10 13:07:34 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1285,
+        "map_last_refreshed": "Dec 10, 1:05 PM"
+    },
+    "outages": [
+        {
+            "latitude": 32.0711118664105,
+            "longitude": -110.81595981996,
+            "boundary": {
+                "coordLatSW": "32.018504082271903",
+                "coordLngSW": "-110.79761737906099",
+                "coordLatNE": "32.089679144945002",
+                "coordLngNE": "-110.728150617518",
+                "coordLatCenter": "32.054092",
+                "coordLngCenter": "-110.76288"
+            },
+            "customers": 1285,
+            "cause": "Poles/Wire Down",
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-10 12:16 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-10 13:00 MST"
+        }
+    ]
+}
