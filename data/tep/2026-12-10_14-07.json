@@ -1,0 +1,99 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-10 14:07:14 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 4222,
+        "map_last_refreshed": "Dec 10, 2:05 PM"
+    },
+    "outages": [
+        {
+            "latitude": 32.0711118664105,
+            "longitude": -110.81595981996,
+            "boundary": {
+                "coordLatSW": "32.071111866410497",
+                "coordLngSW": "-110.81595981996",
+                "coordLatNE": "32.071111866410497",
+                "coordLngNE": "-110.81595981996",
+                "coordLatCenter": "32.071114",
+                "coordLngCenter": "-110.815956"
+            },
+            "customers": 0,
+            "cause": "Poles/Wire Down",
+            "comments": null,
+            "start_time": "2026-12-10 12:16 MST",
+            "etr": "2026-12-10 13:07 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 1285,
+            "last_update": "2026-12-10 13:46 MST"
+        },
+        {
+            "latitude": 32.2967748709739,
+            "longitude": -110.836409761631,
+            "boundary": {
+                "coordLatSW": "32.3094157511728",
+                "coordLngSW": "-110.866873265923",
+                "coordLatNE": "32.333220223739303",
+                "coordLngNE": "-110.828624963316",
+                "coordLatCenter": "32.32132",
+                "coordLngCenter": "-110.84775"
+            },
+            "customers": 1392,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-10 13:34 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-10 14:02 MST"
+        },
+        {
+            "latitude": 32.2967733745779,
+            "longitude": -110.836487817011,
+            "boundary": {
+                "coordLatSW": "32.296724121368101",
+                "coordLngSW": "-110.84865293231201",
+                "coordLatNE": "32.330707037718199",
+                "coordLngNE": "-110.81080215555099",
+                "coordLatCenter": "32.313713",
+                "coordLngCenter": "-110.82973"
+            },
+            "customers": 1586,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-10 13:33 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-10 14:02 MST"
+        },
+        {
+            "latitude": 32.2967738472733,
+            "longitude": -110.836448208634,
+            "boundary": {
+                "coordLatSW": "32.269313377534502",
+                "coordLngSW": "-110.89137218079199",
+                "coordLatNE": "32.294916318077199",
+                "coordLngNE": "-110.84273302973901",
+                "coordLatCenter": "32.282116",
+                "coordLngCenter": "-110.86705"
+            },
+            "customers": 1244,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-10 13:32 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-10 14:00 MST"
+        }
+    ]
+}

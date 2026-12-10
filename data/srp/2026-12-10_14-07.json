@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-10 14:07:14 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 33.43830256745055,
+            "longitude": -111.687847282849,
+            "boundary": "N 64TH  ST TO N POWER  RD AND E MCLELLAN  RD TO E ADOBE  RD",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 11:54 MST",
+            "etr": "2026-12-10 16:49 MST"
+        },
+        {
+            "latitude": 33.57264613975135,
+            "longitude": -112.17663806943901,
+            "boundary": "N 59TH  AVE TO N 51ST  AVE AND W PEORIA  AVE TO W OLIVE  AVE",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 13:34 MST",
+            "etr": "2026-12-10 15:30 MST"
+        },
+        {
+            "latitude": 33.32454786757445,
+            "longitude": -111.9922696584605,
+            "boundary": "S 40TH  ST TO S 44TH  ST AND E KNOX  RD TO E RAY  RD",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 14:00 MST",
+            "etr": "2026-12-10 17:59 MST"
+        }
+    ]
+}

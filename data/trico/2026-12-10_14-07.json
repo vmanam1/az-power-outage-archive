@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-10 14:07:14 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 10,
+        "total_customers": 58126
+    },
+    "outages": [
+        {
+            "latitude": 32.31378780818435,
+            "longitude": -111.25115569134681,
+            "customers": 1,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-11-19 07:40:44 MST",
+            "etr": "2026-11-19 12:00:00 MST",
+            "incident_id": "390417"
+        },
+        {
+            "latitude": 32.45575983903614,
+            "longitude": -111.33988229197163,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley North",
+            "start_time": "2026-12-10 10:28:35 MST",
+            "etr": null,
+            "incident_id": "390815"
+        },
+        {
+            "latitude": 32.2452064694329,
+            "longitude": -111.22995545063863,
+            "customers": 6,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Milewide Rd",
+            "start_time": "2026-12-10 08:00:00 MST",
+            "etr": "2026-12-10 13:00:00 MST",
+            "incident_id": "390792"
+        },
+        {
+            "latitude": 32.52964246505098,
+            "longitude": -111.22967697290052,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Pinal County West",
+            "start_time": "2026-12-10 13:58:18 MST",
+            "etr": null,
+            "incident_id": "390819"
+        },
+        {
+            "latitude": 32.17686223656927,
+            "longitude": -111.10943747210439,
+            "customers": 1,
+            "cause": "74 FIRE",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-06 09:07:05 MST",
+            "etr": null,
+            "incident_id": "390785"
+        }
+    ]
+}
