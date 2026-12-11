@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 14:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 127
+    },
+    "outages": [
+        {
+            "latitude": 34.36908389965893,
+            "longitude": -111.2843037892206,
+            "city": "Payson",
+            "boundary": "Scott Dr. and Houston Mesa Rd.",
+            "customers": 20,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-11 03:01:00 MST",
+            "etr": "2026-12-11 08:00:00 MST"
+        },
+        {
+            "latitude": 34.717144111653724,
+            "longitude": -111.98462618868946,
+            "city": "Cottonwood",
+            "boundary": "Territory Trail and Sandy Hollow Ln",
+            "customers": 99,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-11 05:08:00 MST",
+            "etr": "2026-12-11 08:00:00 MST"
+        },
+        {
+            "latitude": 34.21436895503219,
+            "longitude": -112.7570182027679,
+            "city": "Yarnell",
+            "boundary": "Lakewood Dr and Mountainaire Dr",
+            "customers": 8,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-11 05:53:00 MST",
+            "etr": "2026-12-11 08:45:00 MST"
+        }
+    ]
+}
