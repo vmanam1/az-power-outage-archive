@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-10 20:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 8
+    },
+    "outages": [
+        {
+            "latitude": 33.4343779044031,
+            "longitude": -111.838574459189,
+            "boundary": "N EXTENSION  RD TO N CENTER  ST AND W MCLELLAN  RD TO W RIO SALADO  PKWY",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-10 14:41 MST",
+            "etr": "2026-12-10 20:35 MST"
+        },
+        {
+            "latitude": 33.43631512229925,
+            "longitude": -111.5733233654255,
+            "boundary": "N MERIDIAN  RD TO N IRONWOOD  DR AND W MCKELLIPS  BLVD TO W TEPEE  ST",
+            "customers": 6,
+            "cause": "Downed power lines",
+            "comments": "Power lines are down in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-10 15:01 MST",
+            "etr": "2026-12-10 22:00 MST"
+        },
+        {
+            "latitude": 33.3894908177128,
+            "longitude": -112.341439950965,
+            "boundary": "S 135TH  AVE TO S EL MIRAGE  RD AND W SOUTHERN  AVE TO W BASELINE  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-10 18:47 MST",
+            "etr": "2026-12-10 22:23 MST"
+        }
+    ]
+}
