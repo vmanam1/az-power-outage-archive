@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 01:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 17
+    },
+    "outages": [
+        {
+            "latitude": 33.41133392169406,
+            "longitude": -111.92310110039456,
+            "city": "Tempe",
+            "boundary": "Spence Ave to Vista Del Cerro Dr and Rural Rd to Jenitilly Ln",
+            "customers": 17,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 14:58:00 MST",
+            "etr": "2026-12-10 19:30:00 MST"
+        }
+    ]
+}
