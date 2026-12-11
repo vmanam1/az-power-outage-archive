@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-10 18:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 24
+    },
+    "outages": [
+        {
+            "latitude": 33.61479570336952,
+            "longitude": -112.17128230301348,
+            "city": "Glendale",
+            "boundary": "Crocus Rd to Thunderbird Rd and 53rd Ave to 52nd Ave",
+            "customers": 24,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-10 09:09:00 MST",
+            "etr": "2026-12-10 11:40:00 MST"
+        }
+    ]
+}
