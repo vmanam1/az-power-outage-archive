@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-11 10:07:44 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 40
+    },
+    "outages": [
+        {
+            "latitude": 33.454707488256346,
+            "longitude": -112.16989591703151,
+            "boundary": "N 55TH  AVE TO N 47TH  AVE AND W ROOSEVELT  ST TO W VAN BUREN  ST",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 07:17 MST",
+            "etr": "2026-12-11 17:00 MST"
+        },
+        {
+            "latitude": 33.52861633336785,
+            "longitude": -112.13595694041649,
+            "boundary": "N 39TH  AVE TO N 31ST  AVE AND W MARYLAND  AVE TO W BETHANY HOME  RD",
+            "customers": 13,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 08:44 MST",
+            "etr": "2026-12-11 13:00 MST"
+        },
+        {
+            "latitude": 33.4112634202289,
+            "longitude": -111.7356099559585,
+            "boundary": "S 40TH  ST TO S 48TH  ST AND E MAIN  ST TO E BROADWAY  RD",
+            "customers": 12,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 08:50 MST",
+            "etr": "2026-12-11 10:49 MST"
+        },
+        {
+            "latitude": 33.291988079837,
+            "longitude": -111.737961936975,
+            "boundary": "S 156TH  ST TO S 164TH  ST AND E SANTAN  FWY TO E WILLIS  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 09:41 MST",
+            "etr": "2026-12-11 10:30 MST"
+        },
+        {
+            "latitude": 33.4297280889285,
+            "longitude": -111.69215449139199,
+            "boundary": "N RECKER  RD TO N POWER  RD AND E BROWN  RD TO E UNIVERSITY  DR",
+            "customers": 12,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 08:56 MST",
+            "etr": "2026-12-11 10:55 MST"
+        }
+    ]
+}
