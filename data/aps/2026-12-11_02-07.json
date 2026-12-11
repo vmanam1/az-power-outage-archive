@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 02:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 1388
+    },
+    "outages": [
+        {
+            "latitude": 33.41133392169406,
+            "longitude": -111.92310110039456,
+            "city": "Tempe",
+            "boundary": "Spence Ave to Vista Del Cerro Dr and Rural Rd to Jenitilly Ln",
+            "customers": 17,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 14:58:00 MST",
+            "etr": "2026-12-10 19:30:00 MST"
+        },
+        {
+            "latitude": 32.37950199993671,
+            "longitude": -112.87497749998015,
+            "city": "Ajo",
+            "boundary": "Childs Mountain To Guest House Rd. And Newell St. To Maple St.",
+            "customers": 1371,
+            "cause": "Service interruption to a major power line",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-10 19:00:00 MST",
+            "etr": "2026-12-10 22:00:00 MST"
+        }
+    ]
+}
