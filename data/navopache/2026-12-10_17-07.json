@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-10 17:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2,
+        "total_customers": 45970
+    },
+    "outages": [
+        {
+            "latitude": 34.510866965384025,
+            "longitude": -109.38530094705378,
+            "customers": 1,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "4 - St Johns",
+            "start_time": "2026-12-10 09:00:50 MST",
+            "etr": null,
+            "incident_id": "536476"
+        },
+        {
+            "latitude": 33.82397807481836,
+            "longitude": -109.98010244621064,
+            "customers": 1,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "3 - Reservation",
+            "start_time": "2026-12-10 16:23:39 MST",
+            "etr": null,
+            "incident_id": "536506"
+        }
+    ]
+}
