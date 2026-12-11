@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-10 22:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 24
+    },
+    "outages": [
+        {
+            "latitude": 33.03186785674134,
+            "longitude": -111.3882517611125,
+            "city": "Florence",
+            "boundary": "12th St. to Butte Ave. and Quartz St. to Main St.",
+            "customers": 7,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 14:55:00 MST",
+            "etr": "2026-12-10 18:15:00 MST"
+        },
+        {
+            "latitude": 33.41133392169406,
+            "longitude": -111.92310110039456,
+            "city": "Tempe",
+            "boundary": "Spence Ave to Vista Del Cerro Dr and Rural Rd to Jenitilly Ln",
+            "customers": 17,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-10 14:58:00 MST",
+            "etr": "2026-12-10 20:50:00 MST"
+        }
+    ]
+}
