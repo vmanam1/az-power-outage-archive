@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 16:07:28 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 44
+    },
+    "outages": [
+        {
+            "latitude": 34.717144111653724,
+            "longitude": -111.98462618868946,
+            "city": "Cottonwood",
+            "boundary": "Territory Trail and Sandy Hollow Ln",
+            "customers": 36,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-11 05:08:00 MST",
+            "etr": "2026-12-11 09:55:00 MST"
+        },
+        {
+            "latitude": 34.18795729700513,
+            "longitude": -114.21735043067835,
+            "city": "Parker",
+            "boundary": "Riverview Dr to Cienega Springs Rd and Riverview Rd.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-11 08:49:00 MST",
+            "etr": "2026-12-11 10:15:00 MST"
+        }
+    ]
+}
