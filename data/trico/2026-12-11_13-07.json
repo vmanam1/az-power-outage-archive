@@ -1,0 +1,92 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2026-12-11 13:07:11 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 33,
+        "total_customers": 58133
+    },
+    "outages": [
+        {
+            "latitude": 32.31378780818435,
+            "longitude": -111.25115569134681,
+            "customers": 1,
+            "cause": "10 CONSTRUCTION",
+            "comments": "Planned outage",
+            "boundary": "Picture Rocks",
+            "start_time": "2026-11-19 07:40:44 MST",
+            "etr": "2026-11-19 12:00:00 MST",
+            "incident_id": "390417"
+        },
+        {
+            "latitude": 32.537011485882424,
+            "longitude": -110.89290755599008,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Pinal County East",
+            "start_time": "2026-12-11 08:24:53 MST",
+            "etr": null,
+            "incident_id": "390825"
+        },
+        {
+            "latitude": 32.17686223656927,
+            "longitude": -111.10943747210439,
+            "customers": 1,
+            "cause": "74 FIRE",
+            "comments": "Planned outage",
+            "boundary": "Bopp Rd",
+            "start_time": "2026-12-06 09:07:05 MST",
+            "etr": null,
+            "incident_id": "390785"
+        },
+        {
+            "latitude": 32.440985132124105,
+            "longitude": -111.07250773076909,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Dove Mountain",
+            "start_time": "2026-12-11 12:38:07 MST",
+            "etr": null,
+            "incident_id": "390832"
+        },
+        {
+            "latitude": 32.134744791407314,
+            "longitude": -111.217504800799,
+            "customers": 27,
+            "cause": "Pending Investigation",
+            "comments": null,
+            "boundary": "Three Points",
+            "start_time": "2026-12-11 11:52:20 MST",
+            "etr": "2026-12-11 14:52:20 MST",
+            "incident_id": "390831"
+        },
+        {
+            "latitude": 31.954076785210997,
+            "longitude": -110.77551571464498,
+            "customers": 1,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Corona de Tucson",
+            "start_time": "2026-12-11 08:13:09 MST",
+            "etr": null,
+            "incident_id": "390823"
+        },
+        {
+            "latitude": 32.4515452388682,
+            "longitude": -111.07734965015116,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Dove Mountain",
+            "start_time": "2026-12-11 12:58:29 MST",
+            "etr": null,
+            "incident_id": "390833"
+        }
+    ]
+}
