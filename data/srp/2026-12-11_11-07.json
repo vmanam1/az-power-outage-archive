@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-11 11:07:34 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 11
+    },
+    "outages": [
+        {
+            "latitude": 33.454707488256346,
+            "longitude": -112.16989591703151,
+            "boundary": "N 55TH  AVE TO N 47TH  AVE AND W ROOSEVELT  ST TO W VAN BUREN  ST",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 07:17 MST",
+            "etr": "2026-12-11 17:00 MST"
+        },
+        {
+            "latitude": 33.291988079837,
+            "longitude": -111.737961936975,
+            "boundary": "S 156TH  ST TO S 164TH  ST AND E SANTAN  FWY TO E WILLIS  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 09:41 MST",
+            "etr": "2026-12-11 12:00 MST"
+        },
+        {
+            "latitude": 33.54418123417565,
+            "longitude": -112.2134019633565,
+            "boundary": "N 75TH  AVE TO N 67TH  AVE AND W NORTHERN  AVE TO W GLENDALE  AVE",
+            "customers": 8,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-11 11:00 MST",
+            "etr": "2026-12-11 12:24 MST"
+        }
+    ]
+}

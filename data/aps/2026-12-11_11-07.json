@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 11:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 25
+    },
+    "outages": [
+        {
+            "latitude": 33.558538946754844,
+            "longitude": -111.95154851762072,
+            "city": "Paradise Valley",
+            "boundary": "Sapphire Ln. to Mockingbird Ln. and 56th St. to 62nd St.",
+            "customers": 5,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-11 02:40:00 MST",
+            "etr": "2026-12-11 05:10:00 MST"
+        },
+        {
+            "latitude": 34.36908389965893,
+            "longitude": -111.2843037892206,
+            "city": "Payson",
+            "boundary": "Scott Dr. and Houston Mesa Rd.",
+            "customers": 20,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-11 03:01:00 MST",
+            "etr": "2026-12-11 07:15:00 MST"
+        }
+    ]
+}
