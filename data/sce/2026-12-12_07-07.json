@@ -1,0 +1,134 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-12 07:07:34 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 10,
+        "customers_affected": 436
+    },
+    "outages": [
+        {
+            "latitude": 33.75996491044245,
+            "longitude": -118.33869810690865,
+            "city": "ROLLING HILLS",
+            "boundary": "Los Angeles County",
+            "customers": 4,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-11 12:49:00 MST",
+            "etr": "2026-12-12 00:30:00 MST",
+            "incident_id": "137080374"
+        },
+        {
+            "latitude": 33.92827213716511,
+            "longitude": -118.412337469985,
+            "city": "EL SEGUNDO",
+            "boundary": "Los Angeles County",
+            "customers": 20,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-11 22:17:33 MST",
+            "etr": null,
+            "incident_id": "137082146"
+        },
+        {
+            "latitude": 34.1186641595282,
+            "longitude": -117.45391063439938,
+            "city": "FONTANA",
+            "boundary": "San Bernardino County",
+            "customers": 65,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-12 04:19:23 MST",
+            "etr": "2026-12-12 09:30:00 MST",
+            "incident_id": "137082648"
+        },
+        {
+            "latitude": 34.21383279138551,
+            "longitude": -117.50068581961533,
+            "city": "Unincorporated Area",
+            "boundary": "San Bernardino County",
+            "customers": 4,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-08 09:00:00 MST",
+            "etr": "2026-12-12 17:00:00 MST",
+            "incident_id": "136979060"
+        },
+        {
+            "latitude": 33.59982088381005,
+            "longitude": -117.89471373860263,
+            "city": "NEWPORT BEACH",
+            "boundary": "Orange County",
+            "customers": 176,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-12 06:17:21 MST",
+            "etr": "2026-12-12 09:30:00 MST",
+            "incident_id": "137082719"
+        },
+        {
+            "latitude": 33.83669294278278,
+            "longitude": -116.54075149330367,
+            "city": "PALM SPRINGS",
+            "boundary": "Riverside County",
+            "customers": 9,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-11 23:52:16 MST",
+            "etr": "2026-12-12 08:30:00 MST",
+            "incident_id": "137082350"
+        },
+        {
+            "latitude": 33.95338492124513,
+            "longitude": -118.2363094567381,
+            "city": "FLORENCE-GRAHAM",
+            "boundary": "Los Angeles County",
+            "customers": 18,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-12 06:28:50 MST",
+            "etr": "2026-12-12 07:00:00 MST",
+            "incident_id": "137082721"
+        },
+        {
+            "latitude": 33.891735296151246,
+            "longitude": -118.35981695665589,
+            "city": "LAWNDALE",
+            "boundary": "Los Angeles County",
+            "customers": 111,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-12 02:56:57 MST",
+            "etr": "2026-12-12 11:00:00 MST",
+            "incident_id": "137082565"
+        },
+        {
+            "latitude": 33.76795100867074,
+            "longitude": -117.85498327749038,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 0,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-11 22:00:00 MST",
+            "etr": "2026-12-12 11:00:00 MST",
+            "incident_id": "137037227"
+        },
+        {
+            "latitude": 34.046365475562475,
+            "longitude": -117.17497285828556,
+            "city": "REDLANDS",
+            "boundary": "San Bernardino County",
+            "customers": 29,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-11 22:18:00 MST",
+            "etr": "2026-12-12 16:30:00 MST",
+            "incident_id": "137082126"
+        }
+    ]
+}
