@@ -43,7 +43,7 @@ Three ideas to hold onto:
 
 ---
 
-## 3. The eleven utilities we track
+## 3. The sixteen utilities we track
 
 | Code | Utility | How we read it |
 | --- | --- | --- |
@@ -58,8 +58,13 @@ Three ideas to hold onto:
 | `navopache` | Navopache Electric Cooperative | NISC hosted outage map (JSON) |
 | `dixie` | Dixie Power (AZ Strip corner; UT filtered) | NISC hosted outage map (JSON) |
 | `garkane` | Garkane Energy (AZ Strip; UT filtered) | NISC hosted outage map (JSON) |
+| `pge` | Pacific Gas and Electric (CA) | Esri-hosted ArcGIS MapServer (JSON) |
+| `sce` | Southern California Edison (CA) | Esri-hosted ArcGIS MapServer (JSON) |
+| `sdge` | San Diego Gas & Electric (CA) | Kubra Storm Center (JSON tiles) |
+| `ladwp` | Los Angeles Dept. of Water and Power (CA) | ArcGIS Online FeatureServer (JSON) |
+| `pnm` | PNM (NM) | Kubra Storm Center (JSON tiles) |
 
-All eleven are read with plain web requests — no browser automation anywhere. Each utility has its own small reader ("provider") in the `providers/` folder of the code, and every record passes strict validation before it's allowed into the archive (bad data fails loudly rather than being silently saved wrong).
+All sixteen are read with plain web requests — no browser automation anywhere. Each utility has its own small reader ("provider") in the `providers/` folder of the code, and every record passes strict validation before it's allowed into the archive (bad data fails loudly rather than being silently saved wrong).
 
 ---
 

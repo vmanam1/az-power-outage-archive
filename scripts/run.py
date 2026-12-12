@@ -1,7 +1,7 @@
 from providers.aps import APSProvider
 from scripts.archive import save_snapshot
 from scripts.logger import logger
-from scripts.utils import current_time, filter_snapshot_to_arizona
+from scripts.utils import current_time, filter_snapshot_to_state, state_for
 from providers.srp import SRPProvider
 from providers.ssvec import SSVECProvider
 from providers.dixie import DixieProvider
@@ -12,6 +12,11 @@ from providers.navopache import NavopacheProvider
 from providers.trico import TricoProvider
 from providers.tep import TEPProvider
 from providers.ues import UESProvider
+from providers.pge import PGEProvider
+from providers.sce import SCEProvider
+from providers.sdge import SDGEProvider
+from providers.ladwp import LADWPProvider
+from providers.pnm import PNMProvider
 
 def run_providers(providers, scraped_at=None):
     # Capture one timestamp for the whole run so every provider in this cycle
@@ -27,15 +32,17 @@ def run_providers(providers, scraped_at=None):
         try:
             data = provider.fetch_data()
 
-            # This is an Arizona-only archive, but some tracked utilities
-            # also serve neighboring states (Navopache extends into New
-            # Mexico). Enforce the boundary centrally so it holds for every
-            # provider, present and future.
-            data, dropped, dropped_customers = filter_snapshot_to_arizona(data)
+            # Each provider's series covers its own state only, but some
+            # tracked utilities also serve neighboring states (Navopache
+            # extends into New Mexico, Dixie and Garkane into Utah). Enforce
+            # the boundary centrally so it holds for every provider, present
+            # and future (scripts/utils.py: PROVIDER_STATES).
+            state = state_for(provider.name)
+            data, dropped, dropped_customers = filter_snapshot_to_state(data, state)
             if dropped:
                 logger.info(
-                    "%s: excluded %d outage(s) outside Arizona (%d customers)",
-                    provider.name, dropped, dropped_customers,
+                    "%s: excluded %d outage(s) outside %s (%d customers)",
+                    provider.name, dropped, state, dropped_customers,
                 )
 
             provider.validate_snapshot(data)
@@ -74,6 +81,13 @@ def main():
         NavopacheProvider(),
         DixieProvider(),
         GarkaneProvider(),
+        # California
+        PGEProvider(),
+        SCEProvider(),
+        SDGEProvider(),
+        LADWPProvider(),
+        # New Mexico
+        PNMProvider(),
     ]
 
     run_providers(providers)

@@ -2,6 +2,7 @@ import math
 from datetime import datetime
 
 from dashboard.geo import derived_boundary, derived_city, nearest_place, DERIVED_PREFIX
+from scripts.utils import state_for
 
 def normalize_time(val):
     """
@@ -101,6 +102,7 @@ def normalize_outage(outage, provider_name):
         boundary = str(boundary).strip() or None
 
     provider_key = provider_name.lower()
+    state = state_for(provider_key)
 
     # Fallback 1: the co-op region polygons (same names the collector now
     # assigns at scrape time) cover records archived before that existed.
@@ -110,16 +112,16 @@ def normalize_outage(outage, provider_name):
     # Fallback 2: the nearest-place lookup, phrased as an area, so the
     # boundary column is filled for providers that publish nothing at all.
     if not boundary and has_coords:
-        place = nearest_place(lat, lng)
+        place = nearest_place(lat, lng, state)
         if place:
             boundary = f"{DERIVED_PREFIX}{place} area"
 
     # City: prefer what the utility published; otherwise derive the nearest
-    # Arizona place from the coordinates, marked with "≈" so a derived region
+    # place in the provider's state from the coordinates, marked with "≈" so a derived region
     # is never mistaken for a published one.
     city = outage.get("city") or None
     if not city and has_coords:
-        city = derived_city(lat, lng)
+        city = derived_city(lat, lng, state)
 
     return {
         "provider": provider_name.lower(),

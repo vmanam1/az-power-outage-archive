@@ -6,7 +6,7 @@ import time
 from datetime import datetime
 from dashboard.cache import global_cache
 from dashboard.normalizer import normalize_outage, normalize_time
-from scripts.utils import ARIZONA_TZ, is_in_arizona
+from scripts.utils import ARIZONA_TZ, is_in_state, state_for
 
 logger = logging.getLogger("outage_dashboard")
 
@@ -23,8 +23,9 @@ class DataQualityStats:
         self.malformed_files = 0
         self.missing_coords = 0
         self.invalid_coords = 0
-        # Records archived before the Arizona-only collector filter existed
-        # (e.g. Navopache's New Mexico territory) are hidden at read time.
+        # Records outside their provider's own state (e.g. Navopache's New
+        # Mexico territory in snapshots archived before the collector filter
+        # existed) are hidden at read time.
         self.out_of_state = 0
         self.total_snapshots = 0
 
@@ -155,6 +156,7 @@ def parse_snapshot_file(file_path, provider_name, stats):
     if not isinstance(raw_outages, list):
         raw_outages = []
 
+    state = state_for(provider_name)
     normalized_outages = []
     file_missing_coords = 0
     file_invalid_coords = 0
@@ -168,13 +170,13 @@ def parse_snapshot_file(file_path, provider_name, stats):
 
         norm = normalize_outage(out, provider_name)
 
-        # This is an Arizona-only archive: hide records outside the state
-        # (older snapshots predate the collector-side filter). Records
-        # without coordinates cannot be judged and are kept.
+        # Each provider's series covers its own state only: hide records
+        # outside it (older snapshots predate the collector-side filter).
+        # Records without coordinates cannot be judged and are kept.
         norm_lat = norm.get("latitude")
         norm_lng = norm.get("longitude")
-        if norm_lat is not None and norm_lng is not None and not is_in_arizona(
-            norm_lat, norm_lng
+        if norm_lat is not None and norm_lng is not None and not is_in_state(
+            norm_lat, norm_lng, state
         ):
             file_out_of_state += 1
             continue

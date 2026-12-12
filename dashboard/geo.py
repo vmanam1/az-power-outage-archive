@@ -3,11 +3,18 @@ import math
 import os
 
 # Nearest-place lookup used to derive a City/Region for providers that do not
-# publish one. Backed by the US Census 2023 gazetteer of Arizona incorporated
-# places and CDPs (dashboard/az_places.json). Derived names are display-only:
-# the archive files keep exactly what each utility published.
+# publish one. Backed by the US Census 2023 gazetteer of incorporated places
+# and CDPs, one file per state (dashboard/az_places.json, and ca_places.json /
+# nm_places.json when present). A state without a file simply gets no derived
+# names. Derived names are display-only: the archive files keep exactly what
+# each utility published.
 
-_PLACES_FILE = os.path.join(os.path.dirname(__file__), "az_places.json")
+_PLACES_DIR = os.path.dirname(__file__)
+_PLACES_FILES = {
+    "AZ": "az_places.json",
+    "CA": "ca_places.json",
+    "NM": "nm_places.json",
+}
 
 # Beyond this distance the nearest town stops being a meaningful label for an
 # outage location (remote desert/forest land), so no name is derived.
@@ -17,30 +24,33 @@ MAX_DISTANCE_KM = 50.0
 # utility-published city.
 DERIVED_PREFIX = "≈ "  # "≈ "
 
-_places = None
+_places = {}
 
 
-def _load_places():
-    global _places
-    if _places is None:
-        try:
-            with open(_PLACES_FILE, encoding="utf-8") as f:
-                _places = [
-                    (name, math.radians(lat), math.radians(lng), lat)
-                    for name, lat, lng in json.load(f)
-                ]
-        except (OSError, ValueError):
-            _places = []
-    return _places
+def _load_places(state="AZ"):
+    if state not in _places:
+        filename = _PLACES_FILES.get(state)
+        loaded = []
+        if filename:
+            try:
+                with open(os.path.join(_PLACES_DIR, filename), encoding="utf-8") as f:
+                    loaded = [
+                        (name, math.radians(lat), math.radians(lng), lat)
+                        for name, lat, lng in json.load(f)
+                    ]
+            except (OSError, ValueError):
+                loaded = []
+        _places[state] = loaded
+    return _places[state]
 
 
-def nearest_place(latitude, longitude):
+def nearest_place(latitude, longitude, state="AZ"):
     """
-    Returns the name of the closest known Arizona place to the given WGS84
-    coordinate, or None when the point is farther than MAX_DISTANCE_KM from
-    everything (or the place list is unavailable).
+    Returns the name of the closest known place in the given state to the
+    WGS84 coordinate, or None when the point is farther than MAX_DISTANCE_KM
+    from everything (or the state has no place list).
     """
-    places = _load_places()
+    places = _load_places(state)
     if not places or latitude is None or longitude is None:
         return None
 
@@ -68,12 +78,12 @@ def nearest_place(latitude, longitude):
     return best_name
 
 
-def derived_city(latitude, longitude):
+def derived_city(latitude, longitude, state="AZ"):
     """
     Returns a display-ready derived city label ("≈ Marana") for a coordinate,
     or None when no meaningful place is nearby.
     """
-    name = nearest_place(latitude, longitude)
+    name = nearest_place(latitude, longitude, state)
     return f"{DERIVED_PREFIX}{name}" if name else None
 
 

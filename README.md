@@ -2,7 +2,7 @@
 
 Utilities show you outages on a live map, but once an outage clears, that information is gone — there's no public record of what happened, where, or for how long. This project keeps one.
 
-Every hour a collector — a Raspberry Pi running on a systemd timer — polls eleven electric utilities serving Arizona, normalizes their wildly different data formats into one shape, and commits a timestamped JSON snapshot to this repo. Over time that builds a searchable history of who lost power and when. A bundled Flask dashboard — the **Arizona Power Outage Explorer** — reads those snapshots straight off disk and turns them into a map, charts, a filterable table, and CSV export.
+Every hour a collector — a Raspberry Pi running on a systemd timer — polls sixteen electric utilities in Arizona, California and New Mexico, normalizes their wildly different data formats into one shape, and commits a timestamped JSON snapshot to this repo. Over time that builds a searchable history of who lost power and when. A bundled Flask dashboard — the **Arizona Power Outage Explorer** — reads those snapshots straight off disk and turns them into a map, charts, a filterable table, and CSV export.
 
 > [!IMPORTANT]
 > This is a research and history tool, not an emergency service. Utility feeds can be delayed, incomplete, or down entirely, and this archive inherits all of those gaps. For anything that actually matters — reporting an outage, checking current status, staying safe — go to your utility's own site.
@@ -17,13 +17,18 @@ Every hour a collector — a Raspberry Pi running on a systemd timer — polls e
 | `ues` | UniSource Energy Services | [UES Electric Outage Map](https://www.uesaz.com/electric-outage-map/) | Map feed API (shares TEP's backend) |
 | `ssvec` | Sulphur Springs Valley Electric Cooperative | [SSVEC Outage Center](https://www.ssvec.org/outage/) | ArcGIS REST API |
 | `trico` | Trico Electric Cooperative | [Trico Outage Map](https://trico.outagemap.coop/) | NISC hosted outage map (JSON) |
-| `ed3` | Electrical District No. 3 | [ED3 Outage Map](https://ed3online.outagemap.coop/) | NISC hosted outage map (JSON) |
+| `ed3` | Electrical District No. 3 | [ED3 Outage Map](https://ed3online.outagemap.coop/) | NISC hosted outage map (JSON); was an XML service until Sept 1 2026 |
 | `mohave` | Mohave Electric Cooperative | [Mohave Outage Map](https://mohaveelectric.outagemap.coop/) | NISC hosted outage map (JSON) |
 | `navopache` | Navopache Electric Cooperative | [Navopache Outage Map](https://navopache.outagemap.coop/) | NISC hosted outage map (JSON) |
 | `dixie` | Dixie Power | [Dixie Outage Map](https://dixiepower.outagemap.coop/) | NISC hosted outage map (JSON) — AZ Strip corner (Beaver Dam/Littlefield); UT records filtered |
 | `garkane` | Garkane Energy Cooperative | [Garkane Outage Map](https://garkaneenergy.outagemap.coop/) | NISC hosted outage map (JSON) — AZ Strip (Fredonia/Colorado City); UT records filtered |
+| `pge` | Pacific Gas and Electric (CA) | [PG&E Outage Map](https://pgealerts.alerts.pge.com/outage-tools/outage-map/) | Esri-hosted ArcGIS MapServer, layers 2–5 (includes PSPS shutoffs) |
+| `sce` | Southern California Edison (CA) | [SCE Outage Center](https://www.sce.com/outages-safety/outage-center/check-outage-status) | Esri-hosted ArcGIS MapServer, current outages only (not scheduled work) |
+| `sdge` | San Diego Gas & Electric (CA) | [SDG&E Outage Map](https://outage.sdge.com/) | Kubra Storm Center (JSON tiles) |
+| `ladwp` | Los Angeles Department of Water and Power (CA) | [LADWP Power Outage Map](https://www.ladwp.com/outages/power-outage-map) | ArcGIS Online FeatureServer (no start times) |
+| `pnm` | PNM (NM) | [PNM Outage Map](https://outagemap.pnm.com/) | Kubra Storm Center (JSON tiles) |
 
-Every provider hands out JSON or XML if you ask the right endpoint — including the five co-ops on NISC's platform (Trico, Mohave, Navopache, Dixie, Garkane), whose hosted outage maps read static JSON from `outagemap-data.cloud.coop`. Each outage there carries its coordinates as Web Mercator offsets from the map's configured extent, which the collector converts back to latitude/longitude (the decode matches the utilities' own map markers exactly). Earlier versions drove the legacy NISC maps with headless Chrome + Selenium; that dependency is gone.
+Every provider hands out JSON if you ask the right endpoint — including the six utilities on NISC's platform (Trico, ED3, Mohave, Navopache, Dixie, Garkane), whose hosted outage maps read static JSON from `outagemap-data.cloud.coop`. Each outage there carries its coordinates as Web Mercator offsets from the map's configured extent, which the collector converts back to latitude/longitude (the decode matches the utilities' own map markers exactly). Earlier versions drove the legacy NISC maps with headless Chrome + Selenium; that dependency is gone.
 
 ## How collection works
 
@@ -31,7 +36,7 @@ Each provider is its own class under `providers/`, and they all share a small co
 
 The runner (`scripts/run.py`) fetches every provider in turn and keeps going if one blows up, so a single flaky endpoint never throws away the good snapshots from the other eight. It does exit non-zero at the end if any provider failed — but the collector commits the snapshots that did succeed first, and treats that exit code separately from whether the run is *healthy* (see [Automation](#automation)).
 
-This is an **Arizona-only** archive. Some tracked utilities also serve neighboring states — Navopache's territory extends well into New Mexico — so the runner drops any outage whose coordinates fall outside Arizona's bounding box before a snapshot is written (`scripts/utils.py: filter_snapshot_to_arizona`), logging what it excluded. The dashboard applies the same rule when reading, which also hides out-of-state records in snapshots archived before this filter existed; the count of hidden records is reported in `/api/metadata` as `out_of_state_excluded`.
+Each provider's series covers **one state** (`scripts/utils.py: PROVIDER_STATES`): Arizona for the original eleven, California for PG&E, SCE, SDG&E and LADWP, and New Mexico for PNM. Some utilities also serve neighboring states — Navopache's territory extends well into New Mexico, Dixie's and Garkane's into Utah — so the runner drops any outage whose coordinates fall outside its provider's state bounding box before a snapshot is written (`scripts/utils.py: filter_snapshot_to_state`), logging what it excluded. All times are stored in Arizona time (MST, no daylight saving), whatever the utility's own zone. The dashboard applies the same rule when reading, which also hides out-of-state records in snapshots archived before this filter existed; the count of hidden records is reported in `/api/metadata` as `out_of_state_excluded`.
 
 Every run archives one snapshot per provider — even when nothing changed since the last hour — so the archive has a regular, complete hourly cadence you can reason over (a flat line is data too). All providers in a single run share one timestamp, so a given run's files line up to the minute. If you'd rather skip identical snapshots, `save_snapshot(..., dedupe=True)` restores the old skip-unchanged behavior.
 

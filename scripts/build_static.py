@@ -18,16 +18,30 @@ Output (all JSON, written into --out):
                      unfiltered outage/customer totals (drives the timeline
                      and tells the browser which month files to load)
     latest.json      the newest snapshot of each provider (the default view)
-    months/YYYY-MM.json  every snapshot scraped in that month, with its
-                     normalized outages
+    months/YYYY-MM.json  every Arizona snapshot scraped in that month, with
+                     its normalized outages
+    months/YYYY-MM.<state>.json  the same for each other published state,
+                     e.g. months/2026-12.ca.json, so a visitor only downloads
+                     the states they look at
     public-summary.json  aggregate numbers for the public landing page (live
                      counts, 90-day trend, outage length and size shares).
                      The only file the site serves without the dashboard
                      password, so it holds totals across all utilities and
                      never names a utility.
 
+When the published utilities span more than one state, index.json and
+metadata.json also carry "provider_states" (provider -> state), and
+public-summary.json carries a "states" block with the same numbers for each
+state. With one state the output is exactly as before, so the current site
+keeps working until it is updated to read the per-state files.
+
+Only providers in the published states are included: ``--states`` or the
+PUBLISHED_STATES environment variable, a comma-separated list such as
+"AZ,CA,NM" (default "AZ"). The collector archives every state, so this lets
+new states accumulate history before the website is ready to show them.
+
 Records are normalized with the dashboard's own code (dashboard/), so the
-derived "≈" regions, the Arizona-only filter and the data-quality counts are
+derived "≈" regions, the per-state filter and the data-quality counts are
 identical to the Flask dashboard. A file is only rewritten when its content
 changes, so its timestamp stays put and rsync skips it. Exits non-zero on
 failure. Uses only the standard library plus this repository's modules.
@@ -49,8 +63,14 @@ if not __package__:
 
 from dashboard.archive_reader import archive_fingerprint, scan_archive  # noqa: E402
 from dashboard.filters import get_outage_key  # noqa: E402
+from scripts.utils import STATE_BOUNDS, state_for  # noqa: E402
 
 FORMAT_VERSION = 1
+DEFAULT_PUBLISHED_STATES = "AZ"
+# Month files for this state keep the original name (months/YYYY-MM.json);
+# other states get a suffix. data.js applies the same rule.
+UNSUFFIXED_STATE = "AZ"
+STATE_NAMES = {"AZ": "Arizona", "CA": "California", "NM": "New Mexico"}
 
 # Public landing-page summary (public-summary.json).
 LIVE_WINDOW = timedelta(hours=2)   # a utility counts as reporting if its newest
@@ -161,7 +181,13 @@ def _bin(value, edges):
     return len(edges)
 
 
-def build_public_summary(snapshots):
+def month_file(month, state):
+    if state == UNSUFFIXED_STATE:
+        return f"months/{month}.json"
+    return f"months/{month}.{state.lower()}.json"
+
+
+def build_public_summary(snapshots, first_day=None):
     """Totals across all utilities for the public landing page.
 
     Outages are deduplicated with the dashboard's own key (get_outage_key), so
@@ -170,7 +196,9 @@ def build_public_summary(snapshots):
     plus half an hour, so it is approximate and outages that start and end
     between two hourly checks are never seen. The trend and the shares use
     whole days ending the day before the newest snapshot, which keeps
-    partial days and collection start dates out of them.
+    partial days and collection start dates out of them. ``first_day``, if
+    given, moves the start of that window later (a state collected for less
+    than 90 days); the trend can then be shorter than 90 days, or empty.
     """
     newest = None
     newest_label = None
@@ -214,7 +242,9 @@ def build_public_summary(snapshots):
 
     end = newest.date() - timedelta(days=1)
     start = end - timedelta(days=TREND_DAYS - 1)
-    daily = [0] * TREND_DAYS
+    if first_day is not None and first_day > start:
+        start = first_day
+    daily = [0] * max(0, (end - start).days + 1)
     duration = [0] * (len(DURATION_BINS) + 1)
     size = [0] * (len(SIZE_BINS) + 1)
     for key, rec in seen.items():
@@ -246,14 +276,39 @@ def build_public_summary(snapshots):
     }
 
 
-def build(data_dir, out_dir):
+class PublishedStats:
+    """Data-quality counts for the published providers only."""
+
+    def __init__(self, snapshots, archive_stats):
+        self.total_snapshots = len(snapshots)
+        # Unreadable files can't be tied to a provider; report them all.
+        self.malformed_files = archive_stats.malformed_files
+        self.missing_coords = sum(s["stats"]["missing_coords"] for s in snapshots)
+        self.invalid_coords = sum(s["stats"]["invalid_coords"] for s in snapshots)
+        self.out_of_state = sum(s["stats"].get("out_of_state", 0) for s in snapshots)
+
+
+def parse_states(value):
+    states = [s.strip().upper() for s in str(value or "").split(",") if s.strip()]
+    unknown = [s for s in states if s not in STATE_BOUNDS]
+    if not states or unknown:
+        raise SystemExit(
+            f"invalid published states {value!r}; use a comma-separated list "
+            f"of {', '.join(sorted(STATE_BOUNDS))}"
+        )
+    return states
+
+
+def build(data_dir, out_dir, states=(DEFAULT_PUBLISHED_STATES,)):
     if not os.path.isdir(data_dir):
         raise SystemExit(f"data directory not found: {data_dir}")
 
     file_count, max_mtime = archive_fingerprint(data_dir)
-    snapshots, stats = scan_archive(data_dir)
+    snapshots, archive_stats = scan_archive(data_dir)
+    snapshots = [s for s in snapshots if state_for(s["provider"]) in states]
+    stats = PublishedStats(snapshots, archive_stats)
     if not snapshots:
-        raise SystemExit(f"no readable snapshots under {data_dir}")
+        raise SystemExit(f"no readable snapshots under {data_dir} for {','.join(states)}")
 
     # Deterministic order regardless of filesystem listing order.
     snapshots = sorted(
@@ -267,12 +322,15 @@ def build(data_dir, out_dir):
     # data.js uses this list to restore the null fields compact_outage drops.
     fields = next((list(s["outages"][0].keys()) for s in snapshots if s["outages"]), [])
 
-    months = defaultdict(list)
+    provider_states = {p: state_for(p) for p in providers}
+    multi_state = len(set(provider_states.values())) > 1
+
+    months = defaultdict(list)       # (month, state) -> entries
     index_rows = []
     latest = {}
     for s in snapshots:
         entry = snapshot_entry(s)
-        months[s["scraped_at"][:7]].append(entry)
+        months[(s["scraped_at"][:7], provider_states[s["provider"]])].append(entry)
         index_rows.append([
             provider_index[s["provider"]],
             s["scraped_at"],
@@ -293,29 +351,38 @@ def build(data_dir, out_dir):
         if write_if_changed(os.path.join(out_dir, rel), dumps(obj)):
             changed.append(rel)
 
-    for month, entries in sorted(months.items()):
-        put(f"months/{month}.json", {"v": FORMAT_VERSION, "month": month, "snapshots": entries})
+    month_files = {}
+    for (month, state), entries in sorted(months.items()):
+        rel = month_file(month, state)
+        month_files[rel] = True
+        put(rel, {"v": FORMAT_VERSION, "month": month, "snapshots": entries})
 
-    # Remove month files for months no longer in the archive.
-    wanted = {f"{m}.json" for m in months}
+    # Remove month files for months (or states) no longer published.
     for name in os.listdir(months_dir):
-        if name.endswith(".json") and name not in wanted:
+        if name.endswith(".json") and f"months/{name}" not in month_files:
             os.unlink(os.path.join(months_dir, name))
             changed.append(f"months/{name} (removed)")
 
-    put("index.json", {
+    index = {
         "v": FORMAT_VERSION,
         "providers": providers,
         "fields": fields,
-        "months": sorted(months),
+        "months": sorted({month for month, _ in months}),
         "snapshots": index_rows,
-    })
+    }
+    metadata = build_metadata(snapshots, stats)
+    summary = build_public_summary(snapshots)
+    if multi_state:
+        index["provider_states"] = provider_states
+        metadata["provider_states"] = provider_states
+        summary["states"] = build_state_summaries(snapshots, provider_states)
+    put("index.json", index)
     put("latest.json", {
         "v": FORMAT_VERSION,
         "snapshots": [latest[p] for p in providers],
     })
-    put("metadata.json", build_metadata(snapshots, stats))
-    put("public-summary.json", build_public_summary(snapshots))
+    put("metadata.json", metadata)
+    put("public-summary.json", summary)
     # Written last: a status change tells open pages to reload, so everything
     # it points at must already be in place.
     put("status.json", {
@@ -324,19 +391,51 @@ def build(data_dir, out_dir):
         "max_mtime": max_mtime,
     })
 
-    return len(snapshots), len(months), changed
+    return len(snapshots), len(month_files), changed
+
+
+def build_state_summaries(snapshots, provider_states):
+    """public-summary.json's "states" block: each state's own numbers.
+
+    A state's trend starts on its first whole day of collection, so a newly
+    added state shows only the days it has actually been collected.
+    """
+    out = {}
+    for state in sorted(set(provider_states.values()), key=_state_order):
+        mine = [s for s in snapshots if provider_states[s["provider"]] == state]
+        days = [t.date() for t in (_parse_time(s.get("scraped_at")) for s in mine) if t]
+        if not days:
+            continue
+        summary = build_public_summary(mine, first_day=min(days) + timedelta(days=1))
+        if summary is None:
+            continue
+        del summary["v"], summary["as_of"]
+        out[state] = {"name": STATE_NAMES.get(state, state), **summary}
+    return out
+
+
+def _state_order(state):
+    order = list(STATE_NAMES)
+    return (order.index(state) if state in order else len(order), state)
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--data", default="data", help="snapshot archive root (default: data)")
     parser.add_argument("--out", default="build/site-data", help="output folder (default: build/site-data)")
+    parser.add_argument(
+        "--states",
+        default=os.environ.get("PUBLISHED_STATES") or DEFAULT_PUBLISHED_STATES,
+        help="comma-separated states to publish, e.g. AZ,CA,NM "
+             "(default: $PUBLISHED_STATES, else AZ)",
+    )
     args = parser.parse_args(argv)
+    states = parse_states(args.states)
 
     os.makedirs(args.out, exist_ok=True)
-    count, month_count, changed = build(args.data, args.out)
+    count, month_count, changed = build(args.data, args.out, states)
     print(
-        f"build_static: {count} snapshots, {month_count} month files; "
+        f"build_static: {','.join(states)}: {count} snapshots, {month_count} month files; "
         f"{len(changed)} file(s) updated: {', '.join(changed) if changed else 'none'}"
     )
     return 0
