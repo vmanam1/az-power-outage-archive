@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 21:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 11
+    },
+    "outages": [
+        {
+            "latitude": 33.398119216001874,
+            "longitude": -110.79431553369312,
+            "city": "Globe",
+            "boundary": "Euclid Hill to Hackney Hill Rd and Gleason St",
+            "customers": 11,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-11 11:50:00 MST",
+            "etr": "2026-12-11 15:10:00 MST"
+        }
+    ]
+}
