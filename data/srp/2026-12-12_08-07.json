@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-12 08:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 33.50963987270965,
+            "longitude": -112.224762721947,
+            "boundary": "N 79TH  AVE TO N 75TH  AVE AND W MISSOURI  AVE TO W CAMPBELL  AVE",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-12 07:34 MST",
+            "etr": "2026-12-12 09:32 MST"
+        },
+        {
+            "latitude": 33.22076689522565,
+            "longitude": -111.633787001985,
+            "boundary": "S 204TH  ST TO S ACHILLES  WAY AND E CLOUD  RD TO E SAN TAN  BLVD",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-12 08:02 MST",
+            "etr": "2026-12-12 09:59 MST"
+        }
+    ]
+}
