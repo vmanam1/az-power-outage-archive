@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-11 20:07:54 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 25
+    },
+    "outages": [
+        {
+            "latitude": 34.104889000000064,
+            "longitude": -118.23014299999996,
+            "city": "GLASSELL PARK",
+            "customers": 20,
+            "cause": null,
+            "comments": "UNASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-11 23:00:00 MST"
+        },
+        {
+            "latitude": 34.18406000000004,
+            "longitude": -118.44727799999998,
+            "city": "VAN NUYS",
+            "customers": 5,
+            "cause": null,
+            "comments": "WORKING",
+            "start_time": null,
+            "etr": "2026-12-11 22:30:00 MST"
+        }
+    ]
+}

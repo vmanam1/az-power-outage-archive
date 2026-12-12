@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-11 20:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 24
+    },
+    "outages": [
+        {
+            "latitude": 34.717144111653724,
+            "longitude": -111.98462618868946,
+            "city": "Cottonwood",
+            "boundary": "Territory Trail and Sandy Hollow Ln",
+            "customers": 13,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-11 05:08:00 MST",
+            "etr": "2026-12-11 14:15:00 MST"
+        },
+        {
+            "latitude": 33.398119216001874,
+            "longitude": -110.79431553369312,
+            "city": "Globe",
+            "boundary": "Euclid Hill to Hackney Hill Rd and Gleason St",
+            "customers": 11,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-11 11:50:00 MST",
+            "etr": "2026-12-11 15:10:00 MST"
+        }
+    ]
+}
