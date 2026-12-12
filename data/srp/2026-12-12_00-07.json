@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-12 00:07:14 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 33.73468221272755,
+            "longitude": -111.7052981343335,
+            "boundary": "N 172ND  ST TO N 176TH  ST AND E RIO VERDE  DR TO NON-DEDICATED  ",
+            "customers": 3,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-11 22:26 MST",
+            "etr": "2026-12-12 02:30 MST"
+        },
+        {
+            "latitude": 33.39135860889925,
+            "longitude": -111.9401759034595,
+            "boundary": "S HARDY  DR TO S COLLEGE  AVE AND W ALAMEDA  DR TO W SUPERSTITION  FWY",
+            "customers": 6,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-11 20:37 MST",
+            "etr": "2026-12-12 04:37 MST"
+        },
+        {
+            "latitude": 33.39135860889925,
+            "longitude": -111.9401759034595,
+            "boundary": "S HARDY  DR TO S COLLEGE  AVE AND W ALAMEDA  DR TO W SUPERSTITION  FWY",
+            "customers": 6,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-11 20:37 MST",
+            "etr": "2026-12-12 04:37 MST"
+        }
+    ]
+}
