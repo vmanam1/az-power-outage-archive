@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-20 12:07:11 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 34.20721600000007,
+            "longitude": -118.51965099999995,
+            "city": "RESEDA",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-20 12:30:00 MST"
+        },
+        {
+            "latitude": 34.060895000000066,
+            "longitude": -118.34982499999995,
+            "city": "MID-WILSHIRE",
+            "customers": 1,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-20 15:00:00 MST"
+        }
+    ]
+}
