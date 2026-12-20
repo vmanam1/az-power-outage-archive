@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-20 13:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 11
+    },
+    "outages": [
+        {
+            "latitude": 33.39854771567034,
+            "longitude": -110.7940510175712,
+            "city": "Globe",
+            "boundary": "Banker Ave. to Euclid Ln. and Maurel St.",
+            "customers": 11,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-20 05:07:00 MST",
+            "etr": "2026-12-20 08:30:00 MST"
+        }
+    ]
+}
