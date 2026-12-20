@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-20 10:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 7
+    },
+    "outages": [
+        {
+            "latitude": 33.32901725180643,
+            "longitude": -112.73008949532735,
+            "city": "Arlington",
+            "boundary": "Narramore Rd. to Arlington Canal Rd. and 319th Ave. to 307th Ave.",
+            "customers": 7,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2026-12-19 22:46:00 MST",
+            "etr": "2026-12-20 04:00:00 MST"
+        }
+    ]
+}

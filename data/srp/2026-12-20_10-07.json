@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-20 10:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 28
+    },
+    "outages": [
+        {
+            "latitude": 33.3613210811948,
+            "longitude": -112.08406213460151,
+            "boundary": "S 15TH  AVE TO S CENTRAL  AVE AND W SOUTH MOUNTAIN  AVE TO W OLNEY  AVE",
+            "customers": 28,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-20 07:57 MST",
+            "etr": "2026-12-20 13:55 MST"
+        }
+    ]
+}
