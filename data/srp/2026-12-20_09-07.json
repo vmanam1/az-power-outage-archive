@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-20 09:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 124
+    },
+    "outages": [
+        {
+            "latitude": 33.41573025523495,
+            "longitude": -111.58744246985651,
+            "boundary": "N SIGNAL BUTTE  RD TO N MERIDIAN  RD AND E UNIVERSITY  DR TO E BROADWAY  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-20 07:32 MST",
+            "etr": "2026-12-20 14:30 MST"
+        },
+        {
+            "latitude": 33.3613210811948,
+            "longitude": -112.08406213460151,
+            "boundary": "S 15TH  AVE TO S CENTRAL  AVE AND W SOUTH MOUNTAIN  AVE TO W OLNEY  AVE",
+            "customers": 28,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-20 07:57 MST",
+            "etr": "2026-12-20 13:55 MST"
+        },
+        {
+            "latitude": 33.4028870152129,
+            "longitude": -111.7688558739255,
+            "boundary": "S 24TH  ST TO S 32ND  ST AND E BROADWAY  RD TO E SOUTHERN  AVE",
+            "customers": 86,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-20 09:00 MST",
+            "etr": "2026-12-20 09:35 MST"
+        }
+    ]
+}
