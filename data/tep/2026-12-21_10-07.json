@@ -1,0 +1,57 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-21 10:07:24 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 12,
+        "map_last_refreshed": "Dec 21, 10:05 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.30445879174292,
+            "longitude": -110.830771685077,
+            "boundary": {
+                "coordLatSW": "32.3041615640537",
+                "coordLngSW": "-110.83110083066299",
+                "coordLatNE": "32.304726457049",
+                "coordLngNE": "-110.83034792597601",
+                "coordLatCenter": "32.304443",
+                "coordLngCenter": "-110.83072"
+            },
+            "customers": 10,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-21 09:41 MST",
+            "etr": "2026-12-21 11:42 MST",
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-21 10:00 MST"
+        },
+        {
+            "latitude": 32.374230207688896,
+            "longitude": -111.1331242139735,
+            "boundary": {
+                "coordLatSW": "32.373976244012198",
+                "coordLngSW": "-111.133227546624",
+                "coordLatNE": "32.374484171365602",
+                "coordLngNE": "-111.13302088132301",
+                "coordLatCenter": "32.37423",
+                "coordLngCenter": "-111.13312"
+            },
+            "customers": 2,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-21 08:51 MST",
+            "etr": "2026-12-21 10:51 MST",
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-21 10:00 MST"
+        }
+    ]
+}
