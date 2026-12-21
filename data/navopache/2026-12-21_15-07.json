@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-21 15:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 130,
+        "total_customers": 45984
+    },
+    "outages": [
+        {
+            "latitude": 34.112648383606476,
+            "longitude": -109.89673878783273,
+            "customers": 1,
+            "cause": "MAINTENANCE",
+            "comments": null,
+            "boundary": "2 - Pinetop",
+            "start_time": "2026-12-21 12:57:57 MST",
+            "etr": null,
+            "incident_id": "536594"
+        },
+        {
+            "latitude": 34.27652284416699,
+            "longitude": -110.15034217572783,
+            "customers": 11,
+            "cause": "WIND,TREES",
+            "comments": null,
+            "boundary": "6 - Linden",
+            "start_time": "2026-12-21 13:14:39 MST",
+            "etr": null,
+            "incident_id": "536596"
+        },
+        {
+            "latitude": 33.95229345408065,
+            "longitude": -109.22140332344337,
+            "customers": 118,
+            "cause": "WIND,TREES",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-21 14:29:33 MST",
+            "etr": null,
+            "incident_id": "536599"
+        }
+    ]
+}
