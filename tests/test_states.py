@@ -295,6 +295,26 @@ class PerStateFilesTests(unittest.TestCase):
             self.assertEqual(self._json(out, "index.json")["provider_states"], {"pge": "CA"})
             self.assertEqual(self._json(out, "index.json")["weekly_states"], ["CA"])
 
+    def test_collection_file_for_the_admin_page(self):
+        with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
+            self._archive(root)
+            # The same outage seen in two snapshots counts once.
+            self._write(root, "aps", "2026-12-05_12-00", [_outage(PHOENIX), _outage((32.2226, -110.9747))])
+            build_static.build(root, out, ["AZ", "CA", "NM"])
+            collection = self._json(out, "collection.json")["providers"]
+            self.assertEqual(list(collection), ["aps", "pge", "pnm"])
+            aps = collection["aps"]
+            self.assertEqual(aps["state"], "AZ")
+            self.assertEqual((aps["first"][:10], aps["last"][:10]), ("2026-11-20", "2026-12-05"))
+            self.assertEqual(aps["snapshots"], 5)
+            self.assertEqual(aps["outages"], 2)
+            size = sum(os.path.getsize(os.path.join(root, "aps", n)) for n in os.listdir(os.path.join(root, "aps")))
+            self.assertEqual(aps["bytes"], size)
+            self.assertEqual(collection["pge"]["state"], "CA")
+            # Written for Arizona alone too.
+            build_static.build(root, out, ["AZ"])
+            self.assertEqual(list(self._json(out, "collection.json")["providers"]), ["aps"])
+
     def test_new_mexico_is_not_split(self):
         with tempfile.TemporaryDirectory() as root, tempfile.TemporaryDirectory() as out:
             self._archive(root)

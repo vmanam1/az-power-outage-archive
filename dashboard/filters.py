@@ -17,10 +17,16 @@ def strip_tz(val):
 def get_outage_key(outage):
     """
     Generates a unique key for deduplicating historical outages.
-    Uses incident_id, pole_number, event, or falls back to rounded coordinates & start_time.
+    Uses incident_id or pole_number, or falls back to rounded coordinates & start_time.
+
+    "event" is not an ID: TEP and UES fill it with the outage's status
+    ("Restored", "Planned", "Unplanned"), so keying on it merged every outage
+    with the same status into one (TEP: 3 unique outages from July to
+    December instead of about 1,200). Fixed Dec 18 2026; static/js/data.js
+    outageKey() on the website applies the same rule.
     """
     provider = outage.get("provider", "unknown")
-    for field in ("incident_id", "pole_number", "event"):
+    for field in ("incident_id", "pole_number"):
         val = outage.get(field)
         if val:
             return f"{provider}_{field}_{val}"

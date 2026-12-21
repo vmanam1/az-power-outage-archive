@@ -26,6 +26,9 @@ Output (all JSON, written into --out):
     months/YYYY-MM.<state>.wN.json  states with a lot of data (California)
                      are split into four parts a month: w1 = days 1-7,
                      w2 = 8-14, w3 = 15-21, w4 = 22 to the month's end
+    collection.json  for the admin page (/admin/): per utility, its state,
+                     first and last snapshot, how many snapshots, how many
+                     unique outages, and the archive's size on disk in bytes
     public-summary.json  aggregate numbers for the public landing page (live
                      counts, 90-day trend, outage length and size shares).
                      The only file the site serves without the dashboard
@@ -36,8 +39,8 @@ When any state other than Arizona is published, index.json and
 metadata.json also carry "provider_states" (provider -> state), and
 index.json carries "weekly_states" if any published state is split into
 parts. With several states, public-summary.json also carries a "states" block
-with the same numbers for each state. With Arizona alone the output is exactly
-as before, so the site's older code keeps working.
+with the same numbers for each state. With Arizona alone the output is as
+before apart from collection.json, so the site's older code keeps working.
 
 Only providers in the published states are included: ``--states`` or the
 PUBLISHED_STATES environment variable, a comma-separated list such as
@@ -297,6 +300,37 @@ def build_public_summary(snapshots, first_day=None):
     }
 
 
+def build_collection(snapshots, provider_states):
+    """collection.json: what the admin page shows for each utility.
+
+    "outages" counts unique outages the way the dashboard's Unique Outages
+    mode does (get_outage_key). "bytes" is the size of the utility's
+    snapshot files in the archive, i.e. what the collector has stored.
+    """
+    providers = {}
+    keys = defaultdict(set)
+    for s in snapshots:
+        p, t = s["provider"], s["scraped_at"]
+        rec = providers.get(p)
+        if rec is None:
+            rec = providers[p] = {
+                "state": provider_states[p], "first": t, "last": t,
+                "snapshots": 0, "outages": 0, "bytes": 0,
+            }
+        rec["first"] = min(rec["first"], t)
+        rec["last"] = max(rec["last"], t)
+        rec["snapshots"] += 1
+        try:
+            rec["bytes"] += os.path.getsize(s["file_path"])
+        except OSError:
+            pass
+        for out in s["outages"]:
+            keys[p].add(get_outage_key(out))
+    for p, rec in providers.items():
+        rec["outages"] = len(keys[p])
+    return {"v": FORMAT_VERSION, "providers": {p: providers[p] for p in sorted(providers)}}
+
+
 class PublishedStats:
     """Data-quality counts for the published providers only."""
 
@@ -413,6 +447,7 @@ def build(data_dir, out_dir, states=(DEFAULT_PUBLISHED_STATES,)):
     })
     put("metadata.json", metadata)
     put("public-summary.json", summary)
+    put("collection.json", build_collection(snapshots, provider_states))
     # Written last: a status change tells open pages to reload, so everything
     # it points at must already be in place.
     put("status.json", {
