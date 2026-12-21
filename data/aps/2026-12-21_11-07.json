@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-21 11:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 32
+    },
+    "outages": [
+        {
+            "latitude": 35.21584176822596,
+            "longitude": -111.60140134373196,
+            "city": "Flagstaff",
+            "boundary": "Elder Dr. to Mount Elden Dr. and Tindle Blvd. to Thomas Dr.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-21 01:00:00 MST",
+            "etr": "2026-12-21 05:00:00 MST"
+        },
+        {
+            "latitude": 34.28105221418373,
+            "longitude": -112.76119531763507,
+            "city": "Kirkland",
+            "boundary": "Trap Rd. to Ravens Nook Rd. and Buckhorn Dr. to Reeves Rd.",
+            "customers": 13,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-21 02:00:00 MST",
+            "etr": "2026-12-21 05:00:00 MST"
+        },
+        {
+            "latitude": 33.60109554716566,
+            "longitude": -112.29439569404984,
+            "city": "Sun City",
+            "boundary": "Windsor Dr. to Oakmont Dr. and Augusta Dr. to 108th Ave.",
+            "customers": 11,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-21 00:30:00 MST",
+            "etr": "2026-12-21 06:30:00 MST"
+        }
+    ]
+}

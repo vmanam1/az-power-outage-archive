@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-21 11:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 37
+    },
+    "outages": [
+        {
+            "latitude": 33.48078313754395,
+            "longitude": -112.30816503599601,
+            "boundary": "N 119TH  AVE TO N 111TH  AVE AND W INDIAN SCHOOL  RD TO W THOMAS  RD",
+            "customers": 12,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-21 10:35 MST",
+            "etr": "2026-12-21 12:33 MST"
+        },
+        {
+            "latitude": 33.2587403887994,
+            "longitude": -111.7902368399385,
+            "boundary": "S EMMETT  DR TO S 140TH  ST AND E QUEEN CREEK  RD TO E APPLEBY  RD",
+            "customers": 18,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-21 10:50 MST",
+            "etr": "2026-12-21 13:58 MST"
+        },
+        {
+            "latitude": 33.3430637685509,
+            "longitude": -112.1404704069395,
+            "boundary": "S 39TH  AVE TO S 35TH  AVE AND W CETON  DR TO W ESTRELLA  DR",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-21 11:05 MST",
+            "etr": "2026-12-21 16:00 MST"
+        },
+        {
+            "latitude": 33.5026734847958,
+            "longitude": -111.9468294763175,
+            "boundary": "N JOKAKE  DR TO N 64TH  ST AND E CHAPARRAL  RD TO E INDIAN SCHOOL  RD",
+            "customers": 3,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-21 09:50 MST",
+            "etr": "2026-12-21 15:58 MST"
+        }
+    ]
+}
