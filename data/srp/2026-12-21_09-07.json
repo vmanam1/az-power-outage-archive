@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-21 09:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 141
+    },
+    "outages": [
+        {
+            "latitude": 33.497743428963446,
+            "longitude": -112.01359704225601,
+            "boundary": "N 28TH  ST TO N 36TH  ST AND E CAMPBELL  AVE TO E INDIAN SCHOOL  RD",
+            "customers": 20,
+            "cause": "Other outage cause",
+            "comments": "Electrical equipment has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-21 06:43 MST",
+            "etr": "2026-12-21 12:00 MST"
+        },
+        {
+            "latitude": 33.402848627540294,
+            "longitude": -112.27874177771949,
+            "boundary": "S 107TH  AVE TO S 99TH  AVE AND W BROADWAY  RD TO W SOUTHERN  AVE",
+            "customers": 13,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-21 08:37 MST",
+            "etr": "2026-12-21 10:31 MST"
+        },
+        {
+            "latitude": 33.4964579504042,
+            "longitude": -111.93898869104,
+            "boundary": "N JOKAKE  DR TO N SCOTTSDALE  RD AND E CAMELBACK  RD TO E INDIAN SCHOOL  RD",
+            "customers": 108,
+            "cause": "Other outage cause",
+            "comments": "Electrical equipment has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-20 19:44 MST",
+            "etr": "2026-12-21 09:30 MST"
+        }
+    ]
+}

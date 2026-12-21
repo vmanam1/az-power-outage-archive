@@ -1,0 +1,57 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-21 09:07:24 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 10,
+        "map_last_refreshed": "Dec 21, 9:05 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.374230207688896,
+            "longitude": -111.1331242139735,
+            "boundary": {
+                "coordLatSW": "32.373976244012198",
+                "coordLngSW": "-111.133227546624",
+                "coordLatNE": "32.374484171365602",
+                "coordLngNE": "-111.13302088132301",
+                "coordLatCenter": "32.37423",
+                "coordLngCenter": "-111.13312"
+            },
+            "customers": 2,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-21 08:51 MST",
+            "etr": "2026-12-21 10:51 MST",
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-21 09:00 MST"
+        },
+        {
+            "latitude": 32.19626428124379,
+            "longitude": -110.86969576552588,
+            "boundary": {
+                "coordLatSW": "32.196039969119397",
+                "coordLngSW": "-110.87017226047499",
+                "coordLatNE": "32.196467066798199",
+                "coordLngNE": "-110.869254292215",
+                "coordLatCenter": "32.196255",
+                "coordLngCenter": "-110.86971"
+            },
+            "customers": 8,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-12-21 08:26 MST",
+            "etr": null,
+            "event": "Planned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-21 09:00 MST"
+        }
+    ]
+}
