@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-21 02:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 108
+    },
+    "outages": [
+        {
+            "latitude": 33.4964579504042,
+            "longitude": -111.93898869104,
+            "boundary": "N JOKAKE  DR TO N SCOTTSDALE  RD AND E CAMELBACK  RD TO E INDIAN SCHOOL  RD",
+            "customers": 108,
+            "cause": "Other outage cause",
+            "comments": "Electrical equipment has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-20 19:44 MST",
+            "etr": "2026-12-21 04:00 MST"
+        }
+    ]
+}
