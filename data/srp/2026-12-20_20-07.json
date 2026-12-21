@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-20 20:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 560
+    },
+    "outages": [
+        {
+            "latitude": 33.501928898087,
+            "longitude": -111.936411481323,
+            "boundary": "N JOKAKE  DR TO N MILLER  RD AND E JACKRABBIT  RD TO E INDIAN SCHOOL  RD",
+            "customers": 560,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-20 19:44 MST",
+            "etr": "2026-12-20 21:44 MST"
+        }
+    ]
+}
