@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-21 08:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 18
+    },
+    "outages": [
+        {
+            "latitude": 33.55458927413094,
+            "longitude": -111.94461771516644,
+            "city": "Paradise Valley",
+            "boundary": "Ironwood Dr. to Mockingbird Ln. and Invergordon",
+            "customers": 7,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-21 00:36:00 MST",
+            "etr": "2026-12-21 03:30:00 MST"
+        },
+        {
+            "latitude": 33.60108982480665,
+            "longitude": -112.29422329117715,
+            "city": "Sun City",
+            "boundary": "Windsor Dr. to Oakmont Dr. to 111th Ave. to 108th Ave.",
+            "customers": 11,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-21 00:33:00 MST",
+            "etr": "2026-12-21 06:30:00 MST"
+        }
+    ]
+}

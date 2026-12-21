@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-21 08:07:11 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 6
+    },
+    "outages": [
+        {
+            "incident_id": 21907,
+            "latitude": 31.876908249230542,
+            "longitude": -109.68228210499423,
+            "city": "Elfrida",
+            "customers": 2,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-18 19:01:41 MST",
+            "etr": "2026-12-18 22:01:41 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21910,
+            "latitude": 31.55903571613963,
+            "longitude": -110.28753461745748,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-19 17:44:44 MST",
+            "etr": "2026-12-19 20:44:44 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21909,
+            "latitude": 31.70681148619382,
+            "longitude": -110.34723339718525,
+            "city": "Sierra Vista",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-19 08:24:33 MST",
+            "etr": "2026-12-19 11:24:33 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21904,
+            "latitude": 32.266803719681064,
+            "longitude": -109.22386573244822,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-18 08:22:16 MST",
+            "etr": "2026-12-18 11:22:16 MST",
+            "restored_time": null
+        },
+        {
+            "incident_id": 21902,
+            "latitude": 32.079103999681074,
+            "longitude": -110.35995100000547,
+            "city": "Benson",
+            "customers": 1,
+            "cause": "Investigating",
+            "comments": "Power Out",
+            "start_time": "2026-12-17 16:31:34 MST",
+            "etr": "2026-12-17 19:31:34 MST",
+            "restored_time": null
+        }
+    ]
+}
