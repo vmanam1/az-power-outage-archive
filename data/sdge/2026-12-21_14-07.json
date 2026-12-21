@@ -1,0 +1,35 @@
+{
+    "metadata": {
+        "provider": "SDGE",
+        "scraped_at": "2026-12-21 14:07:54 MST",
+        "source": "SDGE Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 0,
+        "total_customers": 1554624
+    },
+    "outages": [
+        {
+            "latitude": 32.7072,
+            "longitude": -117.1585,
+            "customers": 0,
+            "cause": "The unplanned outage is related to severe weather.",
+            "comments": null,
+            "start_time": "2026-12-21 10:58:39 MST",
+            "etr": "2026-12-21 16:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.7072,
+            "longitude": -117.1585,
+            "customers": 0,
+            "cause": "The unplanned outage is related to severe weather.",
+            "comments": null,
+            "start_time": "2026-12-21 12:24:36 MST",
+            "etr": "2026-12-21 16:00:00 MST",
+            "incident_id": null
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-21 14:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 58
+    },
+    "outages": [
+        {
+            "latitude": 33.44146990505586,
+            "longitude": -110.81689791600631,
+            "city": "Globe",
+            "boundary": "Pinal Creek Rd. and Rock Ridge Trail",
+            "customers": 21,
+            "cause": "A Neighboring Utility",
+            "comments": "An adjoining utility that serves our customers has experienced an interruption in service. We are working closely with them to restore power to your area.",
+            "start_time": "2026-12-21 06:13:00 MST",
+            "etr": "2026-12-21 10:15:00 MST"
+        },
+        {
+            "latitude": 32.67369769596223,
+            "longitude": -114.39069958689964,
+            "city": "Yuma",
+            "boundary": "29th Ln. to Fortuna Palms Dr. and Avenue 14 East to Gila Mountain Dr.",
+            "customers": 37,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-21 06:45:00 MST",
+            "etr": "2026-12-21 10:10:00 MST"
+        }
+    ]
+}
