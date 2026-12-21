@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-21 12:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 93
+    },
+    "outages": [
+        {
+            "latitude": 33.60109554716566,
+            "longitude": -112.29439569404984,
+            "city": "Sun City",
+            "boundary": "Windsor Dr. to Oakmont Dr. and Augusta Dr. to 108th Ave.",
+            "customers": 11,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-21 00:30:00 MST",
+            "etr": "2026-12-21 06:30:00 MST"
+        },
+        {
+            "latitude": 31.37923644821009,
+            "longitude": -109.92022954743314,
+            "city": "Bisbee",
+            "boundary": "Della St. to Granada Ln. and Hope St. to Barnett Rd.",
+            "customers": 82,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-21 04:44:00 MST",
+            "etr": "2026-12-21 07:45:00 MST"
+        }
+    ]
+}
