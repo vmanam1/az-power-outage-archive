@@ -1,0 +1,110 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-21 06:07:04 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 8,
+        "customers_affected": 465
+    },
+    "outages": [
+        {
+            "latitude": 33.822642696746456,
+            "longitude": -118.2170896508914,
+            "city": "LONG BEACH",
+            "boundary": "Los Angeles County",
+            "customers": 67,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-20 23:00:00 MST",
+            "etr": "2026-12-21 07:00:00 MST",
+            "incident_id": "137075734"
+        },
+        {
+            "latitude": 34.06208921355552,
+            "longitude": -117.20939637812647,
+            "city": "REDLANDS",
+            "boundary": "San Bernardino County",
+            "customers": 11,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-20 21:27:37 MST",
+            "etr": "2026-12-21 03:00:00 MST",
+            "incident_id": "137092628"
+        },
+        {
+            "latitude": 34.028653471432754,
+            "longitude": -117.6691401744311,
+            "city": "CHINO",
+            "boundary": "San Bernardino County",
+            "customers": 28,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-19 09:58:00 MST",
+            "etr": "2026-12-21 13:30:00 MST",
+            "incident_id": "137120527"
+        },
+        {
+            "latitude": 33.756297005546784,
+            "longitude": -117.13455313961872,
+            "city": "Unincorporated Area",
+            "boundary": "Riverside County",
+            "customers": 33,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-20 17:56:58 MST",
+            "etr": "2026-12-21 12:00:00 MST",
+            "incident_id": "137142992"
+        },
+        {
+            "latitude": 34.22222807977019,
+            "longitude": -118.20967122223962,
+            "city": "LA CANADA FLINTRIDGE",
+            "boundary": "Los Angeles County",
+            "customers": 52,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-20 23:00:00 MST",
+            "etr": "2026-12-21 08:00:00 MST",
+            "incident_id": "136985381"
+        },
+        {
+            "latitude": 35.87814348192888,
+            "longitude": -119.26744242888904,
+            "city": "EARLIMART",
+            "boundary": "Tulare County",
+            "customers": 59,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-21 04:00:00 MST",
+            "etr": "2026-12-21 15:30:00 MST",
+            "incident_id": "137073710"
+        },
+        {
+            "latitude": 34.03059213948286,
+            "longitude": -117.72138586796198,
+            "city": "CHINO",
+            "boundary": "San Bernardino County",
+            "customers": 193,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-20 23:38:08 MST",
+            "etr": "2026-12-21 13:30:00 MST",
+            "incident_id": "137143595"
+        },
+        {
+            "latitude": 35.78579279846644,
+            "longitude": -119.23436331063438,
+            "city": "DELANO",
+            "boundary": "Kern County",
+            "customers": 22,
+            "cause": "Rain",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-21 01:35:18 MST",
+            "etr": "2026-12-21 08:00:00 MST",
+            "incident_id": "137143728"
+        }
+    ]
+}
