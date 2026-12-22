@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-22 09:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 1596
+    },
+    "outages": [
+        {
+            "latitude": 34.04486800000006,
+            "longitude": -118.44379199999996,
+            "city": "SAWTELLE",
+            "customers": 1291,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-22 10:30:00 MST"
+        },
+        {
+            "latitude": 33.99390300000004,
+            "longitude": -118.45621999999997,
+            "city": "VENICE",
+            "customers": 57,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": "2026-12-22 11:30:00 MST"
+        },
+        {
+            "latitude": 34.115898000000065,
+            "longitude": -118.31881199999998,
+            "city": "HOLLYWOOD HILLS",
+            "customers": 7,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": null
+        },
+        {
+            "latitude": 34.065251000000046,
+            "longitude": -118.31156599999997,
+            "city": "KOREATOWN",
+            "customers": 241,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-22 10:00:00 MST"
+        }
+    ]
+}
