@@ -1,0 +1,84 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-22 05:07:54 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 4176
+    },
+    "outages": [
+        {
+            "latitude": 33.98209000000002,
+            "longitude": -118.28698299999998,
+            "city": "VERMONT-SLAUSON",
+            "customers": 0,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-22 01:30:00 MST"
+        },
+        {
+            "latitude": 34.04486800000006,
+            "longitude": -118.44379199999996,
+            "city": "SAWTELLE",
+            "customers": 1291,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-22 10:30:00 MST"
+        },
+        {
+            "latitude": 33.970392000000054,
+            "longitude": -118.31257799999999,
+            "city": "MANCHESTER SQUARE",
+            "customers": 25,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-22 07:00:00 MST"
+        },
+        {
+            "latitude": 33.98167700000005,
+            "longitude": -118.28258399999999,
+            "city": "VERMONT-SLAUSON",
+            "customers": 690,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-22 05:30:00 MST"
+        },
+        {
+            "latitude": 33.93897900000007,
+            "longitude": -118.31064599999995,
+            "city": "GRAMERCY PARK",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-22 02:00:00 MST"
+        },
+        {
+            "latitude": 33.94880900000003,
+            "longitude": -118.25605999999999,
+            "city": "VARIOUS LOCATIONS IN LA",
+            "customers": 15,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": null
+        },
+        {
+            "latitude": 34.06377600000007,
+            "longitude": -118.299922,
+            "city": "KOREATOWN",
+            "customers": 2155,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": "2026-12-22 10:00:00 MST"
+        }
+    ]
+}
