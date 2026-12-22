@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-22 01:07:54 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 3247
+    },
+    "outages": [
+        {
+            "latitude": 34.24860800000004,
+            "longitude": -118.56279899999997,
+            "city": "CHATSWORTH",
+            "customers": 19,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-22 03:00:00 MST"
+        },
+        {
+            "latitude": 33.98998800000003,
+            "longitude": -118.28219999999999,
+            "city": "VERMONT-SLAUSON",
+            "customers": 1866,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-22 05:30:00 MST"
+        },
+        {
+            "latitude": 33.93897900000007,
+            "longitude": -118.31064599999995,
+            "city": "GRAMERCY PARK",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-22 02:00:00 MST"
+        },
+        {
+            "latitude": 33.953926000000024,
+            "longitude": -118.29069199999998,
+            "city": "VERMONT VISTA",
+            "customers": 1347,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-22 08:00:00 MST"
+        },
+        {
+            "latitude": 33.94880900000003,
+            "longitude": -118.25605999999999,
+            "city": "VARIOUS LOCATIONS IN LA",
+            "customers": 15,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": null
+        }
+    ]
+}
