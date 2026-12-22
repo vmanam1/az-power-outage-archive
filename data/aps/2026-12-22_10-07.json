@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-22 10:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 93
+    },
+    "outages": [
+        {
+            "latitude": 33.631170252753584,
+            "longitude": -111.97341731959469,
+            "city": "Scottsdale",
+            "boundary": "Marconi Ave. to Kathleen Rd. and 50th St. to 51st St.",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-22 01:15:00 MST",
+            "etr": "2026-12-22 04:10:00 MST"
+        },
+        {
+            "latitude": 34.522680347132784,
+            "longitude": -112.46286963213879,
+            "city": "Prescott",
+            "boundary": "Juniper Dr. to Karen Dr. and Partridge Ln. to Senator Highway.",
+            "customers": 23,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-22 02:00:00 MST",
+            "etr": "2026-12-22 05:30:00 MST"
+        },
+        {
+            "latitude": 34.76935318478973,
+            "longitude": -112.06146191924347,
+            "city": "Clarkdale",
+            "boundary": "1st South St. to Sunset Blvd. and 13th St. to 12th St.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-22 02:16:00 MST",
+            "etr": "2026-12-22 07:00:00 MST"
+        },
+        {
+            "latitude": 34.61190942282826,
+            "longitude": -112.29839723229642,
+            "city": "Prescott Valley",
+            "boundary": "Manley Dr. to Whipsaw Ln. and Ocotillo Dr. to Reavis Dr.",
+            "customers": 57,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-22 02:18:00 MST",
+            "etr": "2026-12-22 05:45:00 MST"
+        }
+    ]
+}
