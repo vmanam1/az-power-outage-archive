@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-21 21:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 61
+    },
+    "outages": [
+        {
+            "latitude": 31.379291406203436,
+            "longitude": -109.92021881795537,
+            "city": "Bisbee",
+            "boundary": "Barnett Rd. to McDonald St. and Naco Hwy. to Geofrey St.",
+            "customers": 61,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-21 12:40:00 MST",
+            "etr": "2026-12-21 15:35:00 MST"
+        }
+    ]
+}
