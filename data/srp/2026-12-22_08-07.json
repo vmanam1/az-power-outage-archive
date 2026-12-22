@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-22 08:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 6
+    },
+    "outages": [
+        {
+            "latitude": 33.2958724186616,
+            "longitude": -111.701358007661,
+            "boundary": "S RECKER  RD TO S POWER  RD AND E FRYE  RD TO E PECOS  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-22 07:15 MST",
+            "etr": "2026-12-22 09:10 MST"
+        },
+        {
+            "latitude": 33.3141408642583,
+            "longitude": -111.908642491884,
+            "boundary": "N MCCLINTOCK  DR TO N COUNTRY CLUB  WAY AND W RAY  RD TO W CHANDLER  BLVD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-22 01:59 MST",
+            "etr": "2026-12-22 09:30 MST"
+        },
+        {
+            "latitude": 33.34891995856735,
+            "longitude": -111.878162000044,
+            "boundary": "N 92ND  ST TO N ALMA SCHOOL  RD AND W GUADALUPE  RD TO W MESQUITE  ST",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-22 07:50 MST",
+            "etr": "2026-12-22 12:30 MST"
+        },
+        {
+            "latitude": 33.430035951875254,
+            "longitude": -111.610436962546,
+            "boundary": "N CRISMON  RD TO N 104TH  ST AND E BROWN  RD TO E UNIVERSITY  DR",
+            "customers": 2,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-22 07:53 MST",
+            "etr": "2026-12-22 11:30 MST"
+        }
+    ]
+}
