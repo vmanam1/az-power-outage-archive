@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-22 13:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 8
+    },
+    "outages": [
+        {
+            "latitude": 34.76935318478973,
+            "longitude": -112.06146191924347,
+            "city": "Clarkdale",
+            "boundary": "1st South St. to Sunset Blvd. and 13th St. to 12th St.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-22 02:16:00 MST",
+            "etr": "2026-12-22 07:00:00 MST"
+        }
+    ]
+}
