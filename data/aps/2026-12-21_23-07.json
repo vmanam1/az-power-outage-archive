@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-21 23:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 61
+    },
+    "outages": [
+        {
+            "latitude": 31.37835711901179,
+            "longitude": -109.91953217270165,
+            "city": "Bisbee",
+            "boundary": "Della St. and Barnett Rd.",
+            "customers": 61,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-21 14:56:00 MST",
+            "etr": "2026-12-21 17:00:00 MST"
+        }
+    ]
+}
