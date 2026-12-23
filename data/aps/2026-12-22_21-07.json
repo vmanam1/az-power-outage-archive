@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-22 21:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 16
+    },
+    "outages": [
+        {
+            "latitude": 32.72303057007795,
+            "longitude": -114.63408881826359,
+            "city": "Yuma",
+            "boundary": "1st St. to 3rd St. and Avenue A",
+            "customers": 8,
+            "cause": "Mylar balloon",
+            "comments": "We are working to restore the power outage caused by a mylar balloon interfering with power lines.",
+            "start_time": "2026-12-22 10:08:00 MST",
+            "etr": "2026-12-22 14:45:00 MST"
+        },
+        {
+            "latitude": 33.433098304675134,
+            "longitude": -112.34673774536968,
+            "city": "Avondale",
+            "boundary": "Rose Ln. and 2nd St.",
+            "customers": 8,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-22 13:28:00 MST",
+            "etr": "2026-12-22 16:00:00 MST"
+        }
+    ]
+}
