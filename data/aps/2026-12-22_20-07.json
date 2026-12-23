@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-22 20:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 35
+    },
+    "outages": [
+        {
+            "latitude": 32.72303057007795,
+            "longitude": -114.63408881826359,
+            "city": "Yuma",
+            "boundary": "1st St. to 3rd St. and Avenue A",
+            "customers": 8,
+            "cause": "Mylar balloon",
+            "comments": "We are working to restore the power outage caused by a mylar balloon interfering with power lines.",
+            "start_time": "2026-12-22 10:08:00 MST",
+            "etr": "2026-12-22 14:45:00 MST"
+        },
+        {
+            "latitude": 33.49290217301779,
+            "longitude": -112.04081397175807,
+            "city": "Phoenix",
+            "boundary": "Fairmount Ave. to Indianola ave. and 19th St.",
+            "customers": 13,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2026-12-22 11:39:00 MST",
+            "etr": "2026-12-22 14:30:00 MST"
+        },
+        {
+            "latitude": 33.43336055112205,
+            "longitude": -112.34720510377771,
+            "city": "Avondale",
+            "boundary": "Rose Ln. and 2nd St.",
+            "customers": 14,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-22 11:50:00 MST",
+            "etr": "2026-12-22 14:40:00 MST"
+        }
+    ]
+}
