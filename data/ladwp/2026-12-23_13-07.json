@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-23 13:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 544
+    },
+    "outages": [
+        {
+            "latitude": 33.790977000000055,
+            "longitude": -118.28458699999999,
+            "city": "HARBOR CITY",
+            "customers": 544,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-23 14:30:00 MST"
+        }
+    ]
+}

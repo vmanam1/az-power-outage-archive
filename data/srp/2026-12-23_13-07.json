@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-23 13:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 7
+    },
+    "outages": [
+        {
+            "latitude": 33.47154358815355,
+            "longitude": -111.6612054433015,
+            "boundary": "N SOSSAMAN  RD TO N HAWES  RD AND E THOMAS  RD TO E MCDOWELL  RD",
+            "customers": 6,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-23 12:46 MST",
+            "etr": "2026-12-23 14:42 MST"
+        },
+        {
+            "latitude": 33.4726285737799,
+            "longitude": -112.158791215118,
+            "boundary": "N 51ST  AVE TO N 43RD  AVE AND W THOMAS  RD TO W MCDOWELL  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-23 08:11 MST",
+            "etr": "2026-12-23 15:00 MST"
+        }
+    ]
+}
