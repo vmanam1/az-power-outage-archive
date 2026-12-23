@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "SSVEC",
+        "scraped_at": "2026-12-22 22:07:04 MST",
+        "source": "SSVEC ArcGIS Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "incident_id": 21904,
+            "latitude": 32.266803719681064,
+            "longitude": -109.22386573244822,
+            "city": "Willcox",
+            "customers": 1,
+            "cause": "Planned Outage",
+            "comments": "Power Out",
+            "start_time": "2026-12-18 08:22:16 MST",
+            "etr": "2026-12-18 11:22:16 MST",
+            "restored_time": null
+        }
+    ]
+}
