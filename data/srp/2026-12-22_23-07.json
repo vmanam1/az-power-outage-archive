@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-22 23:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.4997696470909,
+            "longitude": -112.201362571456,
+            "boundary": "N 71ST  AVE TO N 63RD  AVE AND W CAMPBELL  AVE TO W INDIAN SCHOOL  RD",
+            "customers": 1,
+            "cause": "Downed power lines",
+            "comments": "Power lines are down in the area. SRP crews are working to restore power.",
+            "start_time": "2026-12-22 20:03 MST",
+            "etr": "2026-12-23 03:00 MST"
+        }
+    ]
+}
