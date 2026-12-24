@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-24 11:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 33.529681328702594,
+            "longitude": -112.1917586309571,
+            "city": "Glendale",
+            "boundary": "Citrus Wy. to Claremont St. and 63rd Wy. to 61st Ave.",
+            "customers": 15,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-24 02:19:00 MST",
+            "etr": "2026-12-24 07:00:00 MST"
+        }
+    ]
+}
