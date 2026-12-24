@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-24 14:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 33.60363949619524,
+            "longitude": -111.889576001839,
+            "city": "Scottsdale",
+            "boundary": "Sweetwater Ave. to Aster Dr. and 89th St.",
+            "customers": 5,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-24 04:07:00 MST",
+            "etr": "2026-12-24 08:10:00 MST"
+        }
+    ]
+}
