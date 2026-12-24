@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "DIXIE",
+        "scraped_at": "2026-12-24 10:07:24 MST",
+        "source": "DIXIE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1,
+        "total_customers": 36973
+    },
+    "outages": [
+        {
+            "latitude": 37.004872696007006,
+            "longitude": -113.59411466625497,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Dixie Area",
+            "start_time": "2026-12-24 09:23:45 MST",
+            "etr": "2026-12-24 11:30:00 MST",
+            "incident_id": "264173"
+        }
+    ]
+}
