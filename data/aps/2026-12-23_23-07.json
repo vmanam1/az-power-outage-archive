@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-23 23:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 33
+    },
+    "outages": [
+        {
+            "latitude": 33.47822174417064,
+            "longitude": -112.13397126008289,
+            "city": "Phoenix",
+            "boundary": "Thomas Rd and 15th Ave to 11th Ave",
+            "customers": 33,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-23 13:59:00 MST",
+            "etr": "2026-12-23 19:30:00 MST"
+        }
+    ]
+}
