@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-23 17:07:34 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 334
+    },
+    "outages": [
+        {
+            "latitude": 32.6199822493263,
+            "longitude": -114.67824385764595,
+            "city": "Somerton",
+            "boundary": "County 14th St. to County 19th St. and Somerton Ave. to S Avenue  B",
+            "customers": 303,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-23 09:12:00 MST",
+            "etr": "2026-12-23 12:30:00 MST"
+        },
+        {
+            "latitude": 36.11207201614906,
+            "longitude": -111.2236743473151,
+            "city": "Tuba City",
+            "boundary": "Hopi Dr. to Tewa Rd. and Roadrunner",
+            "customers": 31,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-23 09:26:00 MST",
+            "etr": "2026-12-23 13:00:00 MST"
+        }
+    ]
+}
