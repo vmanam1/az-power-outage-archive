@@ -1,0 +1,86 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-24 03:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 335
+    },
+    "outages": [
+        {
+            "latitude": 33.61783394749785,
+            "longitude": -117.92741000027313,
+            "city": "NEWPORT BEACH",
+            "boundary": "Orange County",
+            "customers": 5,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-23 22:53:17 MST",
+            "etr": "2026-12-24 04:00:00 MST",
+            "incident_id": "137159450"
+        },
+        {
+            "latitude": 34.07771705467603,
+            "longitude": -117.95719218106082,
+            "city": "BALDWIN PARK",
+            "boundary": "Los Angeles County",
+            "customers": 8,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-23 20:45:52 MST",
+            "etr": "2026-12-24 07:00:00 MST",
+            "incident_id": "137159441"
+        },
+        {
+            "latitude": 34.282626444344885,
+            "longitude": -119.14615219926453,
+            "city": "Unincorporated Area",
+            "boundary": "Ventura County",
+            "customers": 15,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-24 02:43:00 MST",
+            "etr": "2026-12-24 11:30:00 MST",
+            "incident_id": "137160294"
+        },
+        {
+            "latitude": 34.14623561974339,
+            "longitude": -118.69631232357742,
+            "city": "CALABASAS",
+            "boundary": "Los Angeles County",
+            "customers": 3,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-24 00:49:45 MST",
+            "etr": null,
+            "incident_id": "137159636"
+        },
+        {
+            "latitude": 34.55919923464673,
+            "longitude": -118.1054842778209,
+            "city": "PALMDALE",
+            "boundary": "Los Angeles County",
+            "customers": 285,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-24 00:09:41 MST",
+            "etr": "2026-12-24 06:30:00 MST",
+            "incident_id": "137159604"
+        },
+        {
+            "latitude": 34.02035185573663,
+            "longitude": -118.44988893173003,
+            "city": "SANTA MONICA",
+            "boundary": "Los Angeles County",
+            "customers": 19,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-23 13:05:41 MST",
+            "etr": "2026-12-24 05:00:00 MST",
+            "incident_id": "137157034"
+        }
+    ]
+}
