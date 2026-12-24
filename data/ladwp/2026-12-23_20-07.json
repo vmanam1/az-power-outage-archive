@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-23 20:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 3
+    },
+    "outages": [
+        {
+            "latitude": 34.05737800000002,
+            "longitude": -118.38202299999995,
+            "city": "PICO-ROBERTSON",
+            "customers": 3,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-23 20:30:00 MST"
+        }
+    ]
+}
