@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-24 12:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 20
+    },
+    "outages": [
+        {
+            "latitude": 33.529681328702594,
+            "longitude": -112.1917586309571,
+            "city": "Glendale",
+            "boundary": "Citrus Wy. to Claremont St. and 63rd Wy. to 61st Ave.",
+            "customers": 15,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-24 02:19:00 MST",
+            "etr": "2026-12-24 07:00:00 MST"
+        },
+        {
+            "latitude": 33.60363949619524,
+            "longitude": -111.889576001839,
+            "city": "Scottsdale",
+            "boundary": "Sweetwater Ave. to Aster Dr. and 89th St.",
+            "customers": 5,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-24 04:07:00 MST",
+            "etr": "2026-12-24 07:00:00 MST"
+        }
+    ]
+}
