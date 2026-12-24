@@ -1,0 +1,231 @@
+{
+    "metadata": {
+        "provider": "PGE",
+        "scraped_at": "2026-12-24 06:07:24 MST",
+        "source": "PG&E Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 18,
+        "customers_affected": 1102,
+        "total_customers": 5689652
+    },
+    "outages": [
+        {
+            "latitude": 37.821206095820955,
+            "longitude": -122.27566640129187,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 03:57:11 MST",
+            "etr": "2026-12-24 12:15:00 MST",
+            "incident_id": "436134"
+        },
+        {
+            "latitude": 41.07167051750536,
+            "longitude": -124.14489587060754,
+            "city": null,
+            "boundary": null,
+            "customers": 7,
+            "cause": "STORM",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-23 13:00:00 MST",
+            "etr": null,
+            "incident_id": "436028"
+        },
+        {
+            "latitude": 36.86518236863349,
+            "longitude": -121.76022166298853,
+            "city": null,
+            "boundary": null,
+            "customers": 12,
+            "cause": "PATROLLING",
+            "comments": "T-Man On Site",
+            "start_time": "2026-12-24 00:32:08 MST",
+            "etr": "2026-12-24 10:15:00 MST",
+            "incident_id": "436110"
+        },
+        {
+            "latitude": 38.301165326390795,
+            "longitude": -122.32470680437939,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": "REPLCE TXFMR",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-24 00:18:58 MST",
+            "etr": "2026-12-24 09:00:00 MST",
+            "incident_id": "436106"
+        },
+        {
+            "latitude": 37.86767763971306,
+            "longitude": -122.27374454467471,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 01:49:21 MST",
+            "etr": "2026-12-24 10:00:00 MST",
+            "incident_id": "436128"
+        },
+        {
+            "latitude": 37.782689597249586,
+            "longitude": -122.46009374239536,
+            "city": null,
+            "boundary": null,
+            "customers": 50,
+            "cause": "PATROLLING",
+            "comments": "T-Man On Site",
+            "start_time": "2026-12-24 04:21:39 MST",
+            "etr": "2026-12-24 07:30:00 MST",
+            "incident_id": "436137"
+        },
+        {
+            "latitude": 37.94487583014648,
+            "longitude": -121.29590701304114,
+            "city": null,
+            "boundary": null,
+            "customers": 7,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 05:08:27 MST",
+            "etr": "2026-12-24 14:00:00 MST",
+            "incident_id": "436145"
+        },
+        {
+            "latitude": 37.04464238068968,
+            "longitude": -121.99728061027572,
+            "city": null,
+            "boundary": null,
+            "customers": 67,
+            "cause": "TREE CONTACT",
+            "comments": "Crew On Site",
+            "start_time": "2026-12-23 23:37:21 MST",
+            "etr": "2026-12-24 09:30:00 MST",
+            "incident_id": "436071"
+        },
+        {
+            "latitude": 37.53272804799429,
+            "longitude": -122.35948618193862,
+            "city": null,
+            "boundary": null,
+            "customers": 8,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 01:30:00 MST",
+            "etr": "2026-12-24 11:00:00 MST",
+            "incident_id": "436123"
+        },
+        {
+            "latitude": 37.94979582575011,
+            "longitude": -121.95976665049886,
+            "city": null,
+            "boundary": null,
+            "customers": 3,
+            "cause": "THRD PARTY",
+            "comments": "T-Man On Site",
+            "start_time": "2026-12-24 02:57:22 MST",
+            "etr": "2026-12-24 12:30:00 MST",
+            "incident_id": "436133"
+        },
+        {
+            "latitude": 37.97387241213954,
+            "longitude": -122.00904515205242,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 03:58:49 MST",
+            "etr": "2026-12-24 12:00:00 MST",
+            "incident_id": "436135"
+        },
+        {
+            "latitude": 36.8438256057839,
+            "longitude": -119.74038022014943,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": "DAMGE UG CABLE",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-23 23:46:39 MST",
+            "etr": "2026-12-24 07:45:00 MST",
+            "incident_id": "436073"
+        },
+        {
+            "latitude": 37.93885212854986,
+            "longitude": -121.30004113453883,
+            "city": null,
+            "boundary": null,
+            "customers": 939,
+            "cause": "THRD PARTY",
+            "comments": "T-Man On Site",
+            "start_time": "2026-12-24 04:59:00 MST",
+            "etr": "2026-12-24 09:30:00 MST",
+            "incident_id": "436144"
+        },
+        {
+            "latitude": 37.95944344129672,
+            "longitude": -122.34658462094723,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "T-Man Enroute",
+            "start_time": "2026-12-24 05:16:55 MST",
+            "etr": "2026-12-24 12:30:00 MST",
+            "incident_id": "436146"
+        },
+        {
+            "latitude": 37.58543769744726,
+            "longitude": -122.36180943097754,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 05:51:58 MST",
+            "etr": null,
+            "incident_id": "436150"
+        },
+        {
+            "latitude": 38.98410433250278,
+            "longitude": -123.05919287701008,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": "STORM",
+            "comments": "T-Man On Site",
+            "start_time": "2026-12-23 20:31:47 MST",
+            "etr": null,
+            "incident_id": "436037"
+        },
+        {
+            "latitude": 37.94963028316064,
+            "longitude": -121.26786584902075,
+            "city": null,
+            "boundary": null,
+            "customers": 1,
+            "cause": null,
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-24 05:26:43 MST",
+            "etr": "2026-12-24 12:15:00 MST",
+            "incident_id": "436149"
+        },
+        {
+            "latitude": 37.53646999967425,
+            "longitude": -122.35082999969114,
+            "city": "Hillsborough",
+            "boundary": null,
+            "customers": 0,
+            "cause": "BRKN UG EQUIPMNT",
+            "comments": "Crew On Site",
+            "start_time": "2026-12-23 17:59:38 MST",
+            "etr": "2026-12-24 08:00:00 MST",
+            "incident_id": "435975"
+        }
+    ]
+}
