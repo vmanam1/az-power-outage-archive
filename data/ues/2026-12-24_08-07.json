@@ -1,0 +1,78 @@
+{
+    "metadata": {
+        "provider": "UES",
+        "scraped_at": "2026-12-24 08:07:54 MST",
+        "source": "UniSource Electric Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 92,
+        "map_last_refreshed": "Dec 24, 8:07 AM"
+    },
+    "outages": [
+        {
+            "latitude": 35.43435808694876,
+            "longitude": -114.05453309149078,
+            "boundary": {
+                "coordLatSW": "35.407792676143302",
+                "coordLngSW": "-114.091556520978",
+                "coordLatNE": "35.5020673559155",
+                "coordLngNE": "-114.01788170435199",
+                "coordLatCenter": "35.45493",
+                "coordLngCenter": "-114.05472"
+            },
+            "customers": 92,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-24 07:20 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "UEE",
+            "customers_restored": 0,
+            "last_update": "2026-12-24 08:00 MST"
+        },
+        {
+            "latitude": 31.6979113946915,
+            "longitude": -111.035630149931,
+            "boundary": {
+                "coordLatSW": "31.697911394691499",
+                "coordLngSW": "-111.035630149931",
+                "coordLatNE": "31.697911394691499",
+                "coordLngNE": "-111.035630149931",
+                "coordLatCenter": "31.697912",
+                "coordLngCenter": "-111.03563"
+            },
+            "customers": 0,
+            "cause": "Unable to Determine",
+            "comments": null,
+            "start_time": "2026-12-23 08:26 MST",
+            "etr": "2026-12-23 10:31 MST",
+            "event": "Restored",
+            "division": "USE",
+            "customers_restored": 201,
+            "last_update": "2026-12-23 13:25 MST"
+        },
+        {
+            "latitude": 31.4708552684436,
+            "longitude": -111.018173072207,
+            "boundary": {
+                "coordLatSW": "31.4708552684436",
+                "coordLngSW": "-111.01817307220701",
+                "coordLatNE": "31.4708552684436",
+                "coordLngNE": "-111.01817307220701",
+                "coordLatCenter": "31.470856",
+                "coordLngCenter": "-111.01817"
+            },
+            "customers": 0,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-08-27 07:29 MST",
+            "etr": "2026-08-27 09:30 MST",
+            "event": "Planned",
+            "division": "USE",
+            "customers_restored": 0,
+            "last_update": "2026-08-27 15:22 MST"
+        }
+    ]
+}

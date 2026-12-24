@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-24 08:07:54 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.218787468479,
+            "longitude": -111.789824015799,
+            "boundary": "S RIGGS RANCH  RD TO S 140TH  ST AND E CLOUD  RD TO E HUNT  HWY",
+            "customers": 1,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-24 07:19 MST",
+            "etr": "2026-12-24 12:30 MST"
+        }
+    ]
+}
