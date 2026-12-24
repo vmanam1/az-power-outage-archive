@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-23 18:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 6
+    },
+    "outages": [
+        {
+            "latitude": 36.11207201614906,
+            "longitude": -111.2236743473151,
+            "city": "Tuba City",
+            "boundary": "Hopi Dr. to Tewa Rd. and Roadrunner",
+            "customers": 6,
+            "cause": "Power pole(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power pole(s).",
+            "start_time": "2026-12-23 09:26:00 MST",
+            "etr": "2026-12-23 14:45:00 MST"
+        }
+    ]
+}
