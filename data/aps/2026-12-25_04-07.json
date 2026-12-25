@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-25 04:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 12
+    },
+    "outages": [
+        {
+            "latitude": 33.61141633491339,
+            "longitude": -112.16802598916028,
+            "city": "Glendale",
+            "boundary": "Calavar Rd. to Thunderbird Rd. and 51st Ave.",
+            "customers": 12,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-24 16:23:00 MST",
+            "etr": "2026-12-25 00:00:00 MST"
+        }
+    ]
+}
