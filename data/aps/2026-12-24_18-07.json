@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-24 18:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 27
+    },
+    "outages": [
+        {
+            "latitude": 33.61449237997846,
+            "longitude": -111.98527917227287,
+            "city": "Phoenix",
+            "boundary": "Hearn Rd. to Sheena Dr. and 44th St. to 46th St.",
+            "customers": 8,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-24 09:50:00 MST",
+            "etr": "2026-12-24 12:30:00 MST"
+        },
+        {
+            "latitude": 31.39652494195103,
+            "longitude": -109.9262401651177,
+            "city": "Bisbee",
+            "boundary": "Graham Dr. to Vista Dr. and Santa Cruz Dr. to San Jose Dr.",
+            "customers": 19,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-24 10:24:00 MST",
+            "etr": "2026-12-24 13:15:00 MST"
+        }
+    ]
+}
