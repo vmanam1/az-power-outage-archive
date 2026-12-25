@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-25 13:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 2989
+    },
+    "outages": [
+        {
+            "latitude": 36.13837099966228,
+            "longitude": -111.23971799957468,
+            "city": "Tuba City",
+            "boundary": "Tuba City Well Fields To Malony St And Billy Spring Rd To Pasture Canyon Rd",
+            "customers": 1157,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-25 05:10:00 MST",
+            "etr": "2026-12-25 07:35:00 MST"
+        },
+        {
+            "latitude": 36.13062363565851,
+            "longitude": -111.24725980913576,
+            "city": "Tuba City",
+            "boundary": "Blue Canyon Dr. To Lower Moencopi Fields And Indian Route 6731 To Rare Metals",
+            "customers": 1805,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-25 05:13:00 MST",
+            "etr": "2026-12-25 07:35:00 MST"
+        },
+        {
+            "latitude": 32.69068663220661,
+            "longitude": -110.61068817379116,
+            "city": "Mammoth",
+            "boundary": "River Ranch Rd to Bunker Hill Rd and River Rd",
+            "customers": 27,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-25 05:30:00 MST",
+            "etr": "2026-12-25 09:00:00 MST"
+        }
+    ]
+}

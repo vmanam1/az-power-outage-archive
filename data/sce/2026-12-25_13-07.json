@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-25 13:07:54 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 63
+    },
+    "outages": [
+        {
+            "latitude": 34.466668481306975,
+            "longitude": -117.20085764431418,
+            "city": "APPLE VALLEY",
+            "boundary": "San Bernardino County",
+            "customers": 28,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-25 09:42:53 MST",
+            "etr": null,
+            "incident_id": "137166596"
+        },
+        {
+            "latitude": 33.60820387762046,
+            "longitude": -117.89348327573381,
+            "city": "NEWPORT BEACH",
+            "boundary": "Orange County",
+            "customers": 14,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-25 11:41:06 MST",
+            "etr": "2026-12-25 16:00:00 MST",
+            "incident_id": "137166757"
+        },
+        {
+            "latitude": 34.184484635896226,
+            "longitude": -118.14112013701977,
+            "city": "ALTADENA",
+            "boundary": "Los Angeles County",
+            "customers": 21,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-25 11:10:38 MST",
+            "etr": "2026-12-25 14:00:00 MST",
+            "incident_id": "137166703"
+        }
+    ]
+}
