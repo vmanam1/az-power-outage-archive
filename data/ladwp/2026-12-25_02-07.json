@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-25 02:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2
+    },
+    "outages": [
+        {
+            "latitude": 34.24820800000003,
+            "longitude": -118.58127099999996,
+            "city": "CHATSWORTH",
+            "customers": 2,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": null
+        },
+        {
+            "latitude": 34.05612700000006,
+            "longitude": -118.20982699999995,
+            "city": "BOYLE HEIGHTS",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-25 01:30:00 MST"
+        }
+    ]
+}
