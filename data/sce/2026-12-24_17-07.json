@@ -1,0 +1,38 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-24 17:07:54 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 247
+    },
+    "outages": [
+        {
+            "latitude": 33.88968290104712,
+            "longitude": -118.06192037031968,
+            "city": "NORWALK",
+            "boundary": "Los Angeles County",
+            "customers": 237,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-24 12:01:00 MST",
+            "etr": "2026-12-24 21:00:00 MST",
+            "incident_id": "137162985"
+        },
+        {
+            "latitude": 34.0187365188992,
+            "longitude": -118.10495060847353,
+            "city": "MONTEBELLO",
+            "boundary": "Los Angeles County",
+            "customers": 10,
+            "cause": "Animal in Equipment",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-24 12:43:56 MST",
+            "etr": "2026-12-25 00:00:00 MST",
+            "incident_id": "137163130"
+        }
+    ]
+}
