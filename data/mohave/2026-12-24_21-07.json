@@ -1,0 +1,37 @@
+{
+    "metadata": {
+        "provider": "MOHAVE",
+        "scraped_at": "2026-12-24 21:07:24 MST",
+        "source": "MOHAVE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 2,
+        "total_customers": 47149
+    },
+    "outages": [
+        {
+            "latitude": 35.409011289556396,
+            "longitude": -113.85874038268773,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-24 17:01:14 MST",
+            "etr": null,
+            "incident_id": "351848"
+        },
+        {
+            "latitude": 35.40919432932484,
+            "longitude": -113.85844393864393,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "Eastern Service Area",
+            "start_time": "2026-12-24 16:25:30 MST",
+            "etr": null,
+            "incident_id": "351847"
+        }
+    ]
+}
