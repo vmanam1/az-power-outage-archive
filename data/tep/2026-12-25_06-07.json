@@ -1,0 +1,57 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2026-12-25 06:07:24 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 212,
+        "map_last_refreshed": "Dec 25, 6:06 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.23818667680527,
+            "longitude": -110.97011610555141,
+            "boundary": {
+                "coordLatSW": "32.236215905621002",
+                "coordLngSW": "-110.97146371480699",
+                "coordLatNE": "32.239215160210499",
+                "coordLngNE": "-110.96898612046999",
+                "coordLatCenter": "32.237717",
+                "coordLngCenter": "-110.97023"
+            },
+            "customers": 212,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2026-12-25 04:59 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2026-12-25 06:00 MST"
+        },
+        {
+            "latitude": 32.26767738367054,
+            "longitude": -110.90109378383703,
+            "boundary": {
+                "coordLatSW": "32.267677383670538",
+                "coordLngSW": "-110.90109378383703",
+                "coordLatNE": "32.267677383670538",
+                "coordLngNE": "-110.90109378383703",
+                "coordLatCenter": "32.267677",
+                "coordLngCenter": "-110.90109"
+            },
+            "customers": 0,
+            "cause": "Unable to Determine",
+            "comments": null,
+            "start_time": "2026-12-24 09:43 MST",
+            "etr": "2026-12-24 11:35 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 137,
+            "last_update": "2026-12-24 12:13 MST"
+        }
+    ]
+}
