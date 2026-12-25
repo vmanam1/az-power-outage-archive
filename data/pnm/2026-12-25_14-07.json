@@ -1,0 +1,65 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2026-12-25 14:07:24 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 60,
+        "total_customers": 687740
+    },
+    "outages": [
+        {
+            "latitude": 32.7976,
+            "longitude": -108.29256,
+            "customers": 37,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-25 13:05:00 MST",
+            "etr": "2026-12-25 16:15:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.9133,
+            "longitude": -105.93015,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew is on the way",
+            "start_time": "2026-12-25 13:23:00 MST",
+            "etr": "2026-12-25 16:30:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.28353,
+            "longitude": -106.63277,
+            "customers": 8,
+            "cause": "Equipment Problems",
+            "comments": "Crew assigned for repairs",
+            "start_time": "2026-12-25 06:36:00 MST",
+            "etr": "2026-12-25 14:45:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 34.72464,
+            "longitude": -106.75545,
+            "customers": 4,
+            "cause": "Being Investigated",
+            "comments": "Crew assigned for repairs",
+            "start_time": "2026-12-25 06:49:00 MST",
+            "etr": "2026-12-25 15:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.07244,
+            "longitude": -106.54211,
+            "customers": 7,
+            "cause": "Being Investigated",
+            "comments": "Outage is pending crew assignment",
+            "start_time": "2026-12-25 12:45:00 MST",
+            "etr": "2026-12-25 15:45:00 MST",
+            "incident_id": null
+        }
+    ]
+}
