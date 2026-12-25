@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-25 15:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 51
+    },
+    "outages": [
+        {
+            "latitude": 33.63661444333355,
+            "longitude": -111.73849161866801,
+            "boundary": "UNKNOWN TO N BEELINE  HWY AND E JOMAX  RD TO E SHEA  BLVD",
+            "customers": 5,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-25 10:35 MST",
+            "etr": "2026-12-25 17:30 MST"
+        },
+        {
+            "latitude": 33.48080113250905,
+            "longitude": -111.97378719232,
+            "boundary": "N 48TH  ST TO N 52ND  ST AND E OSBORN  RD TO E OAK  ST",
+            "customers": 36,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-25 10:41 MST",
+            "etr": "2026-12-25 17:30 MST"
+        },
+        {
+            "latitude": 33.45105524490715,
+            "longitude": -112.29413395992401,
+            "boundary": "N 111TH  AVE TO N 107TH  AVE AND W ROOSEVELT  ST TO W BUCKEYE  RD",
+            "customers": 10,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-25 14:07 MST",
+            "etr": "2026-12-25 16:13 MST"
+        }
+    ]
+}
