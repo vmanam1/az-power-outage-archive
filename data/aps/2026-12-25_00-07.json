@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-25 00:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 1860
+    },
+    "outages": [
+        {
+            "latitude": 33.66461569508298,
+            "longitude": -112.09848201671815,
+            "city": "Phoenix",
+            "boundary": "Tonto Ln. and 18th Dr.",
+            "customers": 7,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-24 13:38:00 MST",
+            "etr": "2026-12-24 18:00:00 MST"
+        },
+        {
+            "latitude": 33.64793573116823,
+            "longitude": -112.34756610435105,
+            "city": "Sun City West",
+            "boundary": "Hyacinth Dr. to Spanish Garden Dr. and 134th Dr. to 134th Ave.",
+            "customers": 32,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-24 15:15:00 MST",
+            "etr": "2026-12-24 18:15:00 MST"
+        },
+        {
+            "latitude": 33.62426300033639,
+            "longitude": -112.16878199962531,
+            "city": "Glendale",
+            "boundary": "Aire Libre Ave. to Thunderbird Rd. and 55th Ave. to 43rd Ave.",
+            "customers": 1821,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-24 16:23:00 MST",
+            "etr": "2026-12-24 20:30:00 MST"
+        }
+    ]
+}
