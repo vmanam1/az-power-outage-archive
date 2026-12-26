@@ -1,0 +1,38 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-26 01:07:51 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 20
+    },
+    "outages": [
+        {
+            "latitude": 36.00100321529652,
+            "longitude": -119.00037469269891,
+            "city": "Unincorporated Area",
+            "boundary": "Tulare County",
+            "customers": 2,
+            "cause": "Traffic Accident",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-25 18:37:34 MST",
+            "etr": "2026-12-26 06:00:00 MST",
+            "incident_id": "137167514"
+        },
+        {
+            "latitude": 34.66173416413818,
+            "longitude": -118.19315015044083,
+            "city": "LANCASTER",
+            "boundary": "Los Angeles County",
+            "customers": 18,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-25 17:00:34 MST",
+            "etr": "2026-12-26 05:30:00 MST",
+            "incident_id": "137167385"
+        }
+    ]
+}
