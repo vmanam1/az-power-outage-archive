@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-26 06:07:05 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 16
+    },
+    "outages": [
+        {
+            "latitude": 31.40165763795715,
+            "longitude": -109.66917096190744,
+            "city": "Douglas",
+            "boundary": "U.S 80 and Brooks Rd.",
+            "customers": 16,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2026-12-25 20:55:00 MST",
+            "etr": "2026-12-26 00:30:00 MST"
+        }
+    ]
+}
