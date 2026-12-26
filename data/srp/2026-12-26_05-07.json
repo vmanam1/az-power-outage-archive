@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-26 05:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 14
+    },
+    "outages": [
+        {
+            "latitude": 33.493632041745954,
+            "longitude": -112.238224864996,
+            "boundary": "N 87TH  AVE TO N 79TH  AVE AND W CAMPBELL  AVE TO W OSBORN  RD",
+            "customers": 5,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-25 22:03 MST",
+            "etr": "2026-12-26 06:30 MST"
+        },
+        {
+            "latitude": 33.493632041745954,
+            "longitude": -112.238224864996,
+            "boundary": "N 87TH  AVE TO N 79TH  AVE AND W CAMPBELL  AVE TO W OSBORN  RD",
+            "customers": 5,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-25 22:03 MST",
+            "etr": "2026-12-26 06:30 MST"
+        },
+        {
+            "latitude": 33.39591614871535,
+            "longitude": -111.7741184310155,
+            "boundary": "S 24TH  ST TO S 32ND  ST AND E PUEBLO  AVE TO E SUPERSTITION  FWY",
+            "customers": 4,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-26 00:27 MST",
+            "etr": "2026-12-26 07:28 MST"
+        }
+    ]
+}
