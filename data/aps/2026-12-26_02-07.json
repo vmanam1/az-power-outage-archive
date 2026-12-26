@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-26 02:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 25
+    },
+    "outages": [
+        {
+            "latitude": 32.69915191592301,
+            "longitude": -114.65393833414133,
+            "city": "Yuma",
+            "boundary": "15th St. to 16th St. and 28th Ave. to Arcadia Ln.",
+            "customers": 25,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-25 16:58:00 MST",
+            "etr": "2026-12-25 20:25:00 MST"
+        }
+    ]
+}
