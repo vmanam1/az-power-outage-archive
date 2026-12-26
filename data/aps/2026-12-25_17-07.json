@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-25 17:07:26 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 364
+    },
+    "outages": [
+        {
+            "latitude": 36.13837099966228,
+            "longitude": -111.23971799957468,
+            "city": "Tuba City",
+            "boundary": "Tuba City Well Fields To Malony St And Billy Spring Rd To Pasture Canyon Rd",
+            "customers": 364,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-25 05:10:00 MST",
+            "etr": "2026-12-25 11:00:00 MST"
+        }
+    ]
+}
