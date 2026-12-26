@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-25 21:07:53 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 10
+    },
+    "outages": [
+        {
+            "latitude": 33.45105524490715,
+            "longitude": -112.29413395992401,
+            "boundary": "N 111TH  AVE TO N 107TH  AVE AND W ROOSEVELT  ST TO W BUCKEYE  RD",
+            "customers": 10,
+            "cause": "Other outage cause",
+            "comments": "A transformer has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-25 17:28 MST",
+            "etr": "2026-12-25 21:25 MST"
+        }
+    ]
+}
