@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-26 14:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 24
+    },
+    "outages": [
+        {
+            "latitude": 33.6029105573336,
+            "longitude": -112.10850393284488,
+            "city": "Phoenix",
+            "boundary": "Dahlia Dr. to Larkspur Dr. and 25th Ave. to 23rd Dr.",
+            "customers": 8,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-26 06:06:00 MST",
+            "etr": "2026-12-26 08:30:00 MST"
+        },
+        {
+            "latitude": 32.88872845982283,
+            "longitude": -111.74099181786428,
+            "city": "Casa Grande",
+            "boundary": "Brenda Dr. to Laurel Dr. and Juniper Dr. to Trekell Rd.",
+            "customers": 16,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-26 04:05:00 MST",
+            "etr": "2026-12-26 08:45:00 MST"
+        }
+    ]
+}
