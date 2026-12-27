@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-26 20:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 34.0806714523578,
+            "longitude": -112.12197458914518,
+            "city": "Black Canyon City",
+            "boundary": "A Whey Det Sa Rd. to Tara Springs Rd. and Melanie Ln. to Gayla Ln.",
+            "customers": 5,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-26 10:26:00 MST",
+            "etr": "2026-12-26 14:15:00 MST"
+        }
+    ]
+}
