@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-27 11:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 11
+    },
+    "outages": [
+        {
+            "latitude": 33.28287471459695,
+            "longitude": -111.8465929571005,
+            "boundary": "S HARTFORD  ST TO S ARIZONA  AVE AND W SANTAN  FWY TO W GERMANN  RD",
+            "customers": 11,
+            "cause": "Other outage cause",
+            "comments": "An electrical safety hazard has been identified. SRP crews are working to restore power.",
+            "start_time": "2026-12-27 11:05 MST",
+            "etr": "2026-12-27 13:05 MST"
+        }
+    ]
+}
