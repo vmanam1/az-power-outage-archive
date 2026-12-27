@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-26 23:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1468
+    },
+    "outages": [
+        {
+            "latitude": 33.679553000323615,
+            "longitude": -112.25177700017879,
+            "city": "Peoria",
+            "boundary": "Deer Valley Rd to Beardsley and 95th Ave to 83rd Ave",
+            "customers": 1468,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-26 15:44:00 MST",
+            "etr": "2026-12-26 18:00:00 MST"
+        }
+    ]
+}
