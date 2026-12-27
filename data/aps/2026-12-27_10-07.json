@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-27 10:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 190
+    },
+    "outages": [
+        {
+            "latitude": 35.73297549508632,
+            "longitude": -112.1126651807692,
+            "city": "Grand Canyon",
+            "boundary": "Long Driveway to Woodland Ranch Rd. and Dirty 1st Rd. to Sublime Dr.",
+            "customers": 59,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2026-12-27 00:04:00 MST",
+            "etr": "2026-12-27 04:30:00 MST"
+        },
+        {
+            "latitude": 34.7822215041884,
+            "longitude": -112.51364517341841,
+            "city": "Chino Valley",
+            "boundary": "Road 4 North to Dove Rd. and Cherokee Rd. to Papago Trl.",
+            "customers": 131,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-27 01:06:00 MST",
+            "etr": "2026-12-27 04:30:00 MST"
+        }
+    ]
+}
