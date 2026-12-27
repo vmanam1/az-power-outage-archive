@@ -1,0 +1,122 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-27 14:07:54 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 9,
+        "customers_affected": 819
+    },
+    "outages": [
+        {
+            "latitude": 35.61248597661186,
+            "longitude": -117.67271543602423,
+            "city": "RIDGECREST",
+            "boundary": "Kern County",
+            "customers": 8,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-27 09:30:19 MST",
+            "etr": "2026-12-27 22:30:00 MST",
+            "incident_id": "137172026"
+        },
+        {
+            "latitude": 36.148119640906124,
+            "longitude": -119.17919549989219,
+            "city": "Unincorporated Area",
+            "boundary": "Tulare County",
+            "customers": 1,
+            "cause": "Pole Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-27 10:00:00 MST",
+            "etr": "2026-12-27 16:00:00 MST",
+            "incident_id": "137098962"
+        },
+        {
+            "latitude": 34.10227247754025,
+            "longitude": -117.67659941444454,
+            "city": "UPLAND",
+            "boundary": "San Bernardino County",
+            "customers": 54,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-27 13:33:12 MST",
+            "etr": "2026-12-27 17:30:00 MST",
+            "incident_id": "137172488"
+        },
+        {
+            "latitude": 33.922623039390764,
+            "longitude": -117.85928015485291,
+            "city": "BREA",
+            "boundary": "Orange County",
+            "customers": 13,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-27 11:07:49 MST",
+            "etr": "2026-12-27 14:00:00 MST",
+            "incident_id": "137172209"
+        },
+        {
+            "latitude": 33.839137462848925,
+            "longitude": -118.31551822455732,
+            "city": "TORRANCE",
+            "boundary": "Los Angeles County",
+            "customers": 9,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-27 09:00:00 MST",
+            "etr": "2026-12-27 21:00:00 MST",
+            "incident_id": "137117380"
+        },
+        {
+            "latitude": 33.83988669088647,
+            "longitude": -117.20961548620741,
+            "city": "PERRIS",
+            "boundary": "Riverside County",
+            "customers": 718,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-26 18:54:37 MST",
+            "etr": "2026-12-27 19:00:00 MST",
+            "incident_id": "137170762"
+        },
+        {
+            "latitude": 34.634640249837126,
+            "longitude": -118.21537579199176,
+            "city": "QUARTZ HILL",
+            "boundary": "Los Angeles County",
+            "customers": 6,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-27 05:59:34 MST",
+            "etr": "2026-12-27 13:30:00 MST",
+            "incident_id": "137171768"
+        },
+        {
+            "latitude": 34.270314638268,
+            "longitude": -117.17961157605477,
+            "city": "LAKE ARROWHEAD",
+            "boundary": "San Bernardino County",
+            "customers": 2,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-27 09:28:55 MST",
+            "etr": "2026-12-27 19:30:00 MST",
+            "incident_id": "137111828"
+        },
+        {
+            "latitude": 34.2018487212569,
+            "longitude": -117.14022494691409,
+            "city": "Unincorporated Area",
+            "boundary": "San Bernardino County",
+            "customers": 8,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Our crews are on the way",
+            "start_time": "2026-12-27 10:01:06 MST",
+            "etr": "2026-12-27 20:00:00 MST",
+            "incident_id": "137146620"
+        }
+    ]
+}
