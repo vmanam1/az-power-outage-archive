@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-27 13:07:04 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 21
+    },
+    "outages": [
+        {
+            "latitude": 35.73297549508632,
+            "longitude": -112.1126651807692,
+            "city": "Grand Canyon",
+            "boundary": "Long Driveway to Woodland Ranch Rd. and Dirty 1st Rd. to Sublime Dr.",
+            "customers": 5,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-27 00:04:00 MST",
+            "etr": "2026-12-27 09:00:00 MST"
+        },
+        {
+            "latitude": 33.43671147107251,
+            "longitude": -110.7374753177084,
+            "city": "Globe",
+            "boundary": "Mollogon Way. and San Carlos Way.",
+            "customers": 16,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-27 05:10:00 MST",
+            "etr": "2026-12-27 08:45:00 MST"
+        }
+    ]
+}
