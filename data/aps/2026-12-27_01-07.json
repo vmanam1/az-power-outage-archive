@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-27 01:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 56
+    },
+    "outages": [
+        {
+            "latitude": 33.679553000323615,
+            "longitude": -112.25177700017879,
+            "city": "Peoria",
+            "boundary": "Adobe Dr. to Salter Dr. and 91st Ave. to 89th Ave.",
+            "customers": 56,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-26 15:44:00 MST",
+            "etr": "2026-12-26 22:30:00 MST"
+        }
+    ]
+}
