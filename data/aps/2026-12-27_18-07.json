@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-27 18:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 5
+    },
+    "outages": [
+        {
+            "latitude": 36.121418406787626,
+            "longitude": -111.23098420827657,
+            "city": "Tuba City",
+            "boundary": "Main St. and Peshlakai Ave.",
+            "customers": 5,
+            "cause": "Blown fuse",
+            "comments": "Our crews are working to restore the electrical equipment issue caused by a blown fuse.",
+            "start_time": "2026-12-27 08:33:00 MST",
+            "etr": "2026-12-27 13:45:00 MST"
+        }
+    ]
+}
