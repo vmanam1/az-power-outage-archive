@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-27 17:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 15
+    },
+    "outages": [
+        {
+            "latitude": 32.7009401668532,
+            "longitude": -114.52743664966854,
+            "city": "Yuma",
+            "boundary": "Jackson Blvd. to Ave Del Flores and Ricardo to El Centro Ave.",
+            "customers": 15,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-27 08:43:00 MST",
+            "etr": "2026-12-27 12:15:00 MST"
+        }
+    ]
+}
