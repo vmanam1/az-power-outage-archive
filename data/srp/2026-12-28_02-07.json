@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-28 02:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 8
+    },
+    "outages": [
+        {
+            "latitude": 33.30485282485305,
+            "longitude": -111.695645119826,
+            "boundary": "S RECKER  RD TO S POWER  RD AND E GALVESTON  RD TO E PECOS  RD",
+            "customers": 8,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-28 01:10 MST",
+            "etr": "2026-12-28 03:16 MST"
+        }
+    ]
+}
