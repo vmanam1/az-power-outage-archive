@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-28 06:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 7
+    },
+    "outages": [
+        {
+            "latitude": 33.41055625693882,
+            "longitude": -110.81838628788816,
+            "city": "Globe",
+            "boundary": "Rattlesnake Rd to Alberta Dr and Diamondback Dr",
+            "customers": 7,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-27 22:19:00 MST",
+            "etr": "2026-12-28 02:05:00 MST"
+        }
+    ]
+}
