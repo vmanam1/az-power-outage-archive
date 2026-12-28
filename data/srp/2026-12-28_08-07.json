@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-28 08:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 7
+    },
+    "outages": [
+        {
+            "latitude": 33.362089569164354,
+            "longitude": -111.7149127650265,
+            "boundary": "N HIGLEY  RD TO N RECKER  RD AND E GUADALUPE  RD TO E OLNEY  AVE",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-28 06:46 MST",
+            "etr": "2026-12-28 16:00 MST"
+        },
+        {
+            "latitude": 33.362090934879745,
+            "longitude": -111.7149058809175,
+            "boundary": "N HIGLEY  RD TO N RECKER  RD AND E GUADALUPE  RD TO E OLNEY  AVE",
+            "customers": 3,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-28 06:41 MST",
+            "etr": "2026-12-28 16:00 MST"
+        },
+        {
+            "latitude": 33.1590004628745,
+            "longitude": -111.628680266275,
+            "boundary": "N SOSSAMAN  RD TO N THOMPSON  RD AND W PHILLIPS  RD TO W JUDD  RD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-28 07:50 MST",
+            "etr": "2026-12-28 10:00 MST"
+        }
+    ]
+}

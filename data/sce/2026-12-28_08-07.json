@@ -1,0 +1,62 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-28 08:07:11 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 199
+    },
+    "outages": [
+        {
+            "latitude": 34.0698890379936,
+            "longitude": -117.93001016847312,
+            "city": "WEST COVINA",
+            "boundary": "Los Angeles County",
+            "customers": 8,
+            "cause": "Transformer Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-28 01:00:00 MST",
+            "etr": "2026-12-28 09:00:00 MST",
+            "incident_id": "137091796"
+        },
+        {
+            "latitude": 33.8850882771092,
+            "longitude": -118.40775787483625,
+            "city": "MANHATTAN BEACH",
+            "boundary": "Los Angeles County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have completed this repair",
+            "start_time": "2026-12-28 01:00:00 MST",
+            "etr": "2026-12-28 08:00:00 MST",
+            "incident_id": "137105237"
+        },
+        {
+            "latitude": 33.74529024731172,
+            "longitude": -117.92185996680101,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 178,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-27 23:00:00 MST",
+            "etr": "2026-12-28 09:00:00 MST",
+            "incident_id": "137094142"
+        },
+        {
+            "latitude": 36.18389240670835,
+            "longitude": -118.63135682972388,
+            "city": "Unincorporated Area",
+            "boundary": "Tulare County",
+            "customers": 12,
+            "cause": "Trees in Equipment",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-28 03:45:27 MST",
+            "etr": "2026-12-28 09:00:00 MST",
+            "incident_id": "137174509"
+        }
+    ]
+}
