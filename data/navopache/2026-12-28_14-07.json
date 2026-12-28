@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-28 14:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1,
+        "total_customers": 45971
+    },
+    "outages": [
+        {
+            "latitude": 34.38890665457965,
+            "longitude": -110.55285030513929,
+            "customers": 1,
+            "cause": "MEMBER REQUESTED",
+            "comments": null,
+            "boundary": "7 - Heber/Overgaard",
+            "start_time": "2026-12-28 13:10:09 MST",
+            "etr": null,
+            "incident_id": "536654"
+        }
+    ]
+}
