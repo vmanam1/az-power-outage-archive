@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-28 10:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 8
+    },
+    "outages": [
+        {
+            "latitude": 33.6715100147445,
+            "longitude": -114.22848284236268,
+            "city": "Quartzsite",
+            "boundary": "Quail Trail St. to Cowell St. and Moon Mountain Ave. to Targa Trail.",
+            "customers": 8,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-28 01:44:00 MST",
+            "etr": "2026-12-28 05:00:00 MST"
+        }
+    ]
+}
