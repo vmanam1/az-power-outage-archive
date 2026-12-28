@@ -1,0 +1,50 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-27 22:07:04 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 95
+    },
+    "outages": [
+        {
+            "latitude": 35.61273591060085,
+            "longitude": -117.67411265136262,
+            "city": "RIDGECREST",
+            "boundary": "Kern County",
+            "customers": 67,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-27 09:30:19 MST",
+            "etr": "2026-12-28 02:00:00 MST",
+            "incident_id": "137172026"
+        },
+        {
+            "latitude": 33.80682001328806,
+            "longitude": -117.83362249526746,
+            "city": "ORANGE",
+            "boundary": "Orange County",
+            "customers": 28,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-27 16:24:52 MST",
+            "etr": "2026-12-27 22:00:00 MST",
+            "incident_id": "137172916"
+        },
+        {
+            "latitude": 33.73783881501971,
+            "longitude": -118.0097825985904,
+            "city": "HUNTINGTON BEACH",
+            "boundary": "Orange County",
+            "customers": 0,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-27 21:00:00 MST",
+            "etr": "2026-12-28 04:00:00 MST",
+            "incident_id": "137093985"
+        }
+    ]
+}
