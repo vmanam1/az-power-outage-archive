@@ -1,0 +1,86 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-28 09:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 623
+    },
+    "outages": [
+        {
+            "latitude": 34.0698890379936,
+            "longitude": -117.93001016847312,
+            "city": "WEST COVINA",
+            "boundary": "Los Angeles County",
+            "customers": 8,
+            "cause": "Transformer Upgrade",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-28 01:00:00 MST",
+            "etr": "2026-12-28 09:00:00 MST",
+            "incident_id": "137091796"
+        },
+        {
+            "latitude": 34.174779627094175,
+            "longitude": -119.19327007738833,
+            "city": "OXNARD",
+            "boundary": "Ventura County",
+            "customers": 137,
+            "cause": "Analyzing Problem",
+            "comments": "We are aware of the problem",
+            "start_time": "2026-12-28 07:55:05 MST",
+            "etr": "2026-12-28 13:00:00 MST",
+            "incident_id": "137174787"
+        },
+        {
+            "latitude": 33.74529024731172,
+            "longitude": -117.92185996680101,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 178,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-27 23:00:00 MST",
+            "etr": "2026-12-28 11:00:00 MST",
+            "incident_id": "137094142"
+        },
+        {
+            "latitude": 33.987781319886075,
+            "longitude": -117.87361286414423,
+            "city": "ROWLAND HEIGHTS",
+            "boundary": "Los Angeles County",
+            "customers": 97,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-28 08:30:00 MST",
+            "etr": "2026-12-28 10:30:00 MST",
+            "incident_id": "137092182"
+        },
+        {
+            "latitude": 36.18389240670835,
+            "longitude": -118.63135682972388,
+            "city": "Unincorporated Area",
+            "boundary": "Tulare County",
+            "customers": 12,
+            "cause": "Trees in Equipment",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-28 03:45:27 MST",
+            "etr": "2026-12-28 09:00:00 MST",
+            "incident_id": "137174509"
+        },
+        {
+            "latitude": 35.653080152897566,
+            "longitude": -118.31835742726788,
+            "city": "WELDON",
+            "boundary": "Kern County",
+            "customers": 191,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-28 08:43:16 MST",
+            "etr": "2026-12-28 09:43:16 MST",
+            "incident_id": "137174875"
+        }
+    ]
+}

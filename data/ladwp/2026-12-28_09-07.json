@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-28 09:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 1490
+    },
+    "outages": [
+        {
+            "latitude": 33.97463400000003,
+            "longitude": -118.26937099999998,
+            "city": "FLORENCE",
+            "customers": 1001,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-28 12:30:00 MST"
+        },
+        {
+            "latitude": 34.02500600000007,
+            "longitude": -118.37202999999995,
+            "city": "BALDWIN HILLS/CRENSHAW",
+            "customers": 489,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2026-12-28 13:00:00 MST"
+        }
+    ]
+}
