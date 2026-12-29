@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-29 15:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 25
+    },
+    "outages": [
+        {
+            "latitude": 33.4940093545581,
+            "longitude": -112.289502412245,
+            "boundary": "N 111TH  AVE TO N 103RD  AVE AND W CAMPBELL  AVE TO W THOMAS  RD",
+            "customers": 1,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-29 10:28 MST",
+            "etr": "2026-12-29 17:31 MST"
+        },
+        {
+            "latitude": 33.5168850404501,
+            "longitude": -112.030827386991,
+            "boundary": "N 20TH  ST TO N 28TH  ST AND E BETHANY HOME  RD TO E CAMELBACK  RD",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 14:17 MST",
+            "etr": "2026-12-29 19:55 MST"
+        },
+        {
+            "latitude": 33.4344669138858,
+            "longitude": -111.802431536456,
+            "boundary": "N HORNE   TO N HARRIS  DR AND E MCLELLAN  RD TO E 8TH  ST",
+            "customers": 23,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-29 14:36 MST",
+            "etr": "2026-12-29 16:32 MST"
+        }
+    ]
+}
