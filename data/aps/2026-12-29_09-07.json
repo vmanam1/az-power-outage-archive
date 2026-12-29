@@ -1,0 +1,58 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-29 09:07:11 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 61
+    },
+    "outages": [
+        {
+            "latitude": 33.48819417305095,
+            "longitude": -112.09711610497246,
+            "city": "Phoenix",
+            "boundary": "Mitchell Dr. to Osborn Rd. and 18th Ave. to 17th Ave.",
+            "customers": 10,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:21:00 MST",
+            "etr": "2026-12-29 04:45:00 MST"
+        },
+        {
+            "latitude": 34.250130887734784,
+            "longitude": -111.3673220318854,
+            "city": "Payson",
+            "boundary": "Palmer Dr. to Bulla Dr. and Madison Dr. to Whitehouse Dr.",
+            "customers": 39,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:25:00 MST",
+            "etr": "2026-12-29 05:35:00 MST"
+        },
+        {
+            "latitude": 34.14592284196407,
+            "longitude": -114.29288292943559,
+            "city": "Parker",
+            "boundary": "12th St. to Arizona Ave. and Navajo Ave. to Mohave Ave.",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:50:00 MST",
+            "etr": "2026-12-29 06:00:00 MST"
+        },
+        {
+            "latitude": 33.648799360305496,
+            "longitude": -112.12680448727146,
+            "city": "Phoenix",
+            "boundary": "Michelle Dr. to Libby St. and 31st Dr.",
+            "customers": 6,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-29 01:56:00 MST",
+            "etr": "2026-12-29 04:45:00 MST"
+        }
+    ]
+}

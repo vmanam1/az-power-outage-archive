@@ -1,0 +1,54 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-29 09:07:11 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 41
+    },
+    "outages": [
+        {
+            "latitude": 33.406949001055594,
+            "longitude": -111.59263487953,
+            "boundary": "S SIGNAL BUTTE  RD TO S MOUNTAIN  RD AND E APACHE  TRL TO E PUEBLO  AVE",
+            "customers": 9,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-29 07:43 MST",
+            "etr": "2026-12-29 12:30 MST"
+        },
+        {
+            "latitude": 33.812104960095,
+            "longitude": -111.78088073513399,
+            "boundary": "WESTERN BOUNDS OF SERVICE TERRITORY TO N 144TH  ST AND NORTHERN BOUNDS OF SERVICE TERRITORY TO E HAWKNEST  RD",
+            "customers": 18,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-29 08:13 MST",
+            "etr": "2026-12-29 12:09 MST"
+        },
+        {
+            "latitude": 33.60792296216685,
+            "longitude": -111.7435388007035,
+            "boundary": "N 136TH  ST TO N BEELINE  HWY AND E JOMAX  RD TO E SHEA  BLVD",
+            "customers": 4,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-29 08:32 MST",
+            "etr": "2026-12-29 13:30 MST"
+        },
+        {
+            "latitude": 33.4124411188549,
+            "longitude": -111.81055589095101,
+            "boundary": "S HORNE   TO S STAPLEY  DR AND E MAIN  ST TO E BROADWAY  RD",
+            "customers": 10,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-29 08:49 MST",
+            "etr": "2026-12-29 13:00 MST"
+        }
+    ]
+}
