@@ -1,0 +1,80 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-29 10:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 87
+    },
+    "outages": [
+        {
+            "latitude": 33.48819417305095,
+            "longitude": -112.09711610497246,
+            "city": "Phoenix",
+            "boundary": "Mitchell Dr. to Osborn Rd. and 18th Ave. to 17th Ave.",
+            "customers": 10,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:21:00 MST",
+            "etr": "2026-12-29 04:45:00 MST"
+        },
+        {
+            "latitude": 34.250130887734784,
+            "longitude": -111.3673220318854,
+            "city": "Payson",
+            "boundary": "Palmer Dr. to Bulla Dr. and Madison Dr. to Whitehouse Dr.",
+            "customers": 39,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:25:00 MST",
+            "etr": "2026-12-29 05:35:00 MST"
+        },
+        {
+            "latitude": 34.14592284196407,
+            "longitude": -114.29288292943559,
+            "city": "Parker",
+            "boundary": "12th St. to Arizona Ave. and Navajo Ave. to Mohave Ave.",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:50:00 MST",
+            "etr": "2026-12-29 06:00:00 MST"
+        },
+        {
+            "latitude": 34.51818037277779,
+            "longitude": -112.44216421762805,
+            "city": "Prescott",
+            "boundary": "Pine Ridge Drive Loop and Highland Dr. to Sylvan Rd.",
+            "customers": 20,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 02:22:00 MST",
+            "etr": "2026-12-29 05:00:00 MST"
+        },
+        {
+            "latitude": 35.16377500593433,
+            "longitude": -111.68342942017148,
+            "city": "Flagstaff",
+            "boundary": "Palmer Ave.",
+            "customers": 5,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 02:24:00 MST",
+            "etr": "2026-12-29 04:30:00 MST"
+        },
+        {
+            "latitude": 34.371298816767954,
+            "longitude": -111.28538543089127,
+            "city": "Payson",
+            "boundary": "Scott Dr. and Neal Dr.",
+            "customers": 7,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-29 02:59:00 MST",
+            "etr": "2026-12-29 05:00:00 MST"
+        }
+    ]
+}
