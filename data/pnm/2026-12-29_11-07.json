@@ -1,0 +1,55 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2026-12-29 11:07:24 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 93,
+        "total_customers": 687765
+    },
+    "outages": [
+        {
+            "latitude": 35.08909,
+            "longitude": -106.54085,
+            "customers": 48,
+            "cause": "Maintenance",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2026-12-29 09:23:56 MST",
+            "etr": "2026-12-29 15:30:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.08911,
+            "longitude": -106.54263,
+            "customers": 27,
+            "cause": "Maintenance",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2026-12-29 09:22:51 MST",
+            "etr": "2026-12-29 15:30:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.09417,
+            "longitude": -106.5851,
+            "customers": 14,
+            "cause": "Maintenance",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2026-12-29 08:43:51 MST",
+            "etr": "2026-12-29 11:45:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 35.19767,
+            "longitude": -106.60149,
+            "customers": 4,
+            "cause": "Maintenance",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2026-12-29 08:38:02 MST",
+            "etr": "2026-12-29 11:45:00 MST",
+            "incident_id": null
+        }
+    ]
+}
