@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-29 16:07:22 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 14
+    },
+    "outages": [
+        {
+            "latitude": 33.4922722267781,
+            "longitude": -112.05292933260269,
+            "city": "Phoenix",
+            "boundary": "Fairmount Ave. to Indianola Ave. and Longview Ave. to Harding St.",
+            "customers": 14,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-29 07:31:00 MST",
+            "etr": "2026-12-29 11:20:00 MST"
+        }
+    ]
+}
