@@ -1,0 +1,86 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-29 06:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 528
+    },
+    "outages": [
+        {
+            "latitude": 33.784558460456694,
+            "longitude": -118.08658451296384,
+            "city": "ROSSMOOR",
+            "boundary": "Orange County",
+            "customers": 327,
+            "cause": "Trees in Equipment",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-28 22:54:57 MST",
+            "etr": "2026-12-29 14:30:00 MST",
+            "incident_id": "137177603"
+        },
+        {
+            "latitude": 33.7722888116421,
+            "longitude": -118.39700183389976,
+            "city": "RANCHO PALOS VERDES",
+            "boundary": "Los Angeles County",
+            "customers": 6,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-29 03:41:59 MST",
+            "etr": "2026-12-29 09:00:00 MST",
+            "incident_id": "137178204"
+        },
+        {
+            "latitude": 33.72074575810074,
+            "longitude": -117.85489175982418,
+            "city": "SANTA ANA",
+            "boundary": "Orange County",
+            "customers": 1,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. We have notified our repair crews",
+            "start_time": "2026-12-28 09:17:12 MST",
+            "etr": "2026-12-29 18:00:00 MST",
+            "incident_id": "137094097"
+        },
+        {
+            "latitude": 33.77041150281144,
+            "longitude": -118.41917163257936,
+            "city": "PALOS VERDES ESTATES",
+            "boundary": "Los Angeles County",
+            "customers": 12,
+            "cause": "Analyzing Problem",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-29 02:20:04 MST",
+            "etr": "2026-12-29 06:30:00 MST",
+            "incident_id": "137178105"
+        },
+        {
+            "latitude": 33.860506108775326,
+            "longitude": -117.96406596205411,
+            "city": "FULLERTON",
+            "boundary": "Orange County",
+            "customers": 15,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-28 21:03:18 MST",
+            "etr": "2026-12-29 08:00:00 MST",
+            "incident_id": "137177413"
+        },
+        {
+            "latitude": 33.62405599807399,
+            "longitude": -117.89773052027857,
+            "city": "NEWPORT BEACH",
+            "boundary": "Orange County",
+            "customers": 167,
+            "cause": "Analyzing Problem",
+            "comments": "We have notified our repair crews",
+            "start_time": "2026-12-29 02:07:53 MST",
+            "etr": null,
+            "incident_id": "137178057"
+        }
+    ]
+}
