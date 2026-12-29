@@ -1,0 +1,55 @@
+{
+    "metadata": {
+        "provider": "SDGE",
+        "scraped_at": "2026-12-28 17:07:11 MST",
+        "source": "SDGE Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 0,
+        "total_customers": 1554575
+    },
+    "outages": [
+        {
+            "latitude": 33.11792,
+            "longitude": -117.21822,
+            "customers": 0,
+            "cause": "Our equipment has been damaged and our crews need to make repairs.",
+            "comments": null,
+            "start_time": "2026-12-28 16:20:27 MST",
+            "etr": "2026-12-28 22:30:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.78327,
+            "longitude": -117.25208,
+            "customers": 0,
+            "cause": "The cause of the outage is unknown and still under investigation.",
+            "comments": null,
+            "start_time": "2026-12-28 15:33:22 MST",
+            "etr": "2026-12-28 19:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 33.50356,
+            "longitude": -117.73419,
+            "customers": 0,
+            "cause": "The cause of the outage is unknown and still under investigation.",
+            "comments": null,
+            "start_time": "2026-12-28 16:38:34 MST",
+            "etr": "2026-12-28 18:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 33.4937,
+            "longitude": -117.72119,
+            "customers": 0,
+            "cause": "The cause of the outage is unknown and still under investigation.",
+            "comments": null,
+            "start_time": "2026-12-28 16:38:40 MST",
+            "etr": "2026-12-28 21:00:00 MST",
+            "incident_id": null
+        }
+    ]
+}
