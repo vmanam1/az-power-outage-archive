@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-29 12:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 65
+    },
+    "outages": [
+        {
+            "latitude": 34.250130887734784,
+            "longitude": -111.3673220318854,
+            "city": "Payson",
+            "boundary": "Palmer Dr. to Bulla Dr. and Madison Dr. to Whitehouse Dr.",
+            "customers": 39,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:25:00 MST",
+            "etr": "2026-12-29 06:30:00 MST"
+        },
+        {
+            "latitude": 34.14592284196407,
+            "longitude": -114.29288292943559,
+            "city": "Parker",
+            "boundary": "12th St. to Arizona Ave. and Navajo Ave. to Mohave Ave.",
+            "customers": 6,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 01:50:00 MST",
+            "etr": "2026-12-29 06:00:00 MST"
+        },
+        {
+            "latitude": 34.51818037277779,
+            "longitude": -112.44216421762805,
+            "city": "Prescott",
+            "boundary": "Pine Ridge Drive Loop and Highland Dr. to Sylvan Rd.",
+            "customers": 20,
+            "cause": "Planned outage",
+            "comments": "Scheduled maintenance or upgrades are being performed to improve reliability in the area.",
+            "start_time": "2026-12-29 02:22:00 MST",
+            "etr": "2026-12-29 05:30:00 MST"
+        }
+    ]
+}
