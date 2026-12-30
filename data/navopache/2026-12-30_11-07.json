@@ -1,0 +1,48 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2026-12-30 11:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 4,
+        "total_customers": 45972
+    },
+    "outages": [
+        {
+            "latitude": 34.211969591340214,
+            "longitude": -110.01615183856737,
+            "customers": 1,
+            "cause": "MEMBER REQUESTED",
+            "comments": null,
+            "boundary": "1 - Lakeside",
+            "start_time": "2026-12-30 08:08:45 MST",
+            "etr": null,
+            "incident_id": "536675"
+        },
+        {
+            "latitude": 33.87989322631953,
+            "longitude": -109.15420934018186,
+            "customers": 1,
+            "cause": "MEMBER REQUESTED",
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-30 08:40:19 MST",
+            "etr": null,
+            "incident_id": "536676"
+        },
+        {
+            "latitude": 34.055806951142536,
+            "longitude": -109.46295132022388,
+            "customers": 2,
+            "cause": "NO OUTAGE",
+            "comments": null,
+            "boundary": "5 - Springerville",
+            "start_time": "2026-12-30 10:53:13 MST",
+            "etr": null,
+            "incident_id": "536677"
+        }
+    ]
+}
