@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-29 20:07:51 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 248
+    },
+    "outages": [
+        {
+            "latitude": 33.43344978080375,
+            "longitude": -111.803106372945,
+            "boundary": "N HORNE   TO N HARRIS  DR AND E BROWN  RD TO E 8TH  ST",
+            "customers": 6,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 14:36 MST",
+            "etr": "2026-12-29 21:54 MST"
+        },
+        {
+            "latitude": 33.56278656733695,
+            "longitude": -112.20299993919551,
+            "boundary": "N 71ST  AVE TO N 63RD  AVE AND W OLIVE  AVE TO W GRAND  AVE",
+            "customers": 242,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 16:56 MST",
+            "etr": "2026-12-30 01:00 MST"
+        }
+    ]
+}
