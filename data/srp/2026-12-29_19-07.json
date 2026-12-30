@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-29 19:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 1628
+    },
+    "outages": [
+        {
+            "latitude": 33.5168850404501,
+            "longitude": -112.030827386991,
+            "boundary": "N 20TH  ST TO N 28TH  ST AND E BETHANY HOME  RD TO E CAMELBACK  RD",
+            "customers": 1,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 14:17 MST",
+            "etr": "2026-12-29 19:55 MST"
+        },
+        {
+            "latitude": 33.43344978080375,
+            "longitude": -111.803106372945,
+            "boundary": "N HORNE   TO N HARRIS  DR AND E BROWN  RD TO E 8TH  ST",
+            "customers": 6,
+            "cause": "Underground cable failure",
+            "comments": "An underground power cable has failed. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 14:36 MST",
+            "etr": "2026-12-29 19:54 MST"
+        },
+        {
+            "latitude": 33.56023810126075,
+            "longitude": -112.198825998189,
+            "boundary": "N 71ST  AVE TO N 59TH  AVE AND W MOUNTAIN VIEW  RD TO W GRAND  AVE",
+            "customers": 1621,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 16:56 MST",
+            "etr": "2026-12-30 01:00 MST"
+        }
+    ]
+}
