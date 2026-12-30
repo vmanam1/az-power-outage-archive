@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-29 23:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 5097
+    },
+    "outages": [
+        {
+            "latitude": 33.60011849973749,
+            "longitude": -112.16845000026261,
+            "city": "Glendale",
+            "boundary": "Voltair Dr To Lupine Ave And 56Th Ave To 44Th Dr",
+            "customers": 1708,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-29 15:45:00 MST",
+            "etr": "2026-12-29 19:50:00 MST"
+        },
+        {
+            "latitude": 33.59453489978278,
+            "longitude": -112.13828249971019,
+            "city": "Phoenix",
+            "boundary": "Aster Dr To Cholla St And 43Rd Ave To 29Th Ave",
+            "customers": 1557,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-29 15:45:00 MST",
+            "etr": "2026-12-29 19:50:00 MST"
+        },
+        {
+            "latitude": 33.5886046996735,
+            "longitude": -112.15102279963335,
+            "city": "Glendale",
+            "boundary": "Cactus Rd To Dalphin Rd And 47Th Ave To 39Th Ave",
+            "customers": 1832,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2026-12-29 15:45:00 MST",
+            "etr": "2026-12-29 19:50:00 MST"
+        }
+    ]
+}
