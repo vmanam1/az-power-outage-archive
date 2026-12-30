@@ -1,0 +1,110 @@
+{
+    "metadata": {
+        "provider": "SCE",
+        "scraped_at": "2026-12-29 22:07:24 MST",
+        "source": "SCE Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 8,
+        "customers_affected": 1222
+    },
+    "outages": [
+        {
+            "latitude": 33.60806958524472,
+            "longitude": -117.89965982482776,
+            "city": "NEWPORT BEACH",
+            "boundary": "Orange County",
+            "customers": 29,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-29 07:30:00 MST",
+            "etr": "2026-12-30 02:00:00 MST",
+            "incident_id": "137178382"
+        },
+        {
+            "latitude": 33.772599811199115,
+            "longitude": -117.82056573324273,
+            "city": "TUSTIN FOOTHILLS",
+            "boundary": "Orange County",
+            "customers": 47,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-29 10:00:00 MST",
+            "etr": "2026-12-30 00:30:31 MST",
+            "incident_id": "137109310"
+        },
+        {
+            "latitude": 33.824191430625824,
+            "longitude": -118.38633707167764,
+            "city": "REDONDO BEACH",
+            "boundary": "Los Angeles County",
+            "customers": 38,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-29 16:41:38 MST",
+            "etr": "2026-12-29 23:00:00 MST",
+            "incident_id": "137180724"
+        },
+        {
+            "latitude": 34.42954155607768,
+            "longitude": -119.71781648775986,
+            "city": "SANTA BARBARA",
+            "boundary": "Santa Barbara County",
+            "customers": 29,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-29 18:11:36 MST",
+            "etr": "2026-12-30 05:00:00 MST",
+            "incident_id": "137180941"
+        },
+        {
+            "latitude": 33.96396627437784,
+            "longitude": -118.36716893602777,
+            "city": "INGLEWOOD",
+            "boundary": "Los Angeles County",
+            "customers": 1062,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-29 22:01:06 MST",
+            "etr": "2026-12-30 07:00:00 MST",
+            "incident_id": "137117643"
+        },
+        {
+            "latitude": 33.7968535008018,
+            "longitude": -118.00720352822316,
+            "city": "GARDEN GROVE",
+            "boundary": "Orange County",
+            "customers": 3,
+            "cause": "Upgrading Equipment",
+            "comments": "Planned outage. Work is in progress",
+            "start_time": "2026-12-29 22:01:06 MST",
+            "etr": "2026-12-30 03:00:00 MST",
+            "incident_id": "137109322"
+        },
+        {
+            "latitude": 34.10493577894256,
+            "longitude": -117.67680872460066,
+            "city": "UPLAND",
+            "boundary": "San Bernardino County",
+            "customers": 1,
+            "cause": "Equipment Problems",
+            "comments": "We have identified the problem and are working to restore your service",
+            "start_time": "2026-12-29 15:06:08 MST",
+            "etr": null,
+            "incident_id": "137180381"
+        },
+        {
+            "latitude": 33.7498154748154,
+            "longitude": -117.8167531331583,
+            "city": "TUSTIN FOOTHILLS",
+            "boundary": "Orange County",
+            "customers": 13,
+            "cause": "Equipment Problems",
+            "comments": "Work is in progress",
+            "start_time": "2026-12-29 20:38:40 MST",
+            "etr": "2026-12-30 01:00:00 MST",
+            "incident_id": "137181120"
+        }
+    ]
+}

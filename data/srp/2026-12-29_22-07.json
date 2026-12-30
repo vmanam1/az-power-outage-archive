@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-29 22:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 158
+    },
+    "outages": [
+        {
+            "latitude": 33.562504392394644,
+            "longitude": -112.20293256361299,
+            "boundary": "N 71ST  AVE TO N 63RD  AVE AND W OLIVE  AVE TO W GRAND  AVE",
+            "customers": 158,
+            "cause": "Electrical equipment damage",
+            "comments": "Electrical equipment has been hit or damaged. SRP crews are working to restore power.",
+            "start_time": "2026-12-29 16:56 MST",
+            "etr": "2026-12-30 01:00 MST"
+        }
+    ]
+}
