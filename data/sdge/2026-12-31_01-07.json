@@ -1,0 +1,35 @@
+{
+    "metadata": {
+        "provider": "SDGE",
+        "scraped_at": "2026-12-31 01:07:52 MST",
+        "source": "SDGE Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 0,
+        "total_customers": 1554698
+    },
+    "outages": [
+        {
+            "latitude": 33.14663,
+            "longitude": -117.04223,
+            "customers": 0,
+            "cause": "Our equipment has been damaged and our crews need to make repairs.",
+            "comments": null,
+            "start_time": "2026-12-31 00:46:00 MST",
+            "etr": "2026-12-31 04:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.6967,
+            "longitude": -117.08445,
+            "customers": 0,
+            "cause": "A vehicle has come into contact with our electric system and our crews are currently on scene making repairs.",
+            "comments": null,
+            "start_time": "2026-12-30 23:50:00 MST",
+            "etr": "2026-12-31 05:30:00 MST",
+            "incident_id": null
+        }
+    ]
+}
