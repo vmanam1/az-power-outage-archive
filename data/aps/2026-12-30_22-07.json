@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-30 22:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 17
+    },
+    "outages": [
+        {
+            "latitude": 33.647461125696815,
+            "longitude": -111.93340095976177,
+            "city": "Phoenix",
+            "boundary": "Princess Dr and 68th St",
+            "customers": 12,
+            "cause": "Transformer replacement",
+            "comments": "Our crews are working to restore the outage caused by a damaged transformer.",
+            "start_time": "2026-12-30 12:25:00 MST",
+            "etr": "2026-12-30 16:20:00 MST"
+        },
+        {
+            "latitude": 35.0346672381671,
+            "longitude": -110.72312043080935,
+            "city": "Winslow",
+            "boundary": "Frontage Rd to 2nd St and Kell Pl",
+            "customers": 5,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-30 14:25:00 MST",
+            "etr": "2026-12-30 17:55:00 MST"
+        }
+    ]
+}
