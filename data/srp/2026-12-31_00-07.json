@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-31 00:07:04 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1
+    },
+    "outages": [
+        {
+            "latitude": 33.195045913800996,
+            "longitude": -111.606969337073,
+            "boundary": "N THOMPSON  RD TO N ROYCE  RD AND E EMPIRE  BLVD TO W SAN TAN HEIGHTS  BLVD",
+            "customers": 1,
+            "cause": "Critical equipment maintenance",
+            "comments": "An SRP maintenance crew is performing critical maintenance work to repair or upgrade equipment. Power will be restored as quickly as possible.",
+            "start_time": "2026-12-30 23:29 MST",
+            "etr": "2026-12-31 02:30 MST"
+        }
+    ]
+}
