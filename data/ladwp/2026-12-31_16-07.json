@@ -1,0 +1,84 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-31 16:07:22 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 2171
+    },
+    "outages": [
+        {
+            "latitude": 34.13573000000002,
+            "longitude": -118.36423199999996,
+            "city": "STUDIO CITY",
+            "customers": 20,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2026-12-31 19:30:00 MST"
+        },
+        {
+            "latitude": 34.10398100000003,
+            "longitude": -118.41343499999998,
+            "city": "BEVERLY CREST",
+            "customers": 147,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": "2026-12-31 19:30:00 MST"
+        },
+        {
+            "latitude": 34.09227300000003,
+            "longitude": -118.42613099999996,
+            "city": "BEVERLY CREST",
+            "customers": 7,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": null
+        },
+        {
+            "latitude": 34.126041000000036,
+            "longitude": -118.46296399999994,
+            "city": "BEL-AIR",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-31 17:30:00 MST"
+        },
+        {
+            "latitude": 34.11913800000007,
+            "longitude": -118.43114699999997,
+            "city": "BEVERLY CREST",
+            "customers": 221,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": "2026-12-31 20:00:00 MST"
+        },
+        {
+            "latitude": 34.06854600000001,
+            "longitude": -118.45484699999996,
+            "city": "WESTWOOD",
+            "customers": 1775,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-31 19:00:00 MST"
+        },
+        {
+            "latitude": 34.09410500000007,
+            "longitude": -118.23187899999999,
+            "city": "GLASSELL PARK",
+            "customers": 1,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2026-12-31 18:00:00 MST"
+        }
+    ]
+}
