@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-30 20:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 28
+    },
+    "outages": [
+        {
+            "latitude": 33.37276618101755,
+            "longitude": -111.8688203076305,
+            "boundary": "S DOBSON  RD TO S ALMA SCHOOL  RD AND W LINDNER  AVE TO W GUADALUPE  RD",
+            "customers": 8,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-30 18:51 MST",
+            "etr": "2026-12-30 20:48 MST"
+        },
+        {
+            "latitude": 33.3731216081957,
+            "longitude": -111.8678656585595,
+            "boundary": "S DOBSON  RD TO S ALMA SCHOOL  RD AND W LINDNER  AVE TO W GUADALUPE  RD",
+            "customers": 20,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-30 18:51 MST",
+            "etr": "2026-12-30 20:51 MST"
+        }
+    ]
+}
