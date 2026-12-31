@@ -1,0 +1,34 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-30 19:07:54 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 61
+    },
+    "outages": [
+        {
+            "latitude": 34.29133100000006,
+            "longitude": -118.56213199999996,
+            "city": "PORTER RANCH",
+            "customers": 24,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": "2026-12-30 19:00:00 MST"
+        },
+        {
+            "latitude": 34.051259000000066,
+            "longitude": -118.35623999999996,
+            "city": "MID-WILSHIRE",
+            "customers": 37,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-30 17:30:00 MST"
+        }
+    ]
+}
