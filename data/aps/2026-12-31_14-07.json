@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-31 14:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 7
+    },
+    "outages": [
+        {
+            "latitude": 33.4370110490264,
+            "longitude": -112.10504773036625,
+            "city": "Phoenix",
+            "boundary": "Buckeye Rd. and 22nd Ave. to 21st Ave.",
+            "customers": 7,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2026-12-31 06:19:00 MST",
+            "etr": "2026-12-31 08:50:00 MST"
+        }
+    ]
+}

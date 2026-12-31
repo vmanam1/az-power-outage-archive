@@ -1,0 +1,39 @@
+{
+    "metadata": {
+        "provider": "PGE",
+        "scraped_at": "2026-12-31 14:07:24 MST",
+        "source": "PG&E Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 0,
+        "total_customers": 5688189
+    },
+    "outages": [
+        {
+            "latitude": 37.97571000030192,
+            "longitude": -122.5568599997977,
+            "city": "San Anselmo",
+            "boundary": null,
+            "customers": 0,
+            "cause": "BRKN POLE",
+            "comments": "Crew On Site",
+            "start_time": "2026-12-29 19:17:09 MST",
+            "etr": "2026-12-31 18:00:00 MST",
+            "incident_id": "441497"
+        },
+        {
+            "latitude": 37.48090999989064,
+            "longitude": -121.93243000012151,
+            "city": "Fremont",
+            "boundary": null,
+            "customers": 0,
+            "cause": "DAMGE UG CABLE",
+            "comments": "Awaiting Crew",
+            "start_time": "2026-12-29 23:12:00 MST",
+            "etr": "2026-12-31 19:00:00 MST",
+            "incident_id": "443589"
+        }
+    ]
+}
