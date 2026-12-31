@@ -1,0 +1,24 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2026-12-31 12:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1949
+    },
+    "outages": [
+        {
+            "latitude": 33.5113709344295,
+            "longitude": -112.0963865880385,
+            "boundary": "N BLACK CANYON  HWY TO N CENTRAL  AVE AND W BETHANY HOME  RD TO W CAMPBELL  AVE",
+            "customers": 1949,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2026-12-31 10:18 MST",
+            "etr": "2026-12-31 12:17 MST"
+        }
+    ]
+}
