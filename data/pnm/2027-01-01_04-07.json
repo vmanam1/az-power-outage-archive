@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2027-01-01 04:07:24 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 88,
+        "total_customers": 687781
+    },
+    "outages": [
+        {
+            "latitude": 32.75666,
+            "longitude": -108.13868,
+            "customers": 88,
+            "cause": "Vandalism",
+            "comments": "Crew is onsite working on repairs",
+            "start_time": "2027-01-01 00:06:00 MST",
+            "etr": "2027-01-01 05:00:48 MST",
+            "incident_id": null
+        }
+    ]
+}
