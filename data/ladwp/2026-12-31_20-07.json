@@ -1,0 +1,74 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-31 20:07:11 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 2977
+    },
+    "outages": [
+        {
+            "latitude": 34.10398100000003,
+            "longitude": -118.41343499999998,
+            "city": "BEVERLY CREST",
+            "customers": 147,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-31 19:30:00 MST"
+        },
+        {
+            "latitude": 34.09227300000003,
+            "longitude": -118.42613099999996,
+            "city": "BEVERLY CREST",
+            "customers": 7,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": null
+        },
+        {
+            "latitude": 34.126041000000036,
+            "longitude": -118.46296399999994,
+            "city": "BEL-AIR",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2027-01-01 05:30:00 MST"
+        },
+        {
+            "latitude": 34.11913800000007,
+            "longitude": -118.43114699999997,
+            "city": "BEVERLY CREST",
+            "customers": 234,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-31 22:00:00 MST"
+        },
+        {
+            "latitude": 34.07184400000006,
+            "longitude": -118.46743399999997,
+            "city": "BRENTWOOD",
+            "customers": 1750,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-31 22:00:00 MST"
+        },
+        {
+            "latitude": 34.07185400000002,
+            "longitude": -118.46746699999994,
+            "city": "BRENTWOOD",
+            "customers": 839,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2027-01-01 00:00:00 MST"
+        }
+    ]
+}
