@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2026-12-31 22:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 25
+    },
+    "outages": [
+        {
+            "latitude": 33.61982270002409,
+            "longitude": -112.05627389964435,
+            "city": "Phoenix",
+            "boundary": "Kings Ave To Victor Hugo Ave And Moon Valley Dr  To 18 St",
+            "customers": 25,
+            "cause": "Vehicle accident",
+            "comments": "We are working to restore the power outage caused by a vehicle that damaged our equipment.",
+            "start_time": "2026-12-31 12:06:00 MST",
+            "etr": "2026-12-31 18:15:00 MST"
+        }
+    ]
+}
