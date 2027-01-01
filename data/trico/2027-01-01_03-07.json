@@ -1,0 +1,70 @@
+{
+    "metadata": {
+        "provider": "TRICO",
+        "scraped_at": "2027-01-01 03:07:04 MST",
+        "source": "TRICO NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 10,
+        "total_customers": 58186
+    },
+    "outages": [
+        {
+            "latitude": 32.57801854053915,
+            "longitude": -111.12372068512387,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Pinal County West",
+            "start_time": "2026-12-30 10:43:40 MST",
+            "etr": null,
+            "incident_id": "390979"
+        },
+        {
+            "latitude": 32.32982820098913,
+            "longitude": -111.29990726182275,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley South",
+            "start_time": "2026-12-14 10:52:27 MST",
+            "etr": null,
+            "incident_id": "390870"
+        },
+        {
+            "latitude": 32.43770237737351,
+            "longitude": -111.32282328472382,
+            "customers": 1,
+            "cause": "19 OTHER SCHEDULED (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley North",
+            "start_time": "2026-12-17 07:33:36 MST",
+            "etr": null,
+            "incident_id": "390886"
+        },
+        {
+            "latitude": 32.30214099158051,
+            "longitude": -111.3167416902495,
+            "customers": 6,
+            "cause": "Pending Investigation",
+            "comments": "Planned outage",
+            "boundary": "Avra Valley South",
+            "start_time": "2026-12-30 09:00:00 MST",
+            "etr": "2026-12-30 12:00:00 MST",
+            "incident_id": "390974"
+        },
+        {
+            "latitude": 31.954076785210997,
+            "longitude": -110.77551571464498,
+            "customers": 1,
+            "cause": "98 OTHER NON-OUTAGE (SEE REMARKS)",
+            "comments": "Planned outage",
+            "boundary": "Corona de Tucson",
+            "start_time": "2026-12-11 08:13:09 MST",
+            "etr": null,
+            "incident_id": "390823"
+        }
+    ]
+}
