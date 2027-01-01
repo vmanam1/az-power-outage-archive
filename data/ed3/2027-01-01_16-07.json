@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "provider": "ED3",
+        "scraped_at": "2027-01-01 16:07:54 MST",
+        "source": "ED3 NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 1,
+        "total_customers": 37814
+    },
+    "outages": [
+        {
+            "latitude": 32.916454961941675,
+            "longitude": -112.1284414147872,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "West Central",
+            "start_time": "2027-01-01 14:49:28 MST",
+            "etr": null,
+            "incident_id": "331444"
+        }
+    ]
+}

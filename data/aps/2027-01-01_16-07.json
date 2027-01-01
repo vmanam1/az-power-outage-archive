@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2027-01-01 16:07:54 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 76
+    },
+    "outages": [
+        {
+            "latitude": 33.63611724502211,
+            "longitude": -112.3376043304326,
+            "city": "Surprise",
+            "boundary": "Bell Rd. to Young St. and Dysart Rd. to Nash St.",
+            "customers": 76,
+            "cause": "Damage to Electrical Equipment",
+            "comments": "We are working to restore the power outage caused by damage to electrical equipment.",
+            "start_time": "2027-01-01 08:37:00 MST",
+            "etr": "2027-01-01 12:10:00 MST"
+        }
+    ]
+}
