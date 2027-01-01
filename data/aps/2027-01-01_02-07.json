@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2027-01-01 02:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 44
+    },
+    "outages": [
+        {
+            "latitude": 33.69876478979736,
+            "longitude": -112.2309030886702,
+            "city": "Peoria",
+            "boundary": "Avenida Del Sol. to Pinnacle Peak Rd. and 81st Ave. to 77th Ave.",
+            "customers": 44,
+            "cause": "Outage Reported in Area",
+            "comments": "Multiple customers have reported an outage in this area. We are investigating and will provide an update once we know more.  Thank you for your patience.",
+            "start_time": "2026-12-31 18:48:00 MST",
+            "etr": "2026-12-31 21:45:00 MST"
+        }
+    ]
+}
