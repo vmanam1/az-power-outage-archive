@@ -1,0 +1,39 @@
+{
+    "metadata": {
+        "provider": "PGE",
+        "scraped_at": "2026-12-31 17:07:24 MST",
+        "source": "PG&E Outage Map (Esri-hosted ArcGIS MapServer)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 0,
+        "total_customers": 5688189
+    },
+    "outages": [
+        {
+            "latitude": 37.97571000030192,
+            "longitude": -122.5568599997977,
+            "city": "San Anselmo",
+            "boundary": null,
+            "customers": 0,
+            "cause": "BRKN POLE",
+            "comments": "Crew On Site",
+            "start_time": "2026-12-29 19:17:09 MST",
+            "etr": "2026-12-31 19:00:00 MST",
+            "incident_id": "441497"
+        },
+        {
+            "latitude": 36.60219000006491,
+            "longitude": -121.9358100003112,
+            "city": "Pacific Grove",
+            "boundary": null,
+            "customers": 0,
+            "cause": "Awaiting Investigation",
+            "comments": "Awaiting T-Man",
+            "start_time": "2026-12-31 12:25:23 MST",
+            "etr": null,
+            "incident_id": "449389"
+        }
+    ]
+}
