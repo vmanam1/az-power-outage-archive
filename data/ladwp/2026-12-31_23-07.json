@@ -1,0 +1,44 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2026-12-31 23:07:54 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 4056
+    },
+    "outages": [
+        {
+            "latitude": 34.08675500000004,
+            "longitude": -118.21447099999995,
+            "city": "CYPRESS PARK",
+            "customers": 1495,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2027-01-01 06:30:00 MST"
+        },
+        {
+            "latitude": 34.11913800000007,
+            "longitude": -118.43114699999997,
+            "city": "BEVERLY CREST",
+            "customers": 234,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2026-12-31 22:00:00 MST"
+        },
+        {
+            "latitude": 34.07178900000002,
+            "longitude": -118.46722499999997,
+            "city": "BRENTWOOD",
+            "customers": 2327,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2027-01-01 04:00:00 MST"
+        }
+    ]
+}
