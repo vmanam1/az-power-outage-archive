@@ -1,0 +1,91 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2027-01-02 04:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 838
+    },
+    "outages": [
+        {
+            "latitude": 33.541615143049796,
+            "longitude": -112.07348026024077,
+            "city": "Phoenix",
+            "boundary": "Myrtle Ln. to Glenn Dr. and Central Ave. to 3rd St.",
+            "customers": 58,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 18:19:00 MST",
+            "etr": "2027-01-01 22:00:00 MST"
+        },
+        {
+            "latitude": 34.91807966103497,
+            "longitude": -110.2286669069227,
+            "city": "Joseph City",
+            "boundary": "Section Line Rd. to Hawk Hollow Ln. and Ranch Rd. and Davis Rd.",
+            "customers": 139,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 19:28:00 MST",
+            "etr": "2027-01-01 23:00:00 MST"
+        },
+        {
+            "latitude": 35.18122290603124,
+            "longitude": -111.60199497831951,
+            "city": "Flagstaff",
+            "boundary": "Forestdale Rd. to Monroe St. and 4th St. to Beech Dr.",
+            "customers": 73,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 19:46:00 MST",
+            "etr": "2027-01-01 23:15:00 MST"
+        },
+        {
+            "latitude": 34.94540382197957,
+            "longitude": -111.63700872004814,
+            "city": "Munds Park",
+            "boundary": "Oak Dr. to Turkey Trl. and Zuni Pl. to Pine Trail Dr.",
+            "customers": 283,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 19:49:00 MST",
+            "etr": "2027-01-01 23:30:00 MST"
+        },
+        {
+            "latitude": 33.053181656702954,
+            "longitude": -110.90732364135114,
+            "city": "Kearny",
+            "boundary": "Fairhaven Rd. to Greenwich Rd. and Shake Dr. to Victoria Circle.",
+            "customers": 40,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 20:34:00 MST",
+            "etr": "2027-01-01 23:30:00 MST"
+        },
+        {
+            "latitude": 35.196247256023284,
+            "longitude": -111.56381509113429,
+            "city": "Flagstaff",
+            "boundary": "Purple Heart Trl. to Walnut Canyon Rd. and Walnut Hills Dr. to Cosnino Rd.",
+            "customers": 191,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 20:48:00 MST",
+            "etr": "2027-01-02 00:15:00 MST"
+        },
+        {
+            "latitude": 35.212379289348085,
+            "longitude": -111.65483981580554,
+            "city": "Flagstaff",
+            "boundary": "Tolchaco Rd. to Beal Rd. and Rockridge Rd.",
+            "customers": 54,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 20:51:00 MST",
+            "etr": "2027-01-02 00:15:00 MST"
+        }
+    ]
+}
