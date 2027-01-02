@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "PNM",
+        "scraped_at": "2027-01-02 10:07:11 MST",
+        "source": "PNM Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 15,
+        "total_customers": 687794
+    },
+    "outages": [
+        {
+            "latitude": 35.05424,
+            "longitude": -106.66548,
+            "customers": 15,
+            "cause": "Being Investigated",
+            "comments": "Crew assigned for repairs",
+            "start_time": "2027-01-02 09:11:00 MST",
+            "etr": "2027-01-02 12:15:00 MST",
+            "incident_id": null
+        }
+    ]
+}

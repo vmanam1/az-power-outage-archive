@@ -1,0 +1,99 @@
+{
+    "metadata": {
+        "provider": "UES",
+        "scraped_at": "2027-01-02 10:07:11 MST",
+        "source": "UniSource Electric Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 107,
+        "map_last_refreshed": "Jan 2, 10:06 AM"
+    },
+    "outages": [
+        {
+            "latitude": 31.4708552684436,
+            "longitude": -111.018173072207,
+            "boundary": {
+                "coordLatSW": "31.4708552684436",
+                "coordLngSW": "-111.01817307220701",
+                "coordLatNE": "31.4708552684436",
+                "coordLngNE": "-111.01817307220701",
+                "coordLatCenter": "31.470856",
+                "coordLngCenter": "-111.01817"
+            },
+            "customers": 0,
+            "cause": "Planned maintenance",
+            "comments": "Reliability improvements underway",
+            "start_time": "2026-08-27 07:29 MST",
+            "etr": "2026-08-27 09:30 MST",
+            "event": "Planned",
+            "division": "USE",
+            "customers_restored": 0,
+            "last_update": "2026-08-27 15:22 MST"
+        },
+        {
+            "latitude": 31.431664708465394,
+            "longitude": -110.66636486721893,
+            "boundary": {
+                "coordLatSW": "31.333216805494999",
+                "coordLngSW": "-110.732007414327",
+                "coordLatNE": "31.526413763695899",
+                "coordLngNE": "-110.565958745014",
+                "coordLatCenter": "31.429815",
+                "coordLngCenter": "-110.64899"
+            },
+            "customers": 107,
+            "cause": "Equipment Damage - Weather",
+            "comments": "Restoration In Progress",
+            "start_time": "2027-01-02 04:47 MST",
+            "etr": "2027-01-02 09:53 MST",
+            "event": "Unplanned",
+            "division": "USE",
+            "customers_restored": 25,
+            "last_update": "2027-01-02 10:00 MST"
+        },
+        {
+            "latitude": 34.4671249505891,
+            "longitude": -114.254160838232,
+            "boundary": {
+                "coordLatSW": "34.467124950589103",
+                "coordLngSW": "-114.254160838232",
+                "coordLatNE": "34.467124950589103",
+                "coordLngNE": "-114.254160838232",
+                "coordLatCenter": "34.467125",
+                "coordLngCenter": "-114.25416"
+            },
+            "customers": 0,
+            "cause": "Equipment Repair - Replacement",
+            "comments": null,
+            "start_time": "2027-01-01 20:29 MST",
+            "etr": "2027-01-01 22:22 MST",
+            "event": "Restored",
+            "division": "UEE",
+            "customers_restored": 106,
+            "last_update": "2027-01-01 22:54 MST"
+        },
+        {
+            "latitude": 34.4626957335438,
+            "longitude": -114.335952975087,
+            "boundary": {
+                "coordLatSW": "34.462695733543796",
+                "coordLngSW": "-114.335952975087",
+                "coordLatNE": "34.462695733543796",
+                "coordLngNE": "-114.335952975087",
+                "coordLatCenter": "34.462696",
+                "coordLngCenter": "-114.33595"
+            },
+            "customers": 0,
+            "cause": "Equipment Damage - Weather",
+            "comments": null,
+            "start_time": "2027-01-01 19:52 MST",
+            "etr": "2027-01-01 22:27 MST",
+            "event": "Restored",
+            "division": "UEE",
+            "customers_restored": 1683,
+            "last_update": "2027-01-01 23:21 MST"
+        }
+    ]
+}
