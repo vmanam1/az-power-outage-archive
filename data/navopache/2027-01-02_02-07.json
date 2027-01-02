@@ -1,0 +1,59 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2027-01-02 02:07:54 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 655,
+        "total_customers": 45971
+    },
+    "outages": [
+        {
+            "latitude": 33.99723678570162,
+            "longitude": -110.34975020252443,
+            "customers": 159,
+            "cause": null,
+            "comments": null,
+            "boundary": "3 - Reservation",
+            "start_time": "2027-01-02 01:42:07 MST",
+            "etr": null,
+            "incident_id": "536731"
+        },
+        {
+            "latitude": 34.063546771649655,
+            "longitude": -110.20321701335847,
+            "customers": 472,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "3 - Reservation",
+            "start_time": "2027-01-02 01:42:07 MST",
+            "etr": null,
+            "incident_id": "536736"
+        },
+        {
+            "latitude": 33.89134776874924,
+            "longitude": -109.9463168083702,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "3 - Reservation",
+            "start_time": "2027-01-02 01:53:36 MST",
+            "etr": null,
+            "incident_id": "536737"
+        },
+        {
+            "latitude": 33.99254465964376,
+            "longitude": -110.28415522046889,
+            "customers": 23,
+            "cause": null,
+            "comments": null,
+            "boundary": "3 - Reservation",
+            "start_time": "2027-01-02 01:42:07 MST",
+            "etr": null,
+            "incident_id": "536707"
+        }
+    ]
+}

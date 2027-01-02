@@ -1,0 +1,92 @@
+{
+    "metadata": {
+        "provider": "GARKANE",
+        "scraped_at": "2027-01-02 02:07:54 MST",
+        "source": "GARKANE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 1022,
+        "total_customers": 16860
+    },
+    "outages": [
+        {
+            "latitude": 36.593453968230946,
+            "longitude": -112.3345329072986,
+            "customers": 2,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-02 01:22:03 MST",
+            "etr": null,
+            "incident_id": "306849"
+        },
+        {
+            "latitude": 36.713872551713976,
+            "longitude": -112.24756700463087,
+            "customers": 27,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-01 20:31:05 MST",
+            "etr": null,
+            "incident_id": "306537"
+        },
+        {
+            "latitude": 36.99660802339009,
+            "longitude": -112.9714833595922,
+            "customers": 188,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-01 23:02:01 MST",
+            "etr": null,
+            "incident_id": "306669"
+        },
+        {
+            "latitude": 36.290762831623745,
+            "longitude": -112.08218716080145,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-02 01:21:53 MST",
+            "etr": null,
+            "incident_id": "306846"
+        },
+        {
+            "latitude": 36.2900170427338,
+            "longitude": -112.08051629437276,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-02 01:21:57 MST",
+            "etr": null,
+            "incident_id": "306847"
+        },
+        {
+            "latitude": 36.979839170102544,
+            "longitude": -112.99015933435165,
+            "customers": 802,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-02 00:25:17 MST",
+            "etr": null,
+            "incident_id": "306822"
+        },
+        {
+            "latitude": 37.00349531295815,
+            "longitude": -113.00852988191446,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "SERVICE_AREA",
+            "start_time": "2027-01-01 23:23:00 MST",
+            "etr": null,
+            "incident_id": "306674"
+        }
+    ]
+}

@@ -1,0 +1,57 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2027-01-02 02:07:54 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 2,
+        "customers_affected": 348,
+        "map_last_refreshed": "Jan 2, 2:07 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.107589338235876,
+            "longitude": -111.0326566524252,
+            "boundary": {
+                "coordLatSW": "32.104856053109302",
+                "coordLngSW": "-111.041155681813",
+                "coordLatNE": "32.1103570745261",
+                "coordLngNE": "-111.025268480264",
+                "coordLatCenter": "32.107605",
+                "coordLngCenter": "-111.03321"
+            },
+            "customers": 203,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2027-01-02 00:14 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2027-01-02 02:03 MST"
+        },
+        {
+            "latitude": 32.22099784417925,
+            "longitude": -110.96770802031716,
+            "boundary": {
+                "coordLatSW": "32.220412974452501",
+                "coordLngSW": "-110.968411534361",
+                "coordLatNE": "32.221983277579803",
+                "coordLngNE": "-110.96717687398501",
+                "coordLatCenter": "32.2212",
+                "coordLngCenter": "-110.9678"
+            },
+            "customers": 145,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2027-01-02 01:04 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2027-01-02 02:05 MST"
+        }
+    ]
+}
