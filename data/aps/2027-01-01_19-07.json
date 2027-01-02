@@ -1,0 +1,47 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2027-01-01 19:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 3,
+        "customers_affected": 1664
+    },
+    "outages": [
+        {
+            "latitude": 32.72979330484891,
+            "longitude": -114.70085915063787,
+            "city": "Yuma",
+            "boundary": "Torrey Pines to 1st St. and Chapay Ln. to Figueroa Ave.",
+            "customers": 910,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2027-01-01 09:55:00 MST",
+            "etr": "2027-01-01 13:20:00 MST"
+        },
+        {
+            "latitude": 33.75033137180925,
+            "longitude": -111.90319593208838,
+            "city": "Scottsdale",
+            "boundary": "Dixileta Dr. to Via Dona Rd. and Hayen Rd. to 84th St.",
+            "customers": 9,
+            "cause": "Faulted cable",
+            "comments": "Our crews are working to restore the outage caused by faulted cable.",
+            "start_time": "2027-01-01 09:54:00 MST",
+            "etr": "2027-01-01 13:20:00 MST"
+        },
+        {
+            "latitude": 32.92782599968109,
+            "longitude": -112.72909199974767,
+            "city": "Gila Bend",
+            "boundary": "Trosper St. to First St. and Powerline Rd. to Stout Rd.",
+            "customers": 745,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 11:16:00 MST",
+            "etr": "2027-01-01 13:30:00 MST"
+        }
+    ]
+}

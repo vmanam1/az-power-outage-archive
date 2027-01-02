@@ -1,0 +1,84 @@
+{
+    "metadata": {
+        "provider": "LADWP",
+        "scraped_at": "2027-01-01 19:07:24 MST",
+        "source": "LADWP Power Outage Map (ArcGIS Online)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 7,
+        "customers_affected": 7636
+    },
+    "outages": [
+        {
+            "latitude": 34.20141200000006,
+            "longitude": -118.59617399999996,
+            "city": "CANOGA PARK",
+            "customers": 1614,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": "2027-01-02 01:30:00 MST"
+        },
+        {
+            "latitude": 34.07307300000007,
+            "longitude": -118.21431499999994,
+            "city": "LINCOLN HEIGHTS",
+            "customers": 1,
+            "cause": null,
+            "comments": "EN ROUTE",
+            "start_time": null,
+            "etr": "2027-01-01 23:00:00 MST"
+        },
+        {
+            "latitude": 34.01175100000006,
+            "longitude": -118.33451799999995,
+            "city": "LEIMERT PARK",
+            "customers": 2680,
+            "cause": null,
+            "comments": "REPORTED OUTAGE",
+            "start_time": null,
+            "etr": "2027-01-02 04:00:00 MST"
+        },
+        {
+            "latitude": 34.01153500000004,
+            "longitude": -118.33451799999995,
+            "city": "LEIMERT PARK",
+            "customers": 3073,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2027-01-02 03:00:00 MST"
+        },
+        {
+            "latitude": 34.172920000000026,
+            "longitude": -118.52947399999998,
+            "city": "TARZANA",
+            "customers": 17,
+            "cause": null,
+            "comments": "ASSIGNED",
+            "start_time": null,
+            "etr": null
+        },
+        {
+            "latitude": 34.155381000000034,
+            "longitude": -118.48092299999996,
+            "city": "ENCINO",
+            "customers": 251,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2027-01-01 21:00:00 MST"
+        },
+        {
+            "latitude": 34.038159000000064,
+            "longitude": -118.27047199999998,
+            "city": "DOWNTOWN",
+            "customers": 0,
+            "cause": null,
+            "comments": "CREWS WORKING",
+            "start_time": null,
+            "etr": "2027-01-01 21:30:00 MST"
+        }
+    ]
+}
