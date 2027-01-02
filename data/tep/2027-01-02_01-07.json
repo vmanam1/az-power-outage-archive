@@ -1,0 +1,36 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2027-01-02 01:07:11 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 203,
+        "map_last_refreshed": "Jan 2, 1:05 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.10758933823589,
+            "longitude": -111.03265665242517,
+            "boundary": {
+                "coordLatSW": "32.104856053109302",
+                "coordLngSW": "-111.041155681813",
+                "coordLatNE": "32.1103570745261",
+                "coordLngNE": "-111.025268480264",
+                "coordLatCenter": "32.107605",
+                "coordLngCenter": "-111.03321"
+            },
+            "customers": 203,
+            "cause": null,
+            "comments": "We are aware of an outage at your location and will update with more details as they are available.",
+            "start_time": "2027-01-02 00:14 MST",
+            "etr": null,
+            "event": "Unplanned",
+            "division": "TEP",
+            "customers_restored": 0,
+            "last_update": "2027-01-02 01:00 MST"
+        }
+    ]
+}
