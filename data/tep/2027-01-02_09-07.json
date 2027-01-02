@@ -1,0 +1,99 @@
+{
+    "metadata": {
+        "provider": "TEP",
+        "scraped_at": "2027-01-02 09:07:24 MST",
+        "source": "TEP Outage Map Feed",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 4,
+        "customers_affected": 0,
+        "map_last_refreshed": "Jan 2, 9:05 AM"
+    },
+    "outages": [
+        {
+            "latitude": 32.1102599367835,
+            "longitude": -111.028858236499,
+            "boundary": {
+                "coordLatSW": "32.1102599367835",
+                "coordLngSW": "-111.028858236499",
+                "coordLatNE": "32.1102599367835",
+                "coordLngNE": "-111.028858236499",
+                "coordLatCenter": "32.11026",
+                "coordLngCenter": "-111.02886"
+            },
+            "customers": 0,
+            "cause": "Equipment Damage - Weather",
+            "comments": null,
+            "start_time": "2027-01-02 00:14 MST",
+            "etr": "2027-01-02 02:15 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 203,
+            "last_update": "2027-01-02 02:22 MST"
+        },
+        {
+            "latitude": 32.3367474079609,
+            "longitude": -111.061469173391,
+            "boundary": {
+                "coordLatSW": "32.3367474079609",
+                "coordLngSW": "-111.061469173391",
+                "coordLatNE": "32.3367474079609",
+                "coordLngNE": "-111.061469173391",
+                "coordLatCenter": "32.336746",
+                "coordLngCenter": "-111.06147"
+            },
+            "customers": 0,
+            "cause": "Equipment Damage - Weather",
+            "comments": null,
+            "start_time": "2027-01-02 05:56 MST",
+            "etr": "2027-01-02 06:43 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 1474,
+            "last_update": "2027-01-02 08:17 MST"
+        },
+        {
+            "latitude": 32.2202663943434,
+            "longitude": -110.967838984077,
+            "boundary": {
+                "coordLatSW": "32.220266394343398",
+                "coordLngSW": "-110.96783898407701",
+                "coordLatNE": "32.220266394343398",
+                "coordLngNE": "-110.96783898407701",
+                "coordLatCenter": "32.22027",
+                "coordLngCenter": "-110.96784"
+            },
+            "customers": 0,
+            "cause": "Equipment Damage - Weather",
+            "comments": null,
+            "start_time": "2027-01-02 02:47 MST",
+            "etr": "2027-01-02 03:08 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 145,
+            "last_update": "2027-01-02 03:14 MST"
+        },
+        {
+            "latitude": 32.2202663943434,
+            "longitude": -110.967838984077,
+            "boundary": {
+                "coordLatSW": "32.220266394343398",
+                "coordLngSW": "-110.96783898407701",
+                "coordLatNE": "32.220266394343398",
+                "coordLngNE": "-110.96783898407701",
+                "coordLatCenter": "32.22027",
+                "coordLngCenter": "-110.96784"
+            },
+            "customers": 0,
+            "cause": "Equipment Damage - Weather",
+            "comments": null,
+            "start_time": "2027-01-02 01:04 MST",
+            "etr": "2027-01-02 02:40 MST",
+            "event": "Restored",
+            "division": "TEP",
+            "customers_restored": 145,
+            "last_update": "2027-01-02 03:08 MST"
+        }
+    ]
+}
