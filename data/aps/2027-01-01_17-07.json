@@ -1,0 +1,25 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2027-01-01 17:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 1,
+        "customers_affected": 910
+    },
+    "outages": [
+        {
+            "latitude": 32.72979330484891,
+            "longitude": -114.70085915063787,
+            "city": "Yuma",
+            "boundary": "Torrey Pines to 1st St. and Chapay Ln. to Figueroa Ave.",
+            "customers": 910,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 09:55:00 MST",
+            "etr": "2027-01-01 13:20:00 MST"
+        }
+    ]
+}
