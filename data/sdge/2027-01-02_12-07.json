@@ -1,0 +1,75 @@
+{
+    "metadata": {
+        "provider": "SDGE",
+        "scraped_at": "2027-01-02 12:07:54 MST",
+        "source": "SDGE Kubra Storm Center",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 0,
+        "total_customers": 1554443
+    },
+    "outages": [
+        {
+            "latitude": 33.51572,
+            "longitude": -117.63836,
+            "customers": 0,
+            "cause": "Something has come into contact with our electric system and our crews are currently on scene making repairs.",
+            "comments": null,
+            "start_time": "2027-01-01 21:34:25 MST",
+            "etr": "2027-01-04 13:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 33.02731,
+            "longitude": -116.95554,
+            "customers": 0,
+            "cause": "The cause of the outage is unknown and still under investigation.",
+            "comments": null,
+            "start_time": "2027-01-02 11:24:21 MST",
+            "etr": "2027-01-02 15:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.84587,
+            "longitude": -116.89398,
+            "customers": 0,
+            "cause": "The unplanned outage is related to severe weather.",
+            "comments": null,
+            "start_time": "2027-01-02 01:17:46 MST",
+            "etr": "2027-01-02 17:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.75796,
+            "longitude": -117.20918,
+            "customers": 0,
+            "cause": "The unplanned outage is related to severe weather.",
+            "comments": null,
+            "start_time": "2027-01-01 16:10:31 MST",
+            "etr": "2027-01-02 17:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.75291,
+            "longitude": -117.20603,
+            "customers": 0,
+            "cause": "The unplanned outage is related to severe weather.",
+            "comments": null,
+            "start_time": "2027-01-01 17:36:37 MST",
+            "etr": "2027-01-02 17:00:00 MST",
+            "incident_id": null
+        },
+        {
+            "latitude": 32.75416,
+            "longitude": -117.20596,
+            "customers": 0,
+            "cause": "The unplanned outage is related to severe weather.",
+            "comments": null,
+            "start_time": "2027-01-01 17:36:37 MST",
+            "etr": "2027-01-02 17:00:00 MST",
+            "incident_id": null
+        }
+    ]
+}
