@@ -1,0 +1,81 @@
+{
+    "metadata": {
+        "provider": "NAVOPACHE",
+        "scraped_at": "2027-01-02 07:07:24 MST",
+        "source": "NAVOPACHE NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 231,
+        "total_customers": 45971
+    },
+    "outages": [
+        {
+            "latitude": 34.158651556610224,
+            "longitude": -109.97483831864496,
+            "customers": 40,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "1 - Lakeside",
+            "start_time": "2027-01-02 03:46:39 MST",
+            "etr": null,
+            "incident_id": "536753"
+        },
+        {
+            "latitude": 34.158718457482266,
+            "longitude": -109.98303095403728,
+            "customers": 165,
+            "cause": "WIND,TREES",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "1 - Lakeside",
+            "start_time": "2027-01-02 02:55:30 MST",
+            "etr": null,
+            "incident_id": "536744"
+        },
+        {
+            "latitude": 33.79059806251241,
+            "longitude": -109.95088025001417,
+            "customers": 1,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "3 - Reservation",
+            "start_time": "2027-01-02 04:17:18 MST",
+            "etr": null,
+            "incident_id": "536755"
+        },
+        {
+            "latitude": 34.429920713560634,
+            "longitude": -110.54131593688959,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "7 - Heber/Overgaard",
+            "start_time": "2027-01-02 07:02:35 MST",
+            "etr": null,
+            "incident_id": "536799"
+        },
+        {
+            "latitude": 34.142192331852364,
+            "longitude": -109.96333988300663,
+            "customers": 1,
+            "cause": "DAMAGED MATERIAL OR EQUIP",
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "1 - Lakeside",
+            "start_time": "2027-01-02 03:15:33 MST",
+            "etr": null,
+            "incident_id": "536746"
+        },
+        {
+            "latitude": 34.285244464727796,
+            "longitude": -110.11645772320612,
+            "customers": 23,
+            "cause": null,
+            "comments": "We are aware of the outage & crews are responding at this time. We will restore power as soon as possible. We apologize for the inconvenience & thank you for your patience.",
+            "boundary": "6 - Linden",
+            "start_time": "2027-01-02 04:22:57 MST",
+            "etr": null,
+            "incident_id": "536759"
+        }
+    ]
+}

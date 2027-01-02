@@ -1,0 +1,81 @@
+{
+    "metadata": {
+        "provider": "ED3",
+        "scraped_at": "2027-01-02 07:07:24 MST",
+        "source": "ED3 NISC Hosted Outage Map (outagemap.coop)",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 6,
+        "customers_affected": 6,
+        "total_customers": 37814
+    },
+    "outages": [
+        {
+            "latitude": 32.82613525427538,
+            "longitude": -111.87796416408129,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "South Eastern",
+            "start_time": "2027-01-02 03:49:14 MST",
+            "etr": null,
+            "incident_id": "331450"
+        },
+        {
+            "latitude": 32.84666539300423,
+            "longitude": -111.98138720275638,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "South Eastern",
+            "start_time": "2027-01-02 03:49:13 MST",
+            "etr": null,
+            "incident_id": "331451"
+        },
+        {
+            "latitude": 32.840582324806824,
+            "longitude": -111.91244150469059,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "South Eastern",
+            "start_time": "2027-01-02 03:49:08 MST",
+            "etr": null,
+            "incident_id": "331449"
+        },
+        {
+            "latitude": 32.81159523398243,
+            "longitude": -111.91242353838491,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "South Eastern",
+            "start_time": "2027-01-02 00:49:26 MST",
+            "etr": null,
+            "incident_id": "331446"
+        },
+        {
+            "latitude": 32.840823844146705,
+            "longitude": -111.9517427983763,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "South Eastern",
+            "start_time": "2027-01-02 03:49:06 MST",
+            "etr": null,
+            "incident_id": "331452"
+        },
+        {
+            "latitude": 32.90340801531819,
+            "longitude": -112.13823305138547,
+            "customers": 1,
+            "cause": null,
+            "comments": null,
+            "boundary": "West Central",
+            "start_time": "2027-01-02 05:05:24 MST",
+            "etr": null,
+            "incident_id": "331464"
+        }
+    ]
+}
