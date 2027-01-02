@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "provider": "SRP",
+        "scraped_at": "2027-01-02 00:07:24 MST",
+        "source": "SRP Outage API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 5,
+        "customers_affected": 316
+    },
+    "outages": [
+        {
+            "latitude": 33.43553975392845,
+            "longitude": -111.5599354268715,
+            "boundary": "N IRONWOOD  DR TO N SAN MARCOS  DR AND W MCKELLIPS  BLVD TO W TEPEE  ST",
+            "customers": 3,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2027-01-01 23:18 MST",
+            "etr": "2027-01-02 01:09 MST"
+        },
+        {
+            "latitude": 33.39639529438385,
+            "longitude": -112.1378475993225,
+            "boundary": "S 43RD  AVE TO S 31ST  AVE AND W BROADWAY  RD TO W VINEYARD  RD",
+            "customers": 289,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2027-01-01 22:38 MST",
+            "etr": "2027-01-02 00:40 MST"
+        },
+        {
+            "latitude": 33.52142464353745,
+            "longitude": -112.1013145693745,
+            "boundary": "N 23RD  AVE TO N 15TH  AVE AND W BETHANY HOME  RD TO W MISSOURI  AVE",
+            "customers": 8,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2027-01-01 23:58 MST",
+            "etr": "2027-01-02 01:55 MST"
+        },
+        {
+            "latitude": 33.522688141357705,
+            "longitude": -112.102606412872,
+            "boundary": "N 23RD  AVE TO N 19TH  AVE AND W MARYLAND  AVE TO W MISSOURI  AVE",
+            "customers": 9,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2027-01-01 23:58 MST",
+            "etr": "2027-01-02 01:55 MST"
+        },
+        {
+            "latitude": 33.52231678685415,
+            "longitude": -112.1018774440105,
+            "boundary": "N 23RD  AVE TO N 15TH  AVE AND W MARYLAND  AVE TO W MISSOURI  AVE",
+            "customers": 7,
+            "cause": "Cause under investigation",
+            "comments": "We are investigating the cause of the outage.",
+            "start_time": "2027-01-01 23:59 MST",
+            "etr": "2027-01-02 01:55 MST"
+        }
+    ]
+}

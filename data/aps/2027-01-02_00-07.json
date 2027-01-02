@@ -1,0 +1,102 @@
+{
+    "metadata": {
+        "provider": "APS",
+        "scraped_at": "2027-01-02 00:07:24 MST",
+        "source": "APS ArcGIS REST API",
+        "scraper_version": "1.0.0"
+    },
+    "summary": {
+        "outage_count": 8,
+        "customers_affected": 3339
+    },
+    "outages": [
+        {
+            "latitude": 32.72979330484891,
+            "longitude": -114.70085915063787,
+            "city": "Yuma",
+            "boundary": "Torrey Pines to 1st St. and Chapay Ln. to Figueroa Ave.",
+            "customers": 910,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2027-01-01 09:55:00 MST",
+            "etr": "2027-01-01 18:00:00 MST"
+        },
+        {
+            "latitude": 34.18334390006141,
+            "longitude": -114.22553379994737,
+            "city": "Parker",
+            "boundary": "Cienega Springs Rd. to 94th St. and Lakeside Blvd. to Arizona Rd.",
+            "customers": 1079,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 13:29:00 MST",
+            "etr": "2027-01-01 18:00:00 MST"
+        },
+        {
+            "latitude": 32.74200282986842,
+            "longitude": -114.47922930195469,
+            "city": "Yuma",
+            "boundary": "E County 6th St. to Buckshot Rd. and S Ave 8 1/2 E to S Ave 9 E",
+            "customers": 75,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 13:24:00 MST",
+            "etr": "2027-01-01 19:00:00 MST"
+        },
+        {
+            "latitude": 34.197089800070025,
+            "longitude": -114.22322399958655,
+            "city": "Parker",
+            "boundary": "Betor Shores Dr. to Moovalya Estates Dr. and Colorado River Riverside Dr.",
+            "customers": 482,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 13:24:00 MST",
+            "etr": "2027-01-01 18:00:00 MST"
+        },
+        {
+            "latitude": 34.23007000017806,
+            "longitude": -114.1807740003427,
+            "city": "Parker",
+            "boundary": "Rio Lindo Shores Dr. to Betor Shores Dr. and Highway 95",
+            "customers": 546,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 13:31:00 MST",
+            "etr": "2027-01-01 18:00:00 MST"
+        },
+        {
+            "latitude": 34.19415538691155,
+            "longitude": -114.22386717356704,
+            "city": "Parker",
+            "boundary": "Betor Shores Dr. to Blue Ridge Dr. and Riverside Dr. to Highway 95",
+            "customers": 189,
+            "cause": "Storm/Weather",
+            "comments": "Severe weather in the area has damaged equipment. We are working to restore power as quickly and safely as possible.",
+            "start_time": "2027-01-01 13:33:00 MST",
+            "etr": "2027-01-01 18:00:00 MST"
+        },
+        {
+            "latitude": 32.60934668808548,
+            "longitude": -114.57767083381862,
+            "city": "Yuma",
+            "boundary": "County 15th St. to County 15 1/2 East and Avenue 3 East to Avenue 3 1/4 East",
+            "customers": 42,
+            "cause": "Power line(s) down",
+            "comments": "Our crews are working to restore the outage caused by downed power line(s).",
+            "start_time": "2027-01-01 13:47:00 MST",
+            "etr": "2027-01-01 19:30:00 MST"
+        },
+        {
+            "latitude": 33.57171333184198,
+            "longitude": -112.00100247362403,
+            "city": "Phoenix",
+            "boundary": "Fanfold Dr. to Dunlap Ave. and 38th St. to 40th St.",
+            "customers": 16,
+            "cause": "Being Investigated",
+            "comments": "We are assessing the issue and will provide an update once we know more. Thank you for your patience.",
+            "start_time": "2027-01-01 15:23:00 MST",
+            "etr": "2027-01-01 18:00:00 MST"
+        }
+    ]
+}
